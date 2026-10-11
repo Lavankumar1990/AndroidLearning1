@@ -34,7 +34,7 @@ fun NotificationPermissionDialog(
             icon = { Icon(Icons.Default.Notifications, contentDescription = "Notifications") },
             title = { Text("Allow Notifications") },
             text = {
-                Text("Daily Tasks requires notification permission to alert you about your scheduled tasks, daily completion reminders, and task updates.")
+                Text("Daily Tasks & Notes requires notification permission to alert you about your scheduled tasks, daily completion reminders, and task updates.")
             },
             confirmButton = {
                 TextButton(onClick = {
