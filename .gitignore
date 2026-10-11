@@ -3,6 +3,8 @@
 .kotlin/
 /local.properties
 local.properties
+service-account.json
+*-firebase-adminsdk-*.json
 
 # Android Studio / IntelliJ IDEA
 /.idea/caches

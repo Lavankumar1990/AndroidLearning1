@@ -39,6 +39,10 @@ android {
             firebaseAppDistribution {
                 artifactType = "APK"
                 releaseNotes = "Automated Debug Build"
+                val serviceAccountFile = rootProject.file("service-account.json")
+                if (serviceAccountFile.exists()) {
+                    serviceCredentialsFile = serviceAccountFile.absolutePath
+                }
             }
         }
         release {
