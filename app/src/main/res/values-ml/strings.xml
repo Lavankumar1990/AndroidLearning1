@@ -1,0 +1,163 @@
+<resources>
+    <string name="app_name">ജപ കൗണ്ടർ</string>
+    <string name="app_tagline">ശാന്തമായ ജപ സാധന</string>
+
+    <!-- Onboarding -->
+    <string name="select_language">ഭാഷ തിരഞ്ഞെടുക്കുക</string>
+    <string name="choose_preferred_language">നിങ്ങളുടെ ജപ സാധനയ്ക്കായി മുൻഗണനാ ഭാഷ തിരഞ്ഞെടുക്കുക:</string>
+    <string name="get_started">ആരംഭിക്കുക</string>
+    <string name="confirm_and_continue">സ്ഥിരീകരിച്ച് തുടരുക</string>
+
+    <!-- Navigation / Menu -->
+    <string name="menu">മെനു</string>
+    <string name="home">ഹോം</string>
+    <string name="mantras">മന്ത്രങ്ങൾ</string>
+    <string name="japa_history">ജപ ചരിത്രം</string>
+    <string name="statistics">സ്ഥിതിവിവരക്കണക്കുകൾ</string>
+    <string name="settings">സജ്ജീകരണങ്ങൾ</string>
+    <string name="auto_japa_module">ഓട്ടോ ജപ മോഡ്യൂൾ</string>
+    <string name="share_app">ആപ്പ് പങ്കിടുക</string>
+    <string name="about_app">ആപ്പിനെക്കുറിച്ച്</string>
+    <string name="modules_and_practice">മോഡ്യൂളുകളും സാധനയും</string>
+    <string name="auto_japa_subtitle">ഓഡിയോ വേഗതയോടുകൂടിയ ഹാൻഡ്സ്-ഫ്രീ ഓട്ടോ ജപം</string>
+    <string name="mantras_subtitle">നിങ്ങളുടെ മന്ത്രങ്ങളും ശബ്ദ റെക്കോർഡിംഗുകളും മാനേജ് ചെയ്യുക</string>
+    <string name="history_subtitle">തീയതി തിരിച്ച് മുൻകാല സെഷനുകൾ കാണുക</string>
+    <string name="stats_subtitle">ആകെ എണ്ണവും തുടർച്ചയും കാണുക</string>
+    <string name="settings_subtitle">വൈബ്രേഷൻ, ശബ്ദങ്ങൾ, തീമുകൾ</string>
+    <string name="application_section">ആപ്ലിക്കേഷൻ</string>
+    <string name="share_subtitle">സുഹൃത്തുക്കളെയും കുടുംബാംഗങ്ങളെയും ക്ഷണിക്കുക</string>
+    <string name="about_subtitle">പതിപ്പ് 1.0.0 • വിവരങ്ങൾ</string>
+    <string name="privacy_policy_subtitle">ഞങ്ങളുടെ സ്വകാര്യതാ നയം വായിക്കുക</string>
+
+    <!-- Main Screens -->
+    <string name="good_morning">സുപ്രഭാതം</string>
+    <string name="recent_mantra">സമീപകാല മന്ത്രം</string>
+    <string name="todays_japa_progress">ഇന്നത്തെ ജപ പുരോഗതി</string>
+    <string name="continue_japa">ജപം തുടരുക</string>
+    <string name="tap_to_count">എണ്ണാൻ ടാപ്പ് ചെയ്യുക</string>
+    <string name="total_japa">ആകെ ജപം</string>
+    <string name="total_malas">ആകെ മാലകൾ</string>
+    <string name="current_streak">നിലവിലെ തുടർച്ച</string>
+    <string name="longest_streak">ഏറ്റവും നീളമേറിയ തുടർച്ച</string>
+    <string name="round_count">റൗണ്ടുകളുടെ എണ്ണം</string>
+    <string name="target">ലക്ഷ്യം</string>
+    <string name="target_goal">ലക്ഷ്യ സംഖ്യ</string>
+    <string name="mala_size">മാലയുടെ വലുപ്പം</string>
+    <string name="reps">ജപങ്ങൾ</string>
+    <string name="goal">ലക്ഷ്യം</string>
+    <string name="days">ദിവസങ്ങൾ</string>
+
+    <!-- Empty State -->
+    <string name="no_mantra_selected">മന്ത്രമൊന്നും തിരഞ്ഞെടുത്തിട്ടില്ല</string>
+    <string name="no_mantra_selected_auto_desc">നിങ്ങളുടെ ഹാൻഡ്സ്-ഫ്രീ ഓട്ടോ ജപ സാധന ആരംഭിക്കുന്നതിന് ഒരു മന്ത്രം തിരഞ്ഞെടുക്കുക അല്ലെങ്കിൽ സൃഷ്ടിക്കുക.</string>
+    <string name="no_mantra_selected_desc">നിങ്ങളുടെ ജപ സാധന ആരംഭിക്കുന്നതിന് ഒരു മന്ത്രം തിരഞ്ഞെടുക്കുക അല്ലെങ്കിൽ സൃഷ്ടിക്കുക.</string>
+    <string name="automated_audio_chanting">ഓട്ടോമേറ്റഡ് ഓഡിയോ ജപം</string>
+    <string name="automated_audio_chanting_desc">ഓരോ ജപത്തിനും ശബ്ദ ഓഡിയോ അല്ലെങ്കിൽ ടെക്സ്റ്റ്-ടു-സ്പീച്ച് കേൾക്കുക.</string>
+    <string name="mindful_counting">ശ്രദ്ധയോടെയുള്ള എണ്ണൽ</string>
+    <string name="mindful_counting_desc">ആവർത്തനങ്ങളും പൂർത്തിയാക്കിയ മാലകളും എളുപ്പത്തിൽ ട്രാക്ക് ചെയ്യുക.</string>
+    <string name="custom_pace_buffer">കസ്റ്റം വേഗതയും ഇടവേളയും</string>
+    <string name="custom_pace_buffer_desc">നിങ്ങളുടെ ധ്യാനത്തിന്റെ ഒഴുക്കിന് അനുയോജ്യമായ രീതിയിൽ ജപങ്ങൾക്കിടയിൽ ഇടവേള ക്രമീകരിക്കുക.</string>
+    <string name="go_back">തിരികെ പോകുക</string>
+
+    <!-- Modes & Controls -->
+    <string name="switch_to_auto_japa">ഓട്ടോ ജപത്തിലേക്ക് മാറുക</string>
+    <string name="switch_to_manual_japa">മാനുവൽ ജപത്തിലേക്ക് മാറുക</string>
+    <string name="start_auto_japa">ഓട്ടോ ജപം ആരംഭിക്കുക</string>
+    <string name="pause_auto_japa">ഓട്ടോ ജപം താൽക്കാലികമായി നിർത്തുക</string>
+    <string name="auto_playing">ഓട്ടോ പ്ലേ ചെയ്യുന്നു</string>
+    <string name="auto_japa_paused">ഓട്ടോ ജപം താൽക്കാലികമായി നിർത്തി</string>
+    <string name="mala_round">മാല / റൗണ്ട്</string>
+    <string name="buffer_delay">ജപങ്ങൾക്കിടയിലുള്ള ഇടവേള താമസം:</string>
+    <string name="mantra_voice_audio">മന്ത്ര ശബ്ദ ഓഡിയോ:</string>
+    <string name="single_japa_timer">ഒരു ജപ ടൈമർ:</string>
+    <string name="per_chant">ഓരോ ജപത്തിനും</string>
+    <string name="voice">ശബ്ദം</string>
+    <string name="buffer">ഇടവേള</string>
+    <string name="next_japa_in">അടുത്ത ജപം</string>
+
+    <!-- Session & Dialogues -->
+    <string name="congratulations">അഭിനന്ദനങ്ങൾ!</string>
+    <string name="session_complete">സെഷൻ പൂർത്തിയായി</string>
+    <string name="finish_session">സെഷൻ പൂർത്തിയാക്കുക</string>
+    <string name="session_details">സെഷൻ വിവരങ്ങൾ</string>
+    <string name="practice_breakdown">സാധന വിവരങ്ങൾ</string>
+    <string name="timestamp_info">സമയവും സെഷൻ വിവരങ്ങളും</string>
+    <string name="start_time">ആരംഭ സമയം</string>
+    <string name="end_time">അവസാന സമയം</string>
+    <string name="time_consumed">എടുത്ത സമയം</string>
+    <string name="average_pace">ശരാശരി വേഗത</string>
+    <string name="date">തീയതി</string>
+    <string name="delete_session">സെഷൻ മായിക്കണോ?</string>
+    <string name="delete_session_confirm_message">ഈ ജപ സെഷൻ റെക്കോർഡ് മായിക്കാൻ ആഗ്രഹിക്കുന്നുണ്ടോ?</string>
+    <string name="exit_japa_session_title">ജപ സെഷൻ സേവ് ചെയ്ത് പുറത്തുകടക്കണോ?</string>
+    <string name="exit_japa_session_desc">സജീവമായ ഒരു ജപ സെഷൻ പുരോഗമിക്കുന്നു. നിങ്ങളുടെ സെഷൻ സേവ് ചെയ്ത് പൂർത്തിയാക്കാൻ ആഗ്രഹിക്കുന്നുണ്ടോ?</string>
+    <string name="save_and_exit">സേവ് ചെയ്ത് പുറത്തുകടക്കുക</string>
+    <string name="discard_and_exit">നിരസിച്ച് പുറത്തുകടക്കുക</string>
+    <string name="reset_session_desc">നിങ്ങളുടെ നിലവിലെ ജപ സെഷൻ റീസെറ്റ് ചെയ്യാൻ തീർച്ചയാണോ? ഇത് എണ്ണം 0 ആയി മാറ്റും.</string>
+    <string name="total_repetitions">ആകെ ആവർത്തനങ്ങൾ</string>
+    <string name="completed_malas_rounds">പൂർത്തിയാക്കിയ മാലകൾ (റൗണ്ടുകൾ)</string>
+    <string name="duration">ദൈർഘ്യം</string>
+    <string name="done">ചെയ്തു</string>
+    <string name="confirm_language_selection">ഭാഷാ തിരഞ്ഞെടുപ്പ് സ്ഥിരീകരിക്കുക</string>
+    <string name="confirm_language_change">ഭാഷാ മാറ്റം സ്ഥിരീകരിക്കുക</string>
+    <string name="confirm">സ്ഥിരീകരിക്കുക</string>
+    <string name="reset_session_title">സെഷൻ റീസെറ്റ് ചെയ്യണോ?</string>
+
+    <!-- Mantra Dialog -->
+    <string name="delete_mantra_title">മന്ത്രം മായിക്കണോ?</string>
+    <string name="delete_mantra_desc">ഈ മന്ത്രം മായിക്കാൻ തീർച്ചയാണോ?</string>
+    <string name="voice_recognized_msg">ശബ്ദം തിരിച്ചറിഞ്ഞു! വിവരങ്ങൾ പരിശോധിക്കുക.</string>
+    <string name="name">പേര്</string>
+    <string name="full_mantra_optional">മുഴുവൻ മന്ത്രം (ഓപ്ഷണൽ)</string>
+    <string name="record_mantra_voice">മന്ത്ര ശബ്ദം റെക്കോർഡ് ചെയ്യുക:</string>
+    <string name="record_audio">ഓഡിയോ റെക്കോർഡ് ചെയ്യുക</string>
+    <string name="re_record">വീണ്ടും റെക്കോർഡ് ചെയ്യുക</string>
+    <string name="stop_recording">റെക്കോർഡിംഗ് നിർത്തുക</string>
+    <string name="confirm_and_save">സ്ഥിരീകരിച്ച് സേവ് ചെയ്യുക</string>
+    <string name="voice_recorded">ശബ്ദം റെക്കോർഡ് ചെയ്തു</string>
+    <string name="view_details">വിവരങ്ങൾ കാണുക</string>
+    <string name="mantra_details">മന്ത്ര വിവരങ്ങൾ</string>
+
+    <!-- Preferences & Settings -->
+    <string name="counting">എണ്ണൽ</string>
+    <string name="haptic_feedback">ഹാപ്റ്റിക് ഫീഡ്‌ബാക്ക്</string>
+    <string name="haptic_feedback_desc">എണ്ണത്തിലും മാല പൂർത്തിയാകുമ്പോഴും വൈബ്രേറ്റ് ചെയ്യുക</string>
+    <string name="counting_sound">എണ്ണൽ ശബ്ദം</string>
+    <string name="counting_sound_desc">ഓരോ എണ്ണത്തിലും ശബ്ദം പ്ലേ ചെയ്യുക</string>
+    <string name="mala_completion_sound">മാല പൂർത്തിയാക്കൽ ശബ്ദം</string>
+    <string name="mala_completion_sound_desc">ഒരു മാല പൂർത്തിയാകുമ്പോൾ ശബ്ദം പ്ലേ ചെയ്യുക</string>
+    <string name="defaults">ഡിഫോൾട്ടുകൾ</string>
+    <string name="default_mala_size">ഡിഫോൾട്ട് മാലയുടെ വലുപ്പം</string>
+    <string name="daily_goal">ദിനചര്യ ലക്ഷ്യം</string>
+    <string name="appearance">രൂപഭാവം</string>
+    <string name="theme_mode">തീം മോഡ്</string>
+    <string name="about_and_application">ആപ്പിനെക്കുറിച്ച്</string>
+
+    <!-- Home & Analytics -->
+    <string name="total_malas_today">ഇന്ന് ആകെ മാലകൾ</string>
+    <string name="recent_sessions_today">ഇന്നത്തെ സമീപകാല സെഷനുകൾ</string>
+    <string name="no_sessions_today">ഇന്ന് ഇതുവരെ സെഷനുകളൊന്നും റെക്കോർഡുചെയ്‌തിട്ടില്ല.</string>
+    <string name="no_sessions_completed_today">ഇന്ന് സെഷനുകളൊന്നും പൂർത്തിയായിട്ടില്ല</string>
+    <string name="start_practice_prompt">നിങ്ങളുടെ ദിനചര്യ ജപ സാധന ആരംഭിക്കുക.</string>
+    <string name="daily_target_achieved">ദിനചര്യ ലക്ഷ്യം കൈവരിച്ചു</string>
+    <string name="select_japa_mantra">ജപ മന്ത്രം തിരഞ്ഞെടുക്കുക</string>
+    <string name="which_mantra_prompt">ഏത് മന്ത്രമാണ് ജപിക്കാൻ ആഗ്രഹിക്കുന്നത്?</string>
+    <string name="no_saved_mantras">സേവ് ചെയ്ത മന്ത്രങ്ങളൊന്നുമില്ല. സൃഷ്ടിക്കാൻ \'+\' ടാപ്പ് ചെയ്യുക.</string>
+    <string name="add_new_mantra">പുതിയ മന്ത്രം ചേർക്കുക</string>
+    <string name="start_japa">ജപം ആരംഭിക്കുക</string>
+    <string name="export">എക്‌സ്‌പോർട്ട്</string>
+    <string name="export_report_whatsapp">വാട്ട്‌സ്ആപ്പ് വഴി റിപ്പോർട്ട് അയയ്ക്കുക</string>
+    <string name="share_whatsapp_msg">വാട്ട്‌സ്ആപ്പ് സന്ദേശം പങ്കിടുക</string>
+    <string name="share_japa_report">ജപ റിപ്പോർട്ട് പങ്കിടുക</string>
+    <string name="privacy_policy">സ്വകാര്യതാ നയം</string>
+    <string name="privacy_policy_desc">ജപ കൗണ്ടർ 100% വ്യക്തിഗതവും ഓഫ്‌ലൈൻ ആപ്പുമാണ്. ഞങ്ങൾ വ്യക്തിഗത ഡാറ്റയൊന്നും ശേഖരിക്കുന്നില്ല. നിങ്ങളുടെ എല്ലാ ജപ ചരിത്രവും മന്ത്രങ്ങളും ശബ്ദ റെക്കോർഡിംഗുകളും നിങ്ങളുടെ ഫോണിൽ മാത്രം സൂക്ഷിക്കുന്നു.</string>
+
+    <!-- Actions -->
+    <string name="add_mantra">മന്ത്രം ചേർക്കുക</string>
+    <string name="edit_mantra">മന്ത്രം തിരുത്തുക</string>
+    <string name="delete">മായിക്കുക</string>
+    <string name="cancel">റദ്ദാക്കുക</string>
+    <string name="save">സേവ് ചെയ്യുക</string>
+    <string name="reset">റീസെറ്റ് ചെയ്യുക</string>
+    <string name="language">ഭാഷ</string>
+</resources>

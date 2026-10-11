@@ -1,0 +1,159 @@
+<resources>
+    <string name="app_name">Japa Counter</string>
+    <string name="app_tagline">Práctica consciente y pacífica</string>
+
+    <!-- Onboarding -->
+    <string name="select_language">Seleccionar idioma</string>
+    <string name="choose_preferred_language">Elige tu idioma preferido para la práctica de Japa:</string>
+    <string name="get_started">Empezar</string>
+    <string name="confirm_and_continue">Confirmar y continuar</string>
+
+    <!-- Navigation / Menu -->
+    <string name="menu">Menú</string>
+    <string name="home">Inicio</string>
+    <string name="mantras">Mantras</string>
+    <string name="japa_history">Historial de Japa</string>
+    <string name="statistics">Estadísticas</string>
+    <string name="settings">Ajustes</string>
+    <string name="auto_japa_module">Módulo Auto Japa</string>
+    <string name="share_app">Compartir aplicación</string>
+    <string name="about_app">Acerca de la aplicación</string>
+    <string name="modules_and_practice">Módulos y práctica</string>
+    <string name="auto_japa_subtitle">Conteo automático manos libres con audio y pausas</string>
+    <string name="mantras_subtitle">Gestiona tus mantras, grabaciones de voz y objetivos</string>
+    <string name="history_subtitle">Ver sesiones pasadas agrupadas por fecha</string>
+    <string name="stats_subtitle">Consulta conteos totales, malas y racha diaria</string>
+    <string name="settings_subtitle">Vibración, sonidos, temas y valores predeterminados</string>
+    <string name="application_section">Aplicación</string>
+    <string name="share_subtitle">Invita a amigos y familiares a practicar</string>
+    <string name="about_subtitle">Versión 1.0.0 • Información</string>
+    <string name="privacy_policy_subtitle">Lee nuestra política de privacidad</string>
+
+    <!-- Main Screens -->
+    <string name="good_morning">Buenos días</string>
+    <string name="recent_mantra">Mantra reciente</string>
+    <string name="todays_japa_progress">Progreso de Japa de hoy</string>
+    <string name="continue_japa">Continuar Japa</string>
+    <string name="tap_to_count">TOCA PARA CONTAR</string>
+    <string name="total_japa">Japa total</string>
+    <string name="total_malas">Malas totales</string>
+    <string name="current_streak">Racha actual</string>
+    <string name="longest_streak">Racha más larga</string>
+    <string name="round_count">Conteo de rondas</string>
+    <string name="target">Objetivo</string>
+    <string name="target_goal">Objetivo total</string>
+    <string name="mala_size">Tamaño de Mala</string>
+    <string name="reps">repeticiones</string>
+    <string name="goal">Meta</string>
+    <string name="days">Días</string>
+
+    <!-- Empty State -->
+    <string name="no_mantra_selected">Ningún mantra seleccionado</string>
+    <string name="no_mantra_selected_auto_desc">Selecciona o crea un mantra para comenzar tu práctica manos libres de Auto Japa.</string>
+    <string name="no_mantra_selected_desc">Selecciona o crea un mantra para comenzar tu práctica de Japa.</string>
+    <string name="automated_audio_chanting">Canto de audio automatizado</string>
+    <string name="automated_audio_chanting_desc">Escucha audio de voz o texto a voz para cada canto.</string>
+    <string name="mindful_counting">Conteo consciente</string>
+    <string name="mindful_counting_desc">Rastrea repeticiones y Malas completadas sin esfuerzo.</string>
+    <string name="custom_pace_buffer">Ritmo y pausa personalizados</string>
+    <string name="custom_pace_buffer_desc">Ajusta los intervalos entre cantos para coincidir con tu meditación.</string>
+    <string name="go_back">Volver</string>
+
+    <!-- Modes & Controls -->
+    <string name="switch_to_auto_japa">Cambiar a Auto Japa</string>
+    <string name="switch_to_manual_japa">Cambiar a Japa manual</string>
+    <string name="start_auto_japa">Iniciar Auto Japa</string>
+    <string name="pause_auto_japa">Pausar Auto Japa</string>
+    <string name="auto_playing">Reproduciendo</string>
+    <string name="auto_japa_paused">Auto Japa pausado</string>
+    <string name="mala_round">Mala / Ronda</string>
+    <string name="buffer_delay">Retraso entre repeticiones:</string>
+    <string name="mantra_voice_audio">Audio de voz de mantra:</string>
+    <string name="single_japa_timer">Temporizador de Japa único:</string>
+    <string name="per_chant">por canto</string>
+    <string name="voice">Voz</string>
+    <string name="buffer">Pausa</string>
+    <string name="next_japa_in">Siguiente Japa</string>
+
+    <!-- Session & Dialogues -->
+    <string name="congratulations">¡Felicitaciones!</string>
+    <string name="session_complete">Sesión completada</string>
+    <string name="finish_session">Finalizar sesión</string>
+    <string name="session_details">Detalles de la sesión</string>
+    <string name="practice_breakdown">Desglose de la práctica</string>
+    <string name="timestamp_info">Hora e información de sesión</string>
+    <string name="start_time">Hora de inicio</string>
+    <string name="end_time">Hora de finalización</string>
+    <string name="time_consumed">Tiempo transcurrido</string>
+    <string name="average_pace">Ritmo promedio</string>
+    <string name="date">Fecha</string>
+    <string name="delete_session">¿Eliminar sesión?</string>
+    <string name="delete_session_confirm_message">¿Estás seguro de que deseas eliminar este registro de sesión de Japa?</string>
+    <string name="exit_japa_session_title">¿Guardar y salir de la sesión?</string>
+    <string name="exit_japa_session_desc">Tienes una sesión de Japa activa en curso. ¿Deseas guardarla y completarla?</string>
+    <string name="save_and_exit">Guardar y salir</string>
+    <string name="discard_and_exit">Descartar y salir</string>
+    <string name="reset_session_desc">¿Estás seguro de que deseas reiniciar tu sesión de Japa actual?</string>
+    <string name="total_repetitions">Repeticiones totales</string>
+    <string name="completed_malas_rounds">Malas completadas (Rondas)</string>
+    <string name="duration">Duración</string>
+    <string name="done">Hecho</string>
+    <string name="confirm_language_selection">Confirmar selección de idioma</string>
+    <string name="confirm_language_change">Confirmar cambio de idioma</string>
+    <string name="confirm">Confirmar</string>
+    <string name="reset_session_title">¿Reiniciar sesión?</string>
+
+    <!-- Mantra Dialog -->
+    <string name="delete_mantra_title">¿Eliminar mantra?</string>
+    <string name="delete_mantra_desc">¿Estás seguro de que deseas eliminar este mantra?</string>
+    <string name="voice_recognized_msg">¡Voz reconocida! Revisa los detalles.</string>
+    <string name="name">Nombre</string>
+    <string name="full_mantra_optional">Mantra completo (Opcional)</string>
+    <string name="record_mantra_voice">Grabar voz del mantra:</string>
+    <string name="record_audio">Grabar audio</string>
+    <string name="re_record">Volver a grabar</string>
+    <string name="stop_recording">Detener grabación</string>
+    <string name="confirm_and_save">Confirmar y guardar</string>
+    <string name="voice_recorded">Voz grabada</string>
+
+    <!-- Preferences & Settings -->
+    <string name="counting">Conteo</string>
+    <string name="haptic_feedback">Retroalimentación háptica</string>
+    <string name="haptic_feedback_desc">Vibrar al contar y al completar un Mala</string>
+    <string name="counting_sound">Sonido de conteo</string>
+    <string name="counting_sound_desc">Reproducir sonido en cada conteo</string>
+    <string name="mala_completion_sound">Sonido de Mala completada</string>
+    <string name="mala_completion_sound_desc">Reproducir sonido al completar un Mala</string>
+    <string name="defaults">Valores predeterminados</string>
+    <string name="default_mala_size">Tamaño predeterminado de Mala</string>
+    <string name="daily_goal">Meta diaria</string>
+    <string name="appearance">Apariencia y tema</string>
+    <string name="theme_mode">Modo de tema</string>
+    <string name="about_and_application">Acerca de la aplicación</string>
+
+    <!-- Home & Analytics -->
+    <string name="total_malas_today">Malas totales de hoy</string>
+    <string name="recent_sessions_today">Sesiones recientes de hoy</string>
+    <string name="no_sessions_today">No hay sesiones registradas hoy aún.</string>
+    <string name="no_sessions_completed_today">Ninguna sesión completada hoy</string>
+    <string name="start_practice_prompt">Comienza tu práctica diaria de Japa.</string>
+    <string name="daily_target_achieved">Objetivo diario alcanzado</string>
+    <string name="select_japa_mantra">Seleccionar mantra de Japa</string>
+    <string name="which_mantra_prompt">¿Qué mantra te gustaría practicar?</string>
+    <string name="no_saved_mantras">No se encontraron mantras. Toca \'+\' para crear uno.</string>
+    <string name="add_new_mantra">Añadir nuevo mantra</string>
+    <string name="start_japa">Comenzar Japa</string>
+    <string name="export">Exportar</string>
+    <string name="export_report_whatsapp">Enviar informe por WhatsApp</string>
+    <string name="share_whatsapp_msg">Compartir mensaje de WhatsApp</string>
+    <string name="share_japa_report">Compartir informe de Japa</string>
+
+    <!-- Actions -->
+    <string name="add_mantra">Añadir mantra</string>
+    <string name="edit_mantra">Editar mantra</string>
+    <string name="delete">Eliminar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="save">Guardar</string>
+    <string name="reset">Reiniciar</string>
+    <string name="language">Idioma</string>
+</resources>

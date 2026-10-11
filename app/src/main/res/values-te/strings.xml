@@ -1,0 +1,175 @@
+<resources>
+    <string name="app_name">జప కౌంటర్</string>
+    <string name="app_tagline">శాంతియుత జప సాధన</string>
+
+    <!-- Onboarding -->
+    <string name="select_language">భాషను ఎంచుకోండి</string>
+    <string name="choose_preferred_language">మీ జప సాధన కోసం ప్రాధాన్య భాషను ఎంచుకోండి:</string>
+    <string name="get_started">ప్రారంభించండి</string>
+    <string name="confirm_and_continue">ధృవీకరించి కొనసాగించండి</string>
+
+    <!-- Navigation / Menu -->
+    <string name="menu">మెనూ</string>
+    <string name="home">హోమ్</string>
+    <string name="mantras">మంత్రాలు</string>
+    <string name="japa_history">జప చరిత్ర</string>
+    <string name="statistics">సాంఖ్యిక వివరాలు</string>
+    <string name="settings">సెట్టింగ్‌లు</string>
+    <string name="auto_japa_module">ఆటో జప మాడ్యూల్</string>
+    <string name="share_app">యాప్‌ను షేర్ చేయండి</string>
+    <string name="about_app">యాప్ సమాచారం</string>
+    <string name="modules_and_practice">మాడ్యూల్స్ &amp; సాధన</string>
+    <string name="auto_japa_subtitle">ఆడియో విరామాలతో హ్యాండ్స్-ఫ్రీ ఆటో జపం</string>
+    <string name="mantras_subtitle">మీ మంత్రాలు మరియు వాయిస్ రికార్డింగ్‌లను నిర్వహించండి</string>
+    <string name="history_subtitle">తేదీ వారీగా గత జప సాధనలను చూడండి</string>
+    <string name="stats_subtitle">మొత్తం జపాలు మరియు సాధనా వరుసను చూడండి</string>
+    <string name="settings_subtitle">వైబ్రేషన్, శబ్దాలు మరియు థీమ్‌లు</string>
+    <string name="application_section">అప్లికేషన్</string>
+    <string name="share_subtitle">స్నేహితులు మరియు కుటుంబ సభ్యులను ఆహ్వానించండి</string>
+    <string name="about_subtitle">వెర్షన్ 1.0.0 • సమాచారం</string>
+    <string name="privacy_policy_subtitle">మా గోప్యతా విధానం చదవండి</string>
+
+    <!-- Main Screens -->
+    <string name="good_morning">శుభోదయం</string>
+    <string name="recent_mantra">ఇటీవలి మంత్రం</string>
+    <string name="todays_japa_progress">నేటి జప పురోగతి</string>
+    <string name="continue_japa">జపం కొనసాగించండి</string>
+    <string name="tap_to_count">లెక్కించడానికి ట్యాప్ చేయండి</string>
+    <string name="total_japa">మొత్తం జపం</string>
+    <string name="total_malas">మొత్తం మాలలు</string>
+    <string name="current_streak">ప్రస్తుత సాధనా వరుస</string>
+    <string name="longest_streak">అత్యధిక సాధనా వరుస</string>
+    <string name="round_count">రౌండ్ల సంఖ్య</string>
+    <string name="target">లక్ష్యం</string>
+    <string name="target_goal">లక్ష్యం సంఖ్య</string>
+    <string name="mala_size">మాల పరిమాణం</string>
+    <string name="reps">జపాలు</string>
+    <string name="goal">లక్ష్యం</string>
+    <string name="days">రోజులు</string>
+
+    <!-- Empty State -->
+    <string name="no_mantra_selected">మంత్రం ఎంచుకోబడలేదు</string>
+    <string name="no_mantra_selected_auto_desc">హ్యాండ్స్-ఫ్రీ ఆటో జప సాధనను ప్రారంభించడానికి మంత్రాన్ని ఎంచుకోండి లేదా సృష్టించండి.</string>
+    <string name="no_mantra_selected_desc">మీ జప సాధనను ప్రారంభించడానికి మంత్రాన్ని ఎంచుకోండి లేదా సృష్టించండి.</string>
+    <string name="automated_audio_chanting">స్వయంచాలక ఆడియో జపం</string>
+    <string name="automated_audio_chanting_desc">ప్రతి జపం కోసం వాయిస్ ఆడియో లేదా టెక్స్ట్-టు-స్పీచ్ వినండి.</string>
+    <string name="mindful_counting">మనస్ఫూర్తిగా లెక్కించడం</string>
+    <string name="mindful_counting_desc">పునరావృత్తులు మరియు పూర్తయిన మాలలను సులభంగా ట్రాక్ చేయండి.</string>
+    <string name="custom_pace_buffer">కస్టమ్ వేగం &amp; సమయ విరామం</string>
+    <string name="custom_pace_buffer_desc">మీ ధ్యాన వేగానికి తగినట్లుగా జపాల మధ్య విరామాన్ని అమర్చండి.</string>
+    <string name="go_back">వెనుకకు వెళ్లండి</string>
+
+    <!-- Modes & Controls -->
+    <string name="switch_to_auto_japa">ఆటో జపానికి మారండి</string>
+    <string name="switch_to_manual_japa">మాన్యువల్ జపానికి మారండి</string>
+    <string name="start_auto_japa">ఆటో జపం ప్రారంభించండి</string>
+    <string name="pause_auto_japa">ఆటో జపం నిలిపివేయండి</string>
+    <string name="auto_playing">ఆటో ప్లే అవుతోంది</string>
+    <string name="auto_japa_paused">ఆటో జపం నిలిపివేయబడింది</string>
+    <string name="mala_round">మాల / రౌండ్</string>
+    <string name="buffer_delay">జపాల మధ్య సమయ విరామం:</string>
+    <string name="mantra_voice_audio">మంత్ర వాయిస్ ఆడియో:</string>
+    <string name="single_japa_timer">ఒక జపం టైమర్:</string>
+    <string name="per_chant">ప్రతి జపానికి</string>
+    <string name="voice">వాయిస్</string>
+    <string name="buffer">విరామం</string>
+    <string name="next_japa_in">తరువాతి జపం</string>
+    <string name="run_in_background">నేపథ్యంలో రన్ చేయండి (Background)</string>
+    <string name="run_in_background_desc">యాప్ మూసివేసినా నోటిఫికేషన్ చూపిస్తూ నేపథ్యంలో జపం కొనసాగించండి</string>
+    <string name="run_in_background_bottom_sheet_title">నేపథ్యంలో ఆటో జపం రన్ చేయండి</string>
+    <string name="run_in_background_bottom_sheet_desc">ఆటో జపం నేపథ్యంలో ఉండి నిరంతరం లెక్కిస్తుంది. మీ జప సంఖ్య మరియు మాలల వివరాలు నోటిఫికేషన్‌లో నమోదు కాబడతాయి.\n\nమీరు యాప్‌ను మూసివేసినా నోటిఫికేషన్ ద్వారా నియంత్రించవచ్చు.</string>
+    <string name="confirm_run_background_close_app">నేపథ్యంలో రన్ చేసి యాప్ మూసివేయండి</string>
+    <string name="stop_background_japa">నేపథ్య జపాన్ని ఆపండి</string>
+    <string name="tap_circle_tutorial_hint">జపం లెక్కించడానికి సర్కిల్ లోపల ట్యాప్ చేయండి</string>
+    <string name="add_manual_count">మ్యాన్యువల్ జపం జోడించండి</string>
+    <string name="add_manual_japa_title">మ్యాన్యువల్ జప లెక్కింపు రికార్డ్</string>
+    <string name="japa_count">జప సంఖ్య (పునరావృత్తులు)</string>
+    <string name="color_theme">కలర్ థీమ్ (Color Theme)</string>
+    <string name="color_theme_subtitle">మీకు ఇష్టమైన కలర్ పాలెట్‌ను ఎంచుకోండి</string>
+
+    <!-- Session & Dialogues -->
+    <string name="congratulations">అభినందనలు!</string>
+    <string name="session_complete">సాధన పూర్తయింది</string>
+    <string name="finish_session">సాధన ముగించు</string>
+    <string name="session_details">సాధన వివరాలు</string>
+    <string name="practice_breakdown">సాధనా వివరాలు</string>
+    <string name="timestamp_info">సమయం &amp; సాధన సమాచారం</string>
+    <string name="start_time">ప్రారంభ సమయం</string>
+    <string name="end_time">ముగింపు సమయం</string>
+    <string name="time_consumed">వెచ్చించిన సమయం</string>
+    <string name="average_pace">సగటు వేగం</string>
+    <string name="date">తేదీ</string>
+    <string name="delete_session">సాధన రికార్డును తొలగించాలా?</string>
+    <string name="delete_session_confirm_message">మీరు ఖచ్చితంగా ఈ జప సాధనా రికార్డును తొలగించాలనుకుంటున్నారా?</string>
+    <string name="exit_japa_session_title">జప సాధన నుండి నిష్క్రమించి సేవ్ చేయాలా?</string>
+    <string name="exit_japa_session_desc">మీకు సక్రియ జప సాధన కొనసాగుతోంది. మీరు సాధనను సేవ్ చేసి పూర్తి చేయాలనుకుంటున్నారా?</string>
+    <string name="save_and_exit">సేవ్ చేసి నిష్క్రమించండి</string>
+    <string name="discard_and_exit">తిరస్కరించి నిష్క్రమించండి</string>
+    <string name="reset_session_desc">మీరు ఖచ్చితంగా మీ ప్రస్తుత జప సాధనను రీసెట్ చేయాలనుకుంటున్నారా? ఇది మీ లెక్కను 0కి రీసెట్ చేస్తుంది.</string>
+    <string name="total_repetitions">మొత్తం పునరావృత్తులు</string>
+    <string name="completed_malas_rounds">పూర్తయిన మాలలు (రౌండ్లు)</string>
+    <string name="duration">సమయం</string>
+    <string name="done">పూర్తయింది</string>
+    <string name="confirm_language_selection">భాష ఎంపికను ధృవీకరించండి</string>
+    <string name="confirm_language_change">భాష మార్పును ధృవీకరించండి</string>
+    <string name="confirm">ధృవీకరించు</string>
+    <string name="reset_session_title">సాధనను రీసెట్ చేయాలా?</string>
+
+    <!-- Mantra Dialog -->
+    <string name="delete_mantra_title">మంత్రాన్ని తొలగించాలా?</string>
+    <string name="delete_mantra_desc">మీరు ఖచ్చితంగా ఈ మంత్రాన్ని తొలగించాలనుకుంటున్నారా?</string>
+    <string name="voice_recognized_msg">వాయిస్ గుర్తించబడింది! వివరాలను సమీక్షించండి.</string>
+    <string name="name">పేరు</string>
+    <string name="full_mantra_optional">పూర్తి మంత్రం (ఐచ్ఛికం)</string>
+    <string name="record_mantra_voice">మంత్ర వాయిస్ ఆడియో రికార్డ్ చేయండి:</string>
+    <string name="record_audio">ఆడియో రికార్డ్ చేయండి</string>
+    <string name="re_record">తిరిగి రికార్డ్ చేయండి</string>
+    <string name="stop_recording">రికార్డింగ్ ఆపండి</string>
+    <string name="confirm_and_save">ధృవీకరించి సేవ్ చేయండి</string>
+    <string name="voice_recorded">వాయిస్ రికార్డ్ చేయబడింది</string>
+    <string name="view_details">వివరాలు చూడండి</string>
+    <string name="mantra_details">మంత్రం వివరాలు</string>
+
+    <!-- Preferences & Settings -->
+    <string name="counting">లెక్కించడం</string>
+    <string name="haptic_feedback">హ్యాప్టిక్ వైబ్రేషన్</string>
+    <string name="haptic_feedback_desc">ప్రతి లెక్కకు మరియు మాల పూర్తయినప్పుడు వైబ్రేట్ చేయండి</string>
+    <string name="counting_sound">లెక్కించే శబ్దం</string>
+    <string name="counting_sound_desc">ప్రతి లెక్కకు శబ్దం చేయండి</string>
+    <string name="mala_completion_sound">మాల పూర్తయిన శబ్దం</string>
+    <string name="mala_completion_sound_desc">ఒక మాల పూర్తయినప్పుడు శబ్దం చేయండి</string>
+    <string name="defaults">డిఫాల్ట్‌లు</string>
+    <string name="default_mala_size">డిఫాల్ట్ మాల పరిమాణం</string>
+    <string name="daily_goal">దినసరి లక్ష్యం</string>
+    <string name="appearance">రూపము &amp; థీమ్</string>
+    <string name="theme_mode">థీమ్ మోడ్</string>
+    <string name="about_and_application">యాప్ సమాచారం</string>
+
+    <!-- Home & Analytics -->
+    <string name="total_malas_today">నేడు మొత్తం మాలలు</string>
+    <string name="recent_sessions_today">నేటి ఇటివలి సాధనలు</string>
+    <string name="no_sessions_today">నేడు ఏ సాధన నమోదు కాలేదు.</string>
+    <string name="no_sessions_completed_today">నేడు ఏ సాధన పూర్తవులేదు</string>
+    <string name="start_practice_prompt">మీ దినసరి జప సాధనను ప్రారంభించి మీ మాలలను ఉంచండి.</string>
+    <string name="daily_target_achieved">దినసరి లక్ష్యం పూర్తయింది</string>
+    <string name="select_japa_mantra">జప మంత్రాన్ని ఎంచుకోండి</string>
+    <string name="which_mantra_prompt">మీరు ఏ మంత్రాన్ని జపించాలనుకుంటున్నారు?</string>
+    <string name="no_saved_mantras">మంత్రాలేవీ లేవు. కొత్త మంత్రాన్ని సృష్టించడానికి \'+\' తట్టండి.</string>
+    <string name="add_new_mantra">కొత్త మంత్రాన్ని జోడించండి</string>
+    <string name="start_japa">జపం ప్రారంభించండి</string>
+    <string name="export">ఎగుమతి చేయి</string>
+    <string name="export_report_whatsapp">వాట్సాప్ ద్వారా రిపోర్ట్ షేర్ చేయండి</string>
+    <string name="share_whatsapp_msg">వాట్సాప్ సందేశాన్ని షేర్ చేయండి</string>
+    <string name="share_japa_report">జప నివేదికను షేర్ చేయండి</string>
+    <string name="privacy_policy">గోప్యతా విధానం</string>
+    <string name="privacy_policy_desc">జప కౌంటర్ 100% వ్యక్తిగతమైనది మరియు ఆఫ్‌లైన్ అప్లికేషన్. మేము ఎటువంటి వ్యక్తిగత డేటాను సేకరించము. మీ జప సాధన చరిత్ర, మంత్రాలు మరియు వాయిస్ రికార్డింగ్‌లు మీ ఫోన్‌లో మాత్రమే సేవ్ చేయబడతాయి.</string>
+
+    <!-- Actions -->
+    <string name="add_mantra">మంత్రాన్ని జోడించండి</string>
+    <string name="edit_mantra">మంత్రాన్ని సవరించండి</string>
+    <string name="delete">తొలగించండి</string>
+    <string name="cancel">రద్దు చేయండి</string>
+    <string name="save">సేవ్ చేయండి</string>
+    <string name="reset">రీసెట్ చేయండి</string>
+    <string name="language">భాష</string>
+</resources>

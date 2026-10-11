@@ -1,0 +1,163 @@
+<resources>
+    <string name="app_name">ಜಪ ಕೌಂಟರ್</string>
+    <string name="app_tagline">ಶಾಂತಿಯುತ ಜಪ ಸಾಧನೆ</string>
+
+    <!-- Onboarding -->
+    <string name="select_language">ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="choose_preferred_language">ನಿಮ್ಮ ಜಪ ಸಾಧನೆಗಾಗಿ ಆದ್ಯತೆಯ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ:</string>
+    <string name="get_started">ಪ್ರಾರಂಭಿಸಿ</string>
+    <string name="confirm_and_continue">ದೃಢೀಕರಿಸಿ ಮತ್ತು ಮುಂದುವರಿಸಿ</string>
+
+    <!-- Navigation / Menu -->
+    <string name="menu">ಮೆನು</string>
+    <string name="home">ಮುಖಪುಟ</string>
+    <string name="mantras">ಮಂತ್ರಗಳು</string>
+    <string name="japa_history">ಜಪ ಇತಿಹಾಸ</string>
+    <string name="statistics">ಅಂಕಿಅಂಶಗಳು</string>
+    <string name="settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="auto_japa_module">ಆಟೋ ಜಪ ಮಾಡ್ಯೂಲ್</string>
+    <string name="share_app">ಅಪ್ಲಿಕೇಶನ್ ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="about_app">ಅಪ್ಲಿಕೇಶನ್ ಕುರಿತು</string>
+    <string name="modules_and_practice">ಮಾಡ್ಯೂಲ್‌ಗಳು &amp; ಸಾಧನೆ</string>
+    <string name="auto_japa_subtitle">ಆಡಿಯೋ ನಿಯಂತ್ರಣದೊಂದಿಗೆ ಹ್ಯಾಂಡ್ಸ್-ಫ್ರೀ ಆಟೋ ಜಪ</string>
+    <string name="mantras_subtitle">ನಿಮ್ಮ ಮಂತ್ರಗಳು ಮತ್ತು ಧ್ವನಿ ರೆಕಾರ್ಡಿಂಗ್‌ಗಳನ್ನು ನಿರ್ವಹಿಸಿ</string>
+    <string name="history_subtitle">ದಿನಾಂಕವಾರು ಜಪ ಸಾಧನೆಯನ್ನು ವೀಕ್ಷಿಸಿ</string>
+    <string name="stats_subtitle">ಒಟ್ಟು ಎಣಿಕೆ ಮತ್ತು ಸಾಧನೆಯ ಸರಣಿ ವೀಕ್ಷಿಸಿ</string>
+    <string name="settings_subtitle">ವೈಬ್ರೇಶನ್, ಶಬ್ದಗಳು ಮತ್ತು ಥೀಮ್‌ಗಳು</string>
+    <string name="application_section">ಅಪ್ಲಿಕೇಶನ್ విభಾಗ</string>
+    <string name="share_subtitle">ಸ್ನೇಹಿತರು ಮತ್ತು ಕುಟುಂಬದವರನ್ನು ಆಹ್ವಾನಿಸಿ</string>
+    <string name="about_subtitle">ಆವೃತ್ತಿ 1.0.0 • ಮಾಹಿತಿ</string>
+    <string name="privacy_policy_subtitle">ನಮ್ಮ ಗೌಪ್ಯತಾ ನೀತಿಯನ್ನು ಓದಿ</string>
+
+    <!-- Main Screens -->
+    <string name="good_morning">ಶುಭೋದಯ</string>
+    <string name="recent_mantra">ಇತ್ತೀಚಿನ ಮಂತ್ರ</string>
+    <string name="todays_japa_progress">ಇಂದಿನ ಜಪ ಪ್ರಗತಿ</string>
+    <string name="continue_japa">ಜಪ ಮುಂದುವರಿಸಿ</string>
+    <string name="tap_to_count">ಎಣಿಸಲು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string name="total_japa">ಒಟ್ಟು ಜಪ</string>
+    <string name="total_malas">ಒಟ್ಟು ಮಾಲೆಗಳು</string>
+    <string name="current_streak">ಪ್ರಸ್ತುತ ಸರಣಿ</string>
+    <string name="longest_streak">ದೀರ್ಘ ಸರಣಿ</string>
+    <string name="round_count">ಸುತ್ತುಗಳ ಸಂಖ್ಯೆ</string>
+    <string name="target">ಗುರಿ</string>
+    <string name="target_goal">ಗುರಿ ಸಂಖ್ಯೆ</string>
+    <string name="mala_size">ಮಾಲೆಯ ಗಾತ್ರ</string>
+    <string name="reps">ಜಪಗಳು</string>
+    <string name="goal">ಗುರಿ</string>
+    <string name="days">ದಿನಗಳು</string>
+
+    <!-- Empty State -->
+    <string name="no_mantra_selected">ಯಾವ ಮಂತ್ರವನ್ನು ಆಯ್ಕೆ ಮಾಡಲಾಗಿಲ್ಲ</string>
+    <string name="no_mantra_selected_auto_desc">ನಿಮ್ಮ ಹ್ಯಾಂಡ್ಸ್-ಫ್ರೀ ಆಟೋ ಜಪ ಸಾಧನೆಯನ್ನು ಪ್ರಾರಂಭಿಸಲು ಮಂತ್ರವನ್ನು ಆಯ್ಕೆಮಾಡಿ ಅಥವಾ ರಚಿಸಿ.</string>
+    <string name="no_mantra_selected_desc">ನಿಮ್ಮ ಜಪ ಸಾಧನೆಯನ್ನು ಪ್ರಾರಂಭಿಸಲು ಮಂತ್ರವನ್ನು ಆಯ್ಕೆಮಾಡಿ లేదా ರಚಿಸಿ.</string>
+    <string name="automated_audio_chanting">ಸ್ವಯಂಚಾಲಿತ ಆಡಿಯೋ ಜಪ</string>
+    <string name="automated_audio_chanting_desc">ಪ್ರತಿ ಜಪಕ್ಕಾಗಿ ಧ್ವನಿ ಆಡಿಯೋ ಅಥವಾ ಪಠ್ಯದಿಂದ ಭಾಷಣವನ್ನು ಆಲಿಸಿ.</string>
+    <string name="mindful_counting">ಗಮನದ ಎಣಿಕೆ</string>
+    <string name="mindful_counting_desc">ಪುನರಾವರ್ತನೆಗಳು ಮತ್ತು ಪೂರ್ಣಗೊಂಡ ಮಾಲೆಗಳನ್ನು ಸುಲಭವಾಗಿ ಟ್ರ್ಯಾಕ್ ಮಾಡಿ.</string>
+    <string name="custom_pace_buffer">ಅನುಕೂಲಕರ ವೇಗ ಮತ್ತು ಮಧ್ಯಂತರ</string>
+    <string name="custom_pace_buffer_desc">ನಿಮ್ಮ ಧ್ಯಾನದ ಹರಿವಿಗೆ ತಕ್ಕಂತೆ ಜಪಗಳ ನಡುವಿನ ಮಧ್ಯಂತರವನ್ನು ಹೊಂದಿಸಿ.</string>
+    <string name="go_back">ಹಿಂದಕ್ಕೆ ಹೋಗಿ</string>
+
+    <!-- Modes & Controls -->
+    <string name="switch_to_auto_japa">ಆಟೋ ಜಪಕ್ಕೆ ಬದಲಾಯಿಸಿ</string>
+    <string name="switch_to_manual_japa">ಮ್ಯಾನುಯಲ್ ಜಪಕ್ಕೆ ಬದಲಾಯಿಸಿ</string>
+    <string name="start_auto_japa">ಆಟೋ ಜಪ ಪ್ರಾರಂಭಿಸಿ</string>
+    <string name="pause_auto_japa">ಆಟೋ ಜಪ ವಿರಾಮಗೊಳಿಸಿ</string>
+    <string name="auto_playing">ಆಟೋ ಪ್ಲೇ ಆಗುತ್ತಿದೆ</string>
+    <string name="auto_japa_paused">ಆಟೋ ಜಪ ವಿರಾಮಗೊಳಿಸಲಾಗಿದೆ</string>
+    <string name="mala_round">ಮಾಲೆ / ರೌಂಡ್</string>
+    <string name="buffer_delay">ಜಪಗಳ ನಡುವಿನ ಸಮಯದ ವಿಳಂಬ:</string>
+    <string name="mantra_voice_audio">ಮಂತ್ರ ಧ್ವನಿ ಆಡಿಯೋ:</string>
+    <string name="single_japa_timer">ಒಂದು ಜಪ ಟೈಮರ್:</string>
+    <string name="per_chant">ಪ್ರತಿ ಜಪಕ್ಕೆ</string>
+    <string name="voice">ಧ್ವನಿ</string>
+    <string name="buffer">ಮಧ್ಯಂತರ</string>
+    <string name="next_japa_in">ಮುಂದಿನ ಜಪ</string>
+
+    <!-- Session & Dialogues -->
+    <string name="congratulations">ಅಭಿನಂದನೆಗಳು!</string>
+    <string name="session_complete">ಸೇಶನ್ ಪೂರ್ಣಗೊಂಡಿದೆ</string>
+    <string name="finish_session">ಸೇಶನ್ ಮುಕ್ತಾಯಗೊಳಿಸಿ</string>
+    <string name="session_details">ಸೇಶನ್ ವಿವರಗಳು</string>
+    <string name="practice_breakdown">ಸಾಧನೆಯ ವಿವರಗಳು</string>
+    <string name="timestamp_info">ಸಮಯ ಮತ್ತು ಸೇಶನ್ ಮಾಹಿತಿ</string>
+    <string name="start_time">ಪ್ರಾರಂಭದ ಸಮಯ</string>
+    <string name="end_time">ಮುಕ್ತಾಯದ ಸಮಯ</string>
+    <string name="time_consumed">ತೆಗೆದುಕೊಂಡ ಸಮಯ</string>
+    <string name="average_pace">ಸರಾಸರಿ ವೇಗ</string>
+    <string name="date">ದಿನಾಂಕ</string>
+    <string name="delete_session">ಸೇಶನ್ ಅಳಿಸಬೇಕೆ?</string>
+    <string name="delete_session_confirm_message">ನೀವು ಖಂಡಿತವಾಗಿ ಈ ಜಪ ಸೇಶನ್ ದಾಖಲೆಯನ್ನು ಅಳಿಸಲು ಬಯಸುತ್ತೀರಾ?</string>
+    <string name="exit_japa_session_title">ಜಪ ಸೇಶನ್ ನಿರ್ಗಮಿಸಿ ಉಳಿಸಬೇಕೆ?</string>
+    <string name="exit_japa_session_desc">ಸಕ್ರಿಯ ಜಪ ಸೇಶನ್ ಪ್ರಗತಿಯಲ್ಲಿದೆ. ನಿಮ್ಮ ಸೇಶನ್ ಉಳಿಸಿ ಪೂರ್ಣಗೊಳಿಸಲು ಬಯಸುತ್ತೀರಾ?</string>
+    <string name="save_and_exit">ಉಳಿಸಿ ಮತ್ತು ನಿರ್ಗಮಿಸಿ</string>
+    <string name="discard_and_exit">ತಿರಸ್ಕರಿಸಿ ಮತ್ತು ನಿರ್ಗಮಿಸಿ</string>
+    <string name="reset_session_desc">ನಿಮ್ಮ ಪ್ರಸ್ತುತ ಜಪ ಸೇಶನ್ ಮರುಹೊಂದಿಸಲು ನೀವು ಖಂಡಿತವಾಗಿ ಬಯಸುತ್ತೀರಾ? ಇದು ಎಣಿಕೆಯನ್ನು 0 ಗೆ ಮರುಹೊಂದಿಸುತ್ತದೆ.</string>
+    <string name="total_repetitions">ಒಟ್ಟು ಪುನರಾವರ್ತನೆಗಳು</string>
+    <string name="completed_malas_rounds">ಪೂರ್ಣಗೊಂಡ ಮಾಲೆಗಳು (ರೌಂಡ್‌ಗಳು)</string>
+    <string name="duration">ಅವಧಿ</string>
+    <string name="done">ಆಯಿತು</string>
+    <string name="confirm_language_selection">ಭಾಷೆಯ ಆಯ್ಕೆಯನ್ನು ದೃಢೀಕರಿಸಿ</string>
+    <string name="confirm_language_change">ಭಾಷೆ ಬದಲಾವಣೆಯನ್ನು ದೃಢೀಕರಿಸಿ</string>
+    <string name="confirm">ದೃಢೀಕರಿಸಿ</string>
+    <string name="reset_session_title">ಸೇಶನ್ ಮರುಹೊಂದಿಸಬೇಕೆ?</string>
+
+    <!-- Mantra Dialog -->
+    <string name="delete_mantra_title">ಮಂತ್ರ ಅಳಿಸಬೇಕೆ?</string>
+    <string name="delete_mantra_desc">ನೀವು ಖಂಡಿತವಾಗಿ ಈ ಮಂತ್ರವನ್ನು ಅಳಿಸಲು ಬಯಸುತ್ತೀರಾ?</string>
+    <string name="voice_recognized_msg">ಧ್ವನಿ ಗುರುತಿಸಲಾಗಿದೆ! ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.</string>
+    <string name="name">ಹೆಸರು</string>
+    <string name="full_mantra_optional">ಪೂರ್ಣ ಮಂತ್ರ (ಐಚ್ಛಿಕ)</string>
+    <string name="record_mantra_voice">ಮಂತ್ರ ಧ್ವನಿ ರೆಕಾರ್ಡ್ ಮಾಡಿ:</string>
+    <string name="record_audio">ಆಡಿಯೋ ರೆಕಾರ್ಡ್ ಮಾಡಿ</string>
+    <string name="re_record">ಮತ್ತೆ ರೆಕಾರ್ಡ್ ಮಾಡಿ</string>
+    <string name="stop_recording">ರೆಕಾರ್ಡಿಂಗ್ ನಿಲ್ಲಿಸಿ</string>
+    <string name="confirm_and_save">ದೃಢೀಕರಿಸಿ ಉಳಿಸಿ</string>
+    <string name="voice_recorded">ಧ್ವನಿ ರೆಕಾರ್ಡ್ ಆಗಿದೆ</string>
+    <string name="view_details">ವಿವರಗಳನ್ನು ವೀಕ್ಷಿಸಿ</string>
+    <string name="mantra_details">ಮಂತ್ರದ ವಿವರಗಳು</string>
+
+    <!-- Preferences & Settings -->
+    <string name="counting">ಎಣಿಕೆ</string>
+    <string name="haptic_feedback">ಹ್ಯಾಪ್ಟಿಕ್ ಪ್ರತಿಕ್ರಿಯೆ</string>
+    <string name="haptic_feedback_desc">ಎಣಿಕೆ ಮತ್ತು ಮಾಲೆ ಪೂರ್ಣಗೊಂಡಾಗ ವೈಬ್ರೇಟ್ ಮಾಡಿ</string>
+    <string name="counting_sound">ಎಣಿಕೆಯ ಶಬ್ದ</string>
+    <string name="counting_sound_desc">ಪ್ರತಿ ಎಣಿಕೆಯಲ್ಲಿ ಶಬ್ದವನ್ನು ಪ್ಲೇ ಮಾಡಿ</string>
+    <string name="mala_completion_sound">ಮಾಲೆ ಪೂರ್ಣಗೊಳಿಸುವಿಕೆಯ ಶಬ್ದ</string>
+    <string name="mala_completion_sound_desc">ಮಾಲೆ ಪೂರ್ಣಗೊಂಡಾಗ ಶಬ್ದವನ್ನು ಪ್ಲೇ ಮಾಡಿ</string>
+    <string name="defaults">ಡಿಫಾಲ್ಟ್‌ಗಳು</string>
+    <string name="default_mala_size">ಡಿಫಾಲ್ಟ್ ಮಾಲೆಯ ಗಾತ್ರ</string>
+    <string name="daily_goal">ದೈನಂದಿನ ಗುರಿ</string>
+    <string name="appearance">ಗೋಚರತೆ</string>
+    <string name="theme_mode">ಥೀಮ್ ಮೋಡ್</string>
+    <string name="about_and_application">ಅಪ್ಲಿಕೇಶನ್ ಕುರಿತು</string>
+
+    <!-- Home & Analytics -->
+    <string name="total_malas_today">ಇಂದು ಒಟ್ಟು ಮಾಲೆಗಳು</string>
+    <string name="recent_sessions_today">ಇಂದಿನ ಇತ್ತೀಚಿನ ಸೇಶನ್‌ಗಳು</string>
+    <string name="no_sessions_today">ಇಂದು ഇതുವರೆಗೆ ಯಾವುದೇ ಸೇಶನ್ ದಾಖಲಾಗಿಲ್ಲ.</string>
+    <string name="no_sessions_completed_today">ಇಂದು ಯಾವುದೇ ಸೇಶನ್ ಪೂರ್ಣಗೊಂಡಿಲ್ಲ</string>
+    <string name="start_practice_prompt">ನಿಮ್ಮ ದೈನಂದಿನ ಜಪ ಸಾಧನೆಯನ್ನು ಪ್ರಾರಂಭಿಸಿ ಮಾಲೆಗಳನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ.</string>
+    <string name="daily_target_achieved">ದೈನಂದಿನ ಗುರಿ ತಲುಪಿದೆ</string>
+    <string name="select_japa_mantra">ಜಪ ಮಂತ್ರವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="which_mantra_prompt">ನೀವು ಯಾವ ಮಂತ್ರವನ್ನು ಜಪಿಸಲು ಬಯಸುತ್ತೀರಿ?</string>
+    <string name="no_saved_mantras">ಯಾವುದೇ ಮಂತ್ರಗಳಿಲ್ಲ. ರಚಿಸಲು \'+\' ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string name="add_new_mantra">ಹೊಸ ಮಂತ್ರ ಸೇರಿಸಿ</string>
+    <string name="start_japa">ಜಪ ಪ್ರಾರಂಭಿಸಿ</string>
+    <string name="export">ರಫ್ತು</string>
+    <string name="export_report_whatsapp">ವಾಟ್ಸಾಪ್ ಮೂಲಕ ವರದಿ ಕಳುಹಿಸಿ</string>
+    <string name="share_whatsapp_msg">ವಾಟ್ಸಾಪ್ ಸಂದೇಶ ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="share_japa_report">ಜಪ ವರದಿ ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="privacy_policy">ಗೌಪ್ಯತಾ ನೀತಿ</string>
+    <string name="privacy_policy_desc">ಜಪ ಕೌಂಟರ್ 100% ಖಾಸಗಿ ಮತ್ತು ಆಫ್‌ಲೈನ್ ಅಪ್ಲಿಕೇಶನ್ ಆಗಿದೆ. ನಾವು ಯಾವುದೇ ವೈಯಕ್ತಿಕ ಡೇಟಾವನ್ನು ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ. ನಿಮ್ಮ ಎಲ್ಲಾ ಜಪ ಇತಿಹಾಸ, ಮಂತ್ರಗಳು ಮತ್ತು ಧ್ವನಿ ರೆಕಾರ್ಡಿಂಗ್‌ಗಳು ನಿಮ್ಮ ಸಾಧನದಲ್ಲಿ ಮಾತ್ರ ಸಂಗ್ರಹವಾಗುತ್ತವೆ.</string>
+
+    <!-- Actions -->
+    <string name="add_mantra">ಮಂತ್ರ ಸೇರಿಸಿ</string>
+    <string name="edit_mantra">ಮಂತ್ರ ಸಂಪಾದಿಸಿ</string>
+    <string name="delete">ಅಳಿಸಿ</string>
+    <string name="cancel">ರದ್ದುಗೊಳಿಸಿ</string>
+    <string name="save">ಸೇವ್ ಮಾಡಿ</string>
+    <string name="reset">ಮರುಹೊಂದಿಸಿ</string>
+    <string name="language">ಭಾಷೆ</string>
+</resources>

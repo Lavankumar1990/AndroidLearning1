@@ -1,0 +1,163 @@
+<resources>
+    <string name="app_name">ஜப கவுண்டர்</string>
+    <string name="app_tagline">அமைதியான ஜப சாதனை</string>
+
+    <!-- Onboarding -->
+    <string name="select_language">மொழியைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="choose_preferred_language">உங்கள் ஜப பயிற்சிக்கு விரும்பிய மொழியைத் தேர்ந்தெடுக்கவும்:</string>
+    <string name="get_started">தொடங்குங்கள்</string>
+    <string name="confirm_and_continue">உறுதிசெய்து தொடரவும்</string>
+
+    <!-- Navigation / Menu -->
+    <string name="menu">பட்டி</string>
+    <string name="home">முகப்பு</string>
+    <string name="mantras">மந்திரங்கள்</string>
+    <string name="japa_history">ஜப வரலாறு</string>
+    <string name="statistics">புள்ளிவிவரங்கள்</string>
+    <string name="settings">அமைப்புகள்</string>
+    <string name="auto_japa_module">ஆட்டோ ஜப தொகுதி</string>
+    <string name="share_app">செயலியைப் பகிரவும்</string>
+    <string name="about_app">செயலியைப் பற்றி</string>
+    <string name="modules_and_practice">தொகுதிகள் &amp; பயிற்சி</string>
+    <string name="auto_japa_subtitle">ஆடியோ இடைவெளியுடன் ஹேண்ட்ஸ்-ஃப்ரீ ஆட்டோ ஜபம்</string>
+    <string name="mantras_subtitle">உங்கள் மந்திரங்கள் மற்றும் குரல் பதிவுகளை நிர்வகிக்கவும்</string>
+    <string name="history_subtitle">தேதி வாரியாக கடந்த அமர்வுகளைப் பார்க்கவும்</string>
+    <string name="stats_subtitle">மொத்த எண்ணிக்கைகள் மற்றும் சாதனைகளைக் காண்க</string>
+    <string name="settings_subtitle">அதிர்வுகள், ஒலிகள் மற்றும் தீம்கள்</string>
+    <string name="application_section">செயலி பிரிவு</string>
+    <string name="share_subtitle">நண்பர்கள் மற்றும் குடும்பத்தினரை அழைக்கவும்</string>
+    <string name="about_subtitle">பதிப்பு 1.0.0 • தகவல்கள்</string>
+    <string name="privacy_policy_subtitle">எங்கள் தனியுரிமைக் கொள்கையைப் படிக்கவும்</string>
+
+    <!-- Main Screens -->
+    <string name="good_morning">காலை வணக்கம்</string>
+    <string name="recent_mantra">சமீபத்திய மந்திரம்</string>
+    <string name="todays_japa_progress">இன்றைய ஜப முன்னேற்றம்</string>
+    <string name="continue_japa">ஜபத்தைத் தொடரவும்</string>
+    <string name="tap_to_count">எண்ணத் தட்டவும்</string>
+    <string name="total_japa">மொத்த ஜபம்</string>
+    <string name="total_malas">மொத்த மாலைகள்</string>
+    <string name="current_streak">தற்போதைய சாதனை தொடர்</string>
+    <string name="longest_streak">நீண்ட சாதனை தொடர்</string>
+    <string name="round_count">சுற்றுகளின் எண்ணிக்கை</string>
+    <string name="target">இலக்கு</string>
+    <string name="target_goal">இலக்கு எண்ணிக்கை</string>
+    <string name="mala_size">மாலை அளவு</string>
+    <string name="reps">ஜபங்கள்</string>
+    <string name="goal">இலக்கு</string>
+    <string name="days">நாட்கள்</string>
+
+    <!-- Empty State -->
+    <string name="no_mantra_selected">மந்திரம் தேர்ந்தெடுக்கப்படவில்லை</string>
+    <string name="no_mantra_selected_auto_desc">உங்கள் ஹேண்ட்ஸ்-ஃப்ரீ ஆட்டோ ஜப பயிற்சியைத் தொடங்க மந்திரத்தைத் தேர்ந்தெடுக்கவும் அல்லது உருவாக்கவும்.</string>
+    <string name="no_mantra_selected_desc">உங்கள் ஜப பயிற்சியைத் தொடங்க மந்திரத்தைத் தேர்ந்தெடுக்கவும் அல்லது உருவாக்கவும்.</string>
+    <string name="automated_audio_chanting">தானியங்கி ஆடியோ ஜபம்</string>
+    <string name="automated_audio_chanting_desc">ஒவ்வொரு ஜபத்திற்கும் குரல் ஆடியோ அல்லது உரையிலிருந்து பேச்சு கேட்கவும்.</string>
+    <string name="mindful_counting">கவனமான எண்ணுதல்</string>
+    <string name="mindful_counting_desc">மீண்டும் மீண்டும் செய்யும் எண்ணிக்கை மற்றும் முடிந்த மாலைகளை எளிதாகக் கண்காணிக்கவும்.</string>
+    <string name="custom_pace_buffer">விருப்பமான வேகம் மற்றும் இடைவெளி</string>
+    <string name="custom_pace_buffer_desc">உங்கள் தியான ஓட்டத்திற்கு ஏற்ப ஜபங்களுக்கு இடையே இடைவெளியை அமைக்கவும்.</string>
+    <string name="go_back">பின்னால் செல்</string>
+
+    <!-- Modes & Controls -->
+    <string name="switch_to_auto_japa">ஆட்டோ ஜபத்திற்கு மாறவும்</string>
+    <string name="switch_to_manual_japa">மேனுவல் ஜபத்திற்கு மாறவும்</string>
+    <string name="start_auto_japa">ஆட்டோ ஜபத்தைத் தொடங்கு</string>
+    <string name="pause_auto_japa">ஆட்டோ ஜபத்தை இடைநிறுத்து</string>
+    <string name="auto_playing">ஆட்டோ இயங்குகிறது</string>
+    <string name="auto_japa_paused">ஆட்டோ ஜபம் இடைநிறுத்தப்பட்டது</string>
+    <string name="mala_round">மாலை / சுற்று</string>
+    <string name="buffer_delay">ஜபங்களுக்கு இடையே இடைவெளி தாமதம்:</string>
+    <string name="mantra_voice_audio">மந்திர குரல் ஆடியோ:</string>
+    <string name="single_japa_timer">ஒரு ஜப டைமர்:</string>
+    <string name="per_chant">ஒவ்வொரு ஜபத்திற்கும்</string>
+    <string name="voice">குரல்</string>
+    <string name="buffer">இடைவெளி</string>
+    <string name="next_japa_in">அடுத்த ஜபம்</string>
+
+    <!-- Session & Dialogues -->
+    <string name="congratulations">வாழ்த்துக்கள்!</string>
+    <string name="session_complete">அமர்வு முடிந்தது</string>
+    <string name="finish_session">அமர்வை முடி</string>
+    <string name="session_details">அமர்வு விவரங்கள்</string>
+    <string name="practice_breakdown">பயிற்சி விவரங்கள்</string>
+    <string name="timestamp_info">நேரம் மற்றும் அமர்வு தகவல்</string>
+    <string name="start_time">தொடங்கும் நேரம்</string>
+    <string name="end_time">முடியும் நேரம்</string>
+    <string name="time_consumed">எடுத்துக்கொண்ட நேரம்</string>
+    <string name="average_pace">சராசரி வேகம்</string>
+    <string name="date">தேதி</string>
+    <string name="delete_session">அமர்வை நீக்கவா?</string>
+    <string name="delete_session_confirm_message">இந்த ஜப அமர்வு பதிவை நீக்க நிச்சயமாக விரும்புகிறீர்களா?</string>
+    <string name="exit_japa_session_title">ஜப அமர்வை சேமித்து வெளியேறவா?</string>
+    <string name="exit_japa_session_desc">செயலில் உள்ள ஜப அமர்வு உள்ளது. உங்கள் அமர்வை சேமித்து முடிக்க விரும்புகிறீர்களா?</string>
+    <string name="save_and_exit">சேமித்து வெளியேறு</string>
+    <string name="discard_and_exit">நிராகரித்து வெளியேறு</string>
+    <string name="reset_session_desc">உங்கள் தற்போதைய ஜப அமர்வை மீட்டமைக்க நிச்சயமாக விரும்புகிறீர்களா? இது எண்ணிக்கையை 0 ஆக மாற்றும்.</string>
+    <string name="total_repetitions">மொத்த ஆவர்த்தனங்கள்</string>
+    <string name="completed_malas_rounds">முடிந்த மாலைகள் (சுற்றுகள்)</string>
+    <string name="duration">காலஅளவு</string>
+    <string name="done">முடிந்தது</string>
+    <string name="confirm_language_selection">மொழி தேர்வை உறுதிப்படுத்தவும்</string>
+    <string name="confirm_language_change">மொழி மாற்றத்தை உறுதிப்படுத்தவும்</string>
+    <string name="confirm">உறுதிசெய்</string>
+    <string name="reset_session_title">அமர்வை மீட்டமைக்கவா?</string>
+
+    <!-- Mantra Dialog -->
+    <string name="delete_mantra_title">மந்திரத்தை நீக்கவா?</string>
+    <string name="delete_mantra_desc">இந்த மந்திரத்தை நீக்க நிச்சயமாக விரும்புகிறீர்களா?</string>
+    <string name="voice_recognized_msg">குரல் கண்டறியப்பட்டது! விவரங்களை மதிப்பாய்வு செய்யவும்.</string>
+    <string name="name">பெயர்</string>
+    <string name="full_mantra_optional">முழு மந்திரம் (விருப்பமானது)</string>
+    <string name="record_mantra_voice">மந்திர குரலை பதிவு செய்யுங்கள:</string>
+    <string name="record_audio">ஆடியோ பதிவு செய்</string>
+    <string name="re_record">மீண்டும் பதிவு செய்</string>
+    <string name="stop_recording">பதிவை நிறுத்து</string>
+    <string name="confirm_and_save">உறுதிசெய்து சேமி</string>
+    <string name="voice_recorded">குரல் பதிவு செய்யப்பட்டது</string>
+    <string name="view_details">விவரங்களைப் பார்க்கவும்</string>
+    <string name="mantra_details">மந்திர விவரங்கள்</string>
+
+    <!-- Preferences & Settings -->
+    <string name="counting">எண்ணுதல்</string>
+    <string name="haptic_feedback">ஹேப்டிக் பின்னூட்டம்</string>
+    <string name="haptic_feedback_desc">எண்ணிக்கை மற்றும் மாலை முடிவில் அதிர்வுறும்</string>
+    <string name="counting_sound">எண்ணும் ஒலி</string>
+    <string name="counting_sound_desc">ஒவ்வொரு எண்ணிக்கையிலும் ஒலியை இயக்கு</string>
+    <string name="mala_completion_sound">மாலை நிறைவு ஒலி</string>
+    <string name="mala_completion_sound_desc">ஒரு மாலை முடியும் போது ஒலியை இயக்கு</string>
+    <string name="defaults">இயல்புநிலைகள்</string>
+    <string name="default_mala_size">இயல்புநிலை மாலை அளவு</string>
+    <string name="daily_goal">தினசரி இலக்கு</string>
+    <string name="appearance">தோற்றம்</string>
+    <string name="theme_mode">தீம் முறை</string>
+    <string name="about_and_application">செயலி பற்றிய தகவல்கள்</string>
+
+    <!-- Home & Analytics -->
+    <string name="total_malas_today">இன்று மொத்த மாலைகள்</string>
+    <string name="recent_sessions_today">இன்றைய சமீபத்திய அமர்வுகள்</string>
+    <string name="no_sessions_today">இன்று இதுவரை எந்த அமர்வும் பதிவு செய்யப்படவில்லை.</string>
+    <string name="no_sessions_completed_today">இன்று எந்த அமர்வும் முடிவடையவில்லை</string>
+    <string name="start_practice_prompt">உங்கள் தினசரி ஜப பயிற்சியைத் தொடங்கி மாலைகளைக் கண்காணிக்கவும்.</string>
+    <string name="daily_target_achieved">தினசரி இலக்கு எட்டப்பட்டது</string>
+    <string name="select_japa_mantra">ஜப மந்திரத்தைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="which_mantra_prompt">எந்த மந்திரத்தை நீங்கள் பயிற்சி செய்ய விரும்புகிறீர்கள்?</string>
+    <string name="no_saved_mantras">சேமிக்கப்பட்ட மந்திரங்கள் எதுவும் இல்லை. உருவாக்க \'+\' தட்டவும்.</string>
+    <string name="add_new_mantra">புதிய மந்திரத்தைச் சேர்க்கவும்</string>
+    <string name="start_japa">ஜபத்தைத் தொடங்கு</string>
+    <string name="export">ஏற்றுமதி</string>
+    <string name="export_report_whatsapp">வாட்ஸ்அப் மூலம் அறிக்கை அனுப்பு</string>
+    <string name="share_whatsapp_msg">வாட்ஸ்அப் செய்தியைப் பகிர்</string>
+    <string name="share_japa_report">ஜப அறிக்கையைப் பகிரவும்</string>
+    <string name="privacy_policy">தனியுரிமைக் கொள்கை</string>
+    <string name="privacy_policy_desc">ஜப கவுண்டர் 100% தனிப்பட்டது மற்றும் ஆஃப்லைன் செயலி. நாங்கள் எந்த தனிப்பட்ட தரவையும் சேகரிப்பதில்லை. உங்கள் ஜப வரலாறு, மந்திரங்கள் மற்றும் குரல் பதிவுகள் உங்கள் சாதனத்தில் மட்டுமே சேமிக்கப்படும்.</string>
+
+    <!-- Actions -->
+    <string name="add_mantra">மந்திரத்தைச் சேர்க்கவும்</string>
+    <string name="edit_mantra">மந்திரத்தைத் திருத்தவும்</string>
+    <string name="delete">நீக்கு</string>
+    <string name="cancel">ரத்து செய்</string>
+    <string name="save">சேமி</string>
+    <string name="reset">மீட்டமை</string>
+    <string name="language">மொழி</string>
+</resources>

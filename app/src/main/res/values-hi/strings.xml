@@ -1,0 +1,163 @@
+<resources>
+    <string name="app_name">जप काउंटर</string>
+    <string name="app_tagline">शांतिपूर्ण जप साधना</string>
+
+    <!-- Onboarding -->
+    <string name="select_language">भाषा चुनें</string>
+    <string name="choose_preferred_language">अपनी जप साधना के लिए अपनी पसंदीदा भाषा चुनें:</string>
+    <string name="get_started">शुरू करें</string>
+    <string name="confirm_and_continue">पुष्टि करें और जारी रखें</string>
+
+    <!-- Navigation / Menu -->
+    <string name="menu">मेनू</string>
+    <string name="home">होम</string>
+    <string name="mantras">मंत्र</string>
+    <string name="japa_history">जप इतिहास</string>
+    <string name="statistics">आंकड़े</string>
+    <string name="settings">सेटिंग्स</string>
+    <string name="auto_japa_module">ऑटो जप मॉड्यूल</string>
+    <string name="share_app">ऐप शेयर करें</string>
+    <string name="about_app">ऐप के बारे में</string>
+    <string name="modules_and_practice">मॉड्यूल और साधना</string>
+    <string name="auto_japa_subtitle">ऑडियो गति के साथ हैंड्स-फ्री ऑटो जप</string>
+    <string name="mantras_subtitle">अपने मंत्र और वॉयस रिकॉर्डिंग प्रबंधित करें</string>
+    <string name="history_subtitle">तिथि के अनुसार पिछले सत्र देखें</string>
+    <string name="stats_subtitle">कुल गिनती, मालाएं और लकीर देखें</string>
+    <string name="settings_subtitle">कंपन, ध्वनियां और थीम</string>
+    <string name="application_section">एप्लिकेशन</string>
+    <string name="share_subtitle">दोस्तों और परिवार को आमंत्रित करें</string>
+    <string name="about_subtitle">संस्करण 1.0.0 • जानकारी</string>
+    <string name="privacy_policy_subtitle">हमारी गोपनीयता नीति पढ़ें</string>
+
+    <!-- Main Screens -->
+    <string name="good_morning">शुभ प्रभात</string>
+    <string name="recent_mantra">हालिया मंत्र</string>
+    <string name="todays_japa_progress">आज की जप प्रगति</string>
+    <string name="continue_japa">जप जारी रखें</string>
+    <string name="tap_to_count">गिनने के लिए टैप करें</string>
+    <string name="total_japa">कुल जप</string>
+    <string name="total_malas">कुल मालाएं</string>
+    <string name="current_streak">वर्तमान लकीर</string>
+    <string name="longest_streak">सबसे लंबी लकीर</string>
+    <string name="round_count">राउंड की संख्या</string>
+    <string name="target">लक्ष्य</string>
+    <string name="target_goal">लक्ष्य संख्या</string>
+    <string name="mala_size">माला का आकार</string>
+    <string name="reps">जप</string>
+    <string name="goal">लक्ष्य</string>
+    <string name="days">दिन</string>
+
+    <!-- Empty State -->
+    <string name="no_mantra_selected">कोई मंत्र चयनित नहीं है</string>
+    <string name="no_mantra_selected_auto_desc">अपनी हैंड्स-फ्री ऑटो जप साधना शुरू करने के लिए कोई मंत्र चुनें या बनाएं।</string>
+    <string name="no_mantra_selected_desc">अपनी जप साधना शुरू करने के लिए कोई मंत्र चुनें या बनाएं।</string>
+    <string name="automated_audio_chanting">स्वचालित ऑडियो जप</string>
+    <string name="automated_audio_chanting_desc">प्रत्येक जप के लिए वॉयस ऑडियो या टेक्स्ट-टू-स्पीच सुनें।</string>
+    <string name="mindful_counting">ध्यानपूर्वक गिनती</string>
+    <string name="mindful_counting_desc">जप की संख्या और पूरी हुई मालाओं को आसानी से ट्रैक करें।</string>
+    <string name="custom_pace_buffer">कस्टम गति और बफर</string>
+    <string name="custom_pace_buffer_desc">अपने ध्यान के प्रवाह से मेल खाने के लिए जपों के बीच का अंतराल निर्धारित करें।</string>
+    <string name="go_back">वापस जाएं</string>
+
+    <!-- Modes & Controls -->
+    <string name="switch_to_auto_japa">ऑटो जप पर स्विच करें</string>
+    <string name="switch_to_manual_japa">मैनुअल जप पर स्विच करें</string>
+    <string name="start_auto_japa">ऑटो जप शुरू करें</string>
+    <string name="pause_auto_japa">ऑटो जप रोकें</string>
+    <string name="auto_playing">ऑटो चल रहा है</string>
+    <string name="auto_japa_paused">ऑटो जप रुका हुआ है</string>
+    <string name="mala_round">माला / राउंड</string>
+    <string name="buffer_delay">जपों के बीच बफर देरी:</string>
+    <string name="mantra_voice_audio">मंत्र वॉयस ऑडियो:</string>
+    <string name="single_japa_timer">एक जप टाइमर:</string>
+    <string name="per_chant">प्रति जप</string>
+    <string name="voice">वॉयस</string>
+    <string name="buffer">बफर</string>
+    <string name="next_japa_in">अगला जप</string>
+
+    <!-- Session & Dialogues -->
+    <string name="congratulations">बधाई हो!</string>
+    <string name="session_complete">सत्र पूरा हुआ</string>
+    <string name="finish_session">सत्र समाप्त करें</string>
+    <string name="session_details">सत्र विवरण</string>
+    <string name="practice_breakdown">साधना विवरण</string>
+    <string name="timestamp_info">समय और सत्र जानकारी</string>
+    <string name="start_time">प्रारंभ समय</string>
+    <string name="end_time">समाप्ति समय</string>
+    <string name="time_consumed">लिया गया समय</string>
+    <string name="average_pace">औसत गति</string>
+    <string name="date">दिनांक</string>
+    <string name="delete_session">सत्र हटाएं?</string>
+    <string name="delete_session_confirm_message">क्या आप वाकई इस जप सत्र को हटाना चाहते हैं?</string>
+    <string name="exit_japa_session_title">जप सत्र सहेजें और बाहर निकलें?</string>
+    <string name="exit_japa_session_desc">आपका एक जप सत्र प्रगति पर है। क्या आप अपने सत्र को सहेजना और पूरा करना चाहते हैं?</string>
+    <string name="save_and_exit">सहेजें और बाहर निकलें</string>
+    <string name="discard_and_exit">रद्द करें और बाहर निकलें</string>
+    <string name="reset_session_desc">क्या आप वाकई अपने वर्तमान जप सत्र को रीसेट करना चाहते हैं? यह आपकी गिनती 0 कर देगा।</string>
+    <string name="total_repetitions">कुल दोहराव</string>
+    <string name="completed_malas_rounds">पूरी हुई मालाएं (राउंड)</string>
+    <string name="duration">अवधि</string>
+    <string name="done">संपन्न</string>
+    <string name="confirm_language_selection">भाषा चयन की पुष्टि करें</string>
+    <string name="confirm_language_change">भाषा परिवर्तन की पुष्टि करें</string>
+    <string name="confirm">पुष्टि करें</string>
+    <string name="reset_session_title">सत्र रीसेट करें?</string>
+
+    <!-- Mantra Dialog -->
+    <string name="delete_mantra_title">मंत्र हटाएं?</string>
+    <string name="delete_mantra_desc">क्या आप वाकई इस मंत्र को हटाना चाहते हैं?</string>
+    <string name="voice_recognized_msg">वॉयस पहचाना गया! समीक्षा करें और पुष्टि करें।</string>
+    <string name="name">नाम</string>
+    <string name="full_mantra_optional">पूरा मंत्र (वैकल्पिक)</string>
+    <string name="record_mantra_voice">मंत्र वॉयस रिकॉर्ड करें:</string>
+    <string name="record_audio">ऑडियो रिकॉर्ड करें</string>
+    <string name="re_record">पुनः रिकॉर्ड करें</string>
+    <string name="stop_recording">रिकॉर्डिंग रोकें</string>
+    <string name="confirm_and_save">पुष्टि करें और सहेजें</string>
+    <string name="voice_recorded">वॉयस रिकॉर्ड हो गया</string>
+    <string name="view_details">विवरण देखें</string>
+    <string name="mantra_details">मंत्र विवरण</string>
+
+    <!-- Preferences & Settings -->
+    <string name="counting">गिनती</string>
+    <string name="haptic_feedback">हैप्टिक फीडबैक</string>
+    <string name="haptic_feedback_desc">गिनती और माला पूरी होने पर कंपन करें</string>
+    <string name="counting_sound">गिनती ध्वनि</string>
+    <string name="counting_sound_desc">प्रत्येक गिनती पर ध्वनि बजाएं</string>
+    <string name="mala_completion_sound">माला पूर्णता ध्वनि</string>
+    <string name="mala_completion_sound_desc">माला पूरी होने पर ध्वनि बजाएं</string>
+    <string name="defaults">डिफ़ॉल्ट</string>
+    <string name="default_mala_size">डिफ़ॉल्ट माला का आकार</string>
+    <string name="daily_goal">दैनिक लक्ष्य</string>
+    <string name="appearance">उपस्थिति</string>
+    <string name="theme_mode">थीम मोड</string>
+    <string name="about_and_application">ऐप के बारे में</string>
+
+    <!-- Home & Analytics -->
+    <string name="total_malas_today">आज कुल मालाएं</string>
+    <string name="recent_sessions_today">आज के हालिया सत्र</string>
+    <string name="no_sessions_today">आज अभी तक कोई सत्र दर्ज नहीं किया गया है।</string>
+    <string name="no_sessions_completed_today">आज कोई सत्र पूरा नहीं हुआ</string>
+    <string name="start_practice_prompt">मानसिक शांति और मालाओं को ट्रैक करने के लिए दैनिक जप शुरू करें।</string>
+    <string name="daily_target_achieved">दैनिक लक्ष्य प्राप्त हुआ</string>
+    <string name="select_japa_mantra">जप मंत्र चुनें</string>
+    <string name="which_mantra_prompt">आप किस मंत्र का जप करना चाहते हैं?</string>
+    <string name="no_saved_mantras">कोई सहेजा गया मंत्र नहीं मिला। नया बनाने के लिए \'+\' दबाएं।</string>
+    <string name="add_new_mantra">नया मंत्र जोड़ें</string>
+    <string name="start_japa">जप शुरू करें</string>
+    <string name="export">निर्यात</string>
+    <string name="export_report_whatsapp">व्हाट्सएप के माध्यम से रिपोर्ट भेजें</string>
+    <string name="share_whatsapp_msg">व्हाट्सएप संदेश शेयर करें</string>
+    <string name="share_japa_report">जप रिपोर्ट शेयर करें</string>
+    <string name="privacy_policy">गोपनीयता नीति</string>
+    <string name="privacy_policy_desc">जप काउंटर 100% व्यक्तिगत और ऑफलाइन ऐप है। हम कोई भी व्यक्तिगत डेटा एकत्र नहीं करते हैं। आपका सारा जप इतिहास, मंत्र और वॉयस रिकॉर्डिंग आपके फोन में ही सहेजी जाती है।</string>
+
+    <!-- Actions -->
+    <string name="add_mantra">मंत्र जोड़ें</string>
+    <string name="edit_mantra">मंत्र संपादित करें</string>
+    <string name="delete">हटाएं</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="save">सहेजें</string>
+    <string name="reset">रीसेट करें</string>
+    <string name="language">भाषा</string>
+</resources>

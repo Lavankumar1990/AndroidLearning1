@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "148328616499",
+    "project_id": "japacounter-84967",
+    "storage_bucket": "japacounter-84967.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:148328616499:android:509e08df8498df39d98946",
+        "android_client_info": {
+          "package_name": "com.nithyan.dailytasks"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUvjOf0R_iGMlTHB0FJC_4hFwgAb2hYi8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:148328616499:android:3036c84bdf422b3ed98946",
+        "android_client_info": {
+          "package_name": "com.nithyan.japacounter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUvjOf0R_iGMlTHB0FJC_4hFwgAb2hYi8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
