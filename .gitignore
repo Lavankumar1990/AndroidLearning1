@@ -26,3 +26,9 @@ Thumbs.db
 .externalNativeBuild
 .cxx
 /captures
+
+# Log files
+*.log
+
+# Package files
+*.jar
