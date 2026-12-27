@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Red Crown Comb -->
+    <path android:fillColor="#D32F2F" android:pathData="M 55,18 C 45,10 65,10 60,28 C 70,12 80,20 72,32 Z" />
+    <!-- Rooster Head -->
+    <path android:fillColor="#FFB74D" android:pathData="M 50,30 C 40,30 40,75 60,85 C 75,75 75,30 50,30 Z" />
+    <!-- Yellow Beak -->
+    <path android:fillColor="#FF6F00" android:pathData="M 42,42 C 28,42 30,55 44,52 Z" />
+    <!-- Red Wattle Hanging -->
+    <path android:fillColor="#D32F2F" android:pathData="M 44,54 C 38,65 48,65 46,54 Z" />
+    <!-- Eye -->
+    <path android:fillColor="#212121" android:pathData="M 54,40 A 3.5,3.5 0 1,1 53.99,40 Z" />
+</vector>

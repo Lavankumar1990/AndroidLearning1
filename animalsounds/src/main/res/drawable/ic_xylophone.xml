@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Rainbow Sound Bars (Decreasing Lengths) -->
+    <!-- Red C bar -->
+    <path android:fillColor="#E53935" android:pathData="M 28,34 H 92 V 41 H 28 Z" />
+    <!-- Orange D bar -->
+    <path android:fillColor="#FB8C00" android:pathData="M 31,43 H 89 V 50 H 31 Z" />
+    <!-- Yellow E bar -->
+    <path android:fillColor="#FDD835" android:pathData="M 34,52 H 86 V 59 H 34 Z" />
+    <!-- Green F bar -->
+    <path android:fillColor="#43A047" android:pathData="M 37,61 H 83 V 68 H 37 Z" />
+    <!-- Blue G bar -->
+    <path android:fillColor="#1E88E5" android:pathData="M 40,70 H 80 V 77 H 40 Z" />
+    <!-- Purple A bar -->
+    <path android:fillColor="#8E24AA" android:pathData="M 43,79 H 77 V 86 H 43 Z" />
+
+    <!-- Wooden Mallet Striker Stick -->
+    <path
+        android:strokeColor="#FFE082"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M 30,88 L 84,28" />
+    <!-- Wooden Mallet Head Ball -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M 86,26 A 5,5 0 1,1 85.99,26 Z" />
+</vector>

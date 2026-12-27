@@ -17,6 +17,9 @@ sealed interface Screen {
     
     @Serializable
     data object Mantras : Screen
+
+    @Serializable
+    data object Sadhana : Screen
     
     @Serializable
     data object History : Screen

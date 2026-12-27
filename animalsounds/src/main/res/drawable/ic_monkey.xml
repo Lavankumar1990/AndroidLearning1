@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Big Ears -->
+    <path android:fillColor="#A1887F" android:pathData="M 22,50 A 14,14 0 1,1 21.99,50 Z M 98,50 A 14,14 0 1,1 97.99,50 Z" />
+    <path android:fillColor="#FFCCBC" android:pathData="M 22,50 A 7,7 0 1,1 21.99,50 Z M 98,50 A 7,7 0 1,1 97.99,50 Z" />
+    <!-- Head Base -->
+    <path android:fillColor="#6D4C41" android:pathData="M 60,28 C 34,28 34,78 60,78 C 86,78 86,28 60,28 Z" />
+    <!-- Tan Face Mask -->
+    <path android:fillColor="#FFCCBC" android:pathData="M 60,42 C 45,42 42,75 60,75 C 78,75 75,42 60,42 Z" />
+    <!-- Eyes -->
+    <path android:fillColor="#212121" android:pathData="M 48,46 A 4,4 0 1,1 47.99,46 Z M 72,46 A 4,4 0 1,1 71.99,46 Z" />
+    <!-- Nose & Smile -->
+    <path android:fillColor="#3E2723" android:pathData="M 60,56 A 3,2 0 1,1 59.99,56 Z" />
+    <path android:strokeColor="#3E2723" android:strokeWidth="2" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M 52,64 Q 60,70 68,64" />
+</vector>

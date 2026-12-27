@@ -1,0 +1,31 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Sacred Shankh Conch Shell (Transparent Background) -->
+    <!-- Shell Main Body -->
+    <path
+        android:fillColor="#FFECB3"
+        android:strokeColor="#FFB300"
+        android:strokeWidth="2"
+        android:pathData="M 40,40 C 30,50 32,75 48,88 C 65,100 85,88 88,72 C 90,60 82,48 70,42 C 58,36 48,32 40,40 Z" />
+    <!-- Spiral Spire / Tip -->
+    <path
+        android:fillColor="#FFE082"
+        android:pathData="M 38,38 C 30,30 35,22 45,26 C 52,30 48,36 40,40 Z" />
+    <!-- Shell Opening / Aperture Lip -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M 68,44 C 78,50 84,60 82,72 C 80,80 72,86 62,84 C 68,78 72,66 68,44 Z" />
+    <!-- Inner Aperture Shadow -->
+    <path
+        android:fillColor="#FF8F00"
+        android:pathData="M 70,50 C 76,56 78,66 74,74 C 71,68 70,60 70,50 Z" />
+    <!-- Conch Spiral Grooves -->
+    <path
+        android:strokeColor="#FF6F00"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M 46,30 C 52,38 46,46 54,54 M 52,58 C 60,64 56,76 66,80" />
+</vector>

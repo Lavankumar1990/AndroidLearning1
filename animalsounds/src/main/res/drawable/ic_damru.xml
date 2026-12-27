@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Damru Hourglass Body -->
+    <path
+        android:fillColor="#6D4C41"
+        android:pathData="M 38,34 L 82,34 L 64,60 L 82,86 L 38,86 L 56,60 Z" />
+
+    <!-- Top White Drum Head -->
+    <path
+        android:fillColor="#FFFDF7"
+        android:strokeColor="#B0BEC5"
+        android:strokeWidth="1"
+        android:pathData="M 60,34 A 22,6 0 1,1 59.99,34 Z" />
+    <!-- Bottom White Drum Head -->
+    <path
+        android:fillColor="#FFFDF7"
+        android:strokeColor="#B0BEC5"
+        android:strokeWidth="1"
+        android:pathData="M 60,86 A 22,6 0 1,1 59.99,86 Z" />
+
+    <!-- Center Waist Band -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M 54,58 H 66 V 62 H 54 Z" />
+
+    <!-- Knotted Striker Strings with Beads -->
+    <path
+        android:strokeColor="#E53935"
+        android:strokeWidth="2.5"
+        android:pathData="M 54,60 C 40,55 30,65 24,70 M 66,60 C 80,55 90,65 96,70" />
+    <!-- Striker Wooden Beads -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M 22,70 A 4,4 0 1,1 21.99,70 Z M 98,70 A 4,4 0 1,1 97.99,70 Z" />
+</vector>

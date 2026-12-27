@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Steam Chimney Smoke -->
+    <path android:fillColor="#E0E0E0" android:pathData="M 32,25 A 6,6 0 1,1 31.99,25 Z M 26,16 A 8,8 0 1,1 25.99,16 Z" />
+    <!-- Chimney -->
+    <path android:fillColor="#37474F" android:pathData="M 28,32 H 36 V 45 H 28 Z" />
+    <!-- Train Engine Boiler Body -->
+    <path android:fillColor="#1E88E5" android:pathData="M 20,45 H 75 V 75 H 20 Z" />
+    <!-- Driver Cabin -->
+    <path android:fillColor="#1565C0" android:pathData="M 65,35 H 95 V 75 H 65 Z" />
+    <!-- Cabin Window -->
+    <path android:fillColor="#81D4FA" android:pathData="M 72,42 H 88 V 56 H 72 Z" />
+    <!-- Train Wheels -->
+    <path android:fillColor="#212121" android:pathData="M 32,75 A 9,9 0 1,1 31.99,75 Z M 55,75 A 9,9 0 1,1 54.99,75 Z M 80,75 A 9,9 0 1,1 79.99,75 Z" />
+</vector>

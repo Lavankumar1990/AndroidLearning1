@@ -25,3 +25,5 @@ dependencyResolutionManagement {
 rootProject.name = "JapaCounter"
 include(":app")
 include(":dailytasks")
+include(":animalsounds")
+include(":giggletown")

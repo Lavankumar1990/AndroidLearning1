@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Red Velvet Ankle Pad -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M 24,40 H 96 V 80 H 24 Z" />
+
+    <!-- Golden Brass Bell Cluster (Row 1) -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M 34,48 A 7,7 0 1,1 33.99,48 Z M 52,48 A 7,7 0 1,1 51.99,48 Z M 70,48 A 7,7 0 1,1 69.99,48 Z M 88,48 A 7,7 0 1,1 87.99,48 Z" />
+    <!-- Golden Brass Bell Cluster (Row 2) -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M 34,70 A 7,7 0 1,1 33.99,70 Z M 52,70 A 7,7 0 1,1 51.99,70 Z M 70,70 A 7,7 0 1,1 69.99,70 Z M 88,70 A 7,7 0 1,1 87.99,70 Z" />
+
+    <!-- Bell Slots / Openings -->
+    <path
+        android:strokeColor="#E65100"
+        android:strokeWidth="1.5"
+        android:pathData="M 34,48 V 53 M 52,48 V 53 M 70,48 V 53 M 88,48 V 53 M 34,70 V 75 M 52,70 V 75 M 70,70 V 75 M 88,70 V 75" />
+</vector>

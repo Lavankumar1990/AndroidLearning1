@@ -13,8 +13,8 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.List
-import androidx.compose.material.icons.automirrored.filled.OpenInNew
 import androidx.compose.material.icons.filled.Autorenew
+import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.History
 import androidx.compose.material.icons.filled.Info
@@ -45,6 +45,7 @@ import com.nithyan.japacounter.presentation.settings.AboutApplicationDialog
 fun MenuScreen(
     onNavigateBack: () -> Unit,
     onNavigateToMantras: () -> Unit,
+    onNavigateToSadhana: () -> Unit,
     onNavigateToHistory: () -> Unit,
     onNavigateToStats: () -> Unit,
     onNavigateToSettings: () -> Unit,
@@ -124,6 +125,16 @@ fun MenuScreen(
             )
 
             // Main Menu Options
+            MenuItemCard(
+                title = stringResource(id = R.string.sadhana_module),
+                subtitle = stringResource(id = R.string.sadhana_module_subtitle),
+                icon = Icons.Default.CheckCircle,
+                onClick = {
+                    onNavigateBack()
+                    onNavigateToSadhana()
+                }
+            )
+
             MenuItemCard(
                 title = stringResource(id = R.string.auto_japa_module),
                 subtitle = stringResource(id = R.string.auto_japa_subtitle),

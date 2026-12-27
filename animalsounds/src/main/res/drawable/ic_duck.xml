@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Duck Body -->
+    <path android:fillColor="#FFEB3B" android:pathData="M 30,55 C 20,65 35,90 65,90 C 95,90 95,65 75,55 Z" />
+    <!-- Duck Head -->
+    <path android:fillColor="#FDD835" android:pathData="M 45,35 A 18,18 0 1,1 44.99,35 Z" />
+    <!-- Orange Beak -->
+    <path android:fillColor="#FB8C00" android:pathData="M 28,35 C 20,32 20,44 32,42 Z" />
+    <!-- Eye -->
+    <path android:fillColor="#212121" android:pathData="M 42,32 A 3.5,3.5 0 1,1 41.99,32 Z" />
+</vector>

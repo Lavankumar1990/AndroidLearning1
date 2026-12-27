@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Red Car Body -->
+    <path android:fillColor="#E53935" android:pathData="M 20,62 L 32,45 L 85,45 L 98,62 L 102,76 H 18 Z" />
+    <!-- Windshield Windows -->
+    <path android:fillColor="#81D4FA" android:pathData="M 36,48 L 56,48 V 60 H 30 Z M 62,48 H 82 L 88,60 H 62 Z" />
+    <!-- Wheels -->
+    <path android:fillColor="#212121" android:pathData="M 36,76 A 10,10 0 1,1 35.99,76 Z M 84,76 A 10,10 0 1,1 83.99,76 Z" />
+    <path android:fillColor="#CFD8DC" android:pathData="M 36,76 A 5,5 0 1,1 35.99,76 Z M 84,76 A 5,5 0 1,1 83.99,76 Z" />
+    <!-- Headlight -->
+    <path android:fillColor="#FFEE58" android:pathData="M 98,65 H 104 V 70 H 98 Z" />
+</vector>

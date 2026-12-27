@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Cow Ears -->
+    <path android:fillColor="#8D6E63" android:pathData="M 20,40 C 15,30 35,35 40,48 Z M 100,40 C 105,30 85,35 80,48 Z" />
+    <!-- Horns -->
+    <path android:fillColor="#FFB300" android:pathData="M 38,32 C 30,15 45,20 44,30 Z M 82,32 C 90,15 75,20 76,30 Z" />
+    <!-- Head Base -->
+    <path android:fillColor="#FFFDF7" android:strokeColor="#B0BEC5" android:strokeWidth="2" android:pathData="M 35,32 H 85 V 75 C 85,90 35,90 35,75 Z" />
+    <!-- Pink Snout -->
+    <path android:fillColor="#F8BBD0" android:pathData="M 40,65 H 80 V 88 C 80,95 40,95 40,88 Z" />
+    <!-- Nostrils -->
+    <path android:fillColor="#C2185B" android:pathData="M 48,76 A 4,4 0 1,1 47.99,76 Z M 72,76 A 4,4 0 1,1 71.99,76 Z" />
+    <!-- Eyes -->
+    <path android:fillColor="#212121" android:pathData="M 46,46 A 5,5 0 1,1 45.99,46 Z M 74,46 A 5,5 0 1,1 73.99,46 Z" />
+</vector>

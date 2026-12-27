@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Snake Coiled Body -->
+    <path android:strokeColor="#43A047" android:strokeWidth="14" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M 30,75 C 30,90 75,90 75,70 C 75,55 45,55 45,40 C 45,25 75,25 80,35" />
+    <!-- Snake Head -->
+    <path android:fillColor="#66BB6A" android:pathData="M 80,35 A 10,10 0 1,1 79.99,35 Z" />
+    <!-- Forked Red Tongue -->
+    <path android:strokeColor="#E53935" android:strokeWidth="2.5" android:strokeLineCap="round" android:pathData="M 88,35 L 98,32 M 98,32 L 102,28 M 98,32 L 102,36" />
+    <!-- Eye -->
+    <path android:fillColor="#212121" android:pathData="M 82,32 A 2.5,2.5 0 1,1 81.99,32 Z" />
+</vector>

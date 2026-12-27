@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Ear Tufts -->
+    <path android:fillColor="#5D4037" android:pathData="M 30,25 L 42,40 L 25,45 Z M 90,25 L 78,40 L 95,45 Z" />
+    <!-- Owl Body -->
+    <path android:fillColor="#795548" android:pathData="M 60,30 C 32,30 30,85 60,85 C 90,85 88,30 60,30 Z" />
+    <!-- Big Eye Circles -->
+    <path android:fillColor="#FFFDF7" android:pathData="M 44,48 A 14,14 0 1,1 43.99,48 Z M 76,48 A 14,14 0 1,1 75.99,48 Z" />
+    <path android:fillColor="#FFD54F" android:pathData="M 44,48 A 8,8 0 1,1 43.99,48 Z M 76,48 A 8,8 0 1,1 75.99,48 Z" />
+    <path android:fillColor="#212121" android:pathData="M 44,48 A 4,4 0 1,1 43.99,48 Z M 76,48 A 4,4 0 1,1 75.99,48 Z" />
+    <!-- Beak -->
+    <path android:fillColor="#FF6F00" android:pathData="M 60,54 L 54,62 H 66 Z" />
+</vector>

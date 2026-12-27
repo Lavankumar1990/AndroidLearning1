@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Horse Mane -->
+    <path android:fillColor="#3E2723" android:pathData="M 65,18 C 50,25 55,50 50,75 L 75,45 Z" />
+    <!-- Horse Head -->
+    <path android:fillColor="#8D6E63" android:pathData="M 45,35 L 75,30 L 85,75 L 50,85 Z" />
+    <!-- Snout -->
+    <path android:fillColor="#5D4037" android:pathData="M 70,65 L 85,75 L 65,85 L 50,85 Z" />
+    <!-- Nostril -->
+    <path android:fillColor="#212121" android:pathData="M 75,76 A 3,3 0 1,1 74.99,76 Z" />
+    <!-- Eye -->
+    <path android:fillColor="#212121" android:pathData="M 58,44 A 4,4 0 1,1 57.99,44 Z" />
+    <!-- Ear -->
+    <path android:fillColor="#6D4C41" android:pathData="M 45,35 L 42,20 L 52,28 Z" />
+</vector>

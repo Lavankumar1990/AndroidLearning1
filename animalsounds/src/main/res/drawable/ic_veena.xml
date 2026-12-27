@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Saraswati Veena Wooden Resonator Bowl (Kudam) -->
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M 30,78 A 18,18 0 1,1 29.99,78 Z" />
+
+    <!-- Small Secondary Gourd (Upper Resonator) -->
+    <path
+        android:fillColor="#F57F17"
+        android:pathData="M 80,32 A 10,10 0 1,1 79.99,32 Z" />
+
+    <!-- Long Wooden Fingerboard (Dandi) -->
+    <path
+        android:strokeColor="#4E342E"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:pathData="M 30,78 L 94,22" />
+
+    <!-- Dragon-Head (Yali) Curved Neck End -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M 94,22 C 102,16 104,26 96,28 Z" />
+
+    <!-- Veena Strings -->
+    <path
+        android:strokeColor="#B0BEC5"
+        android:strokeWidth="1.5"
+        android:pathData="M 28,78 L 94,20" />
+</vector>

@@ -9,12 +9,15 @@ import androidx.room.migration.Migration
 import androidx.sqlite.db.SupportSQLiteDatabase
 import com.nithyan.japacounter.data.local.dao.JapaSessionDao
 import com.nithyan.japacounter.data.local.dao.MantraDao
+import com.nithyan.japacounter.data.local.dao.SadhanaDao
 import com.nithyan.japacounter.data.local.database.JapaDatabase
 import com.nithyan.japacounter.data.local.datastore.SettingsRepositoryImpl
 import com.nithyan.japacounter.data.repository.JapaSessionRepositoryImpl
 import com.nithyan.japacounter.data.repository.MantraRepositoryImpl
+import com.nithyan.japacounter.data.repository.SadhanaRepositoryImpl
 import com.nithyan.japacounter.domain.repository.JapaSessionRepository
 import com.nithyan.japacounter.domain.repository.MantraRepository
+import com.nithyan.japacounter.domain.repository.SadhanaRepository
 import com.nithyan.japacounter.domain.repository.SettingsRepository
 import dagger.Binds
 import dagger.Module
@@ -32,6 +35,45 @@ val MIGRATION_1_2 = object : Migration(1, 2) {
     }
 }
 
+val MIGRATION_2_3 = object : Migration(2, 3) {
+    override fun migrate(db: SupportSQLiteDatabase) {
+        db.execSQL(
+            """
+            CREATE TABLE IF NOT EXISTS `sadhana_tasks` (
+                `id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL,
+                `title` TEXT NOT NULL,
+                `description` TEXT NOT NULL DEFAULT '',
+                `targetValue` INTEGER NOT NULL DEFAULT 1,
+                `unit` TEXT NOT NULL DEFAULT 'Yes/No',
+                `category` TEXT NOT NULL DEFAULT 'General',
+                `isArchived` INTEGER NOT NULL DEFAULT 0,
+                `createdAt` INTEGER NOT NULL
+            )
+            """.trimIndent()
+        )
+
+        db.execSQL(
+            """
+            CREATE TABLE IF NOT EXISTS `sadhana_records` (
+                `id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL,
+                `sadhanaTaskId` INTEGER NOT NULL,
+                `date` TEXT NOT NULL,
+                `isCompleted` INTEGER NOT NULL DEFAULT 0,
+                `achievedValue` INTEGER NOT NULL DEFAULT 0,
+                `notes` TEXT NOT NULL DEFAULT '',
+                `updatedAt` INTEGER NOT NULL,
+                FOREIGN KEY(`sadhanaTaskId`) REFERENCES `sadhana_tasks`(`id`) ON DELETE CASCADE
+            )
+            """.trimIndent()
+        )
+
+        db.execSQL("CREATE INDEX IF NOT EXISTS `index_sadhana_tasks_isArchived` ON `sadhana_tasks` (`isArchived`)")
+        db.execSQL("CREATE INDEX IF NOT EXISTS `index_sadhana_tasks_createdAt` ON `sadhana_tasks` (`createdAt`)")
+        db.execSQL("CREATE UNIQUE INDEX IF NOT EXISTS `index_sadhana_records_sadhanaTaskId_date` ON `sadhana_records` (`sadhanaTaskId`, `date`)")
+        db.execSQL("CREATE INDEX IF NOT EXISTS `index_sadhana_records_date` ON `sadhana_records` (`date`)")
+    }
+}
+
 @Module
 @InstallIn(SingletonComponent::class)
 object AppModule {
@@ -46,7 +88,7 @@ object AppModule {
             JapaDatabase::class.java,
             "japa_counter_db"
         )
-        .addMigrations(MIGRATION_1_2)
+        .addMigrations(MIGRATION_1_2, MIGRATION_2_3)
         .fallbackToDestructiveMigration(dropAllTables = true)
         .build()
     }
@@ -61,6 +103,12 @@ object AppModule {
     @Singleton
     fun provideJapaSessionDao(database: JapaDatabase): JapaSessionDao {
         return database.japaSessionDao
+    }
+
+    @Provides
+    @Singleton
+    fun provideSadhanaDao(database: JapaDatabase): SadhanaDao {
+        return database.sadhanaDao
     }
 
     @Provides
@@ -93,4 +141,10 @@ abstract class RepositoryModule {
     abstract fun bindJapaSessionRepository(
         japaSessionRepositoryImpl: JapaSessionRepositoryImpl
     ): JapaSessionRepository
+
+    @Binds
+    @Singleton
+    abstract fun bindSadhanaRepository(
+        sadhanaRepositoryImpl: SadhanaRepositoryImpl
+    ): SadhanaRepository
 }

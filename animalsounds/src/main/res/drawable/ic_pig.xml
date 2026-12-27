@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Pointy Ears -->
+    <path android:fillColor="#F48FB1" android:pathData="M 30,30 L 45,45 L 25,50 Z M 90,30 L 75,45 L 95,50 Z" />
+    <!-- Pink Head -->
+    <path android:fillColor="#F8BBD0" android:pathData="M 60,32 C 32,32 30,82 60,82 C 90,82 88,32 60,32 Z" />
+    <!-- Oval Pig Snout -->
+    <path android:fillColor="#F48FB1" android:pathData="M 60,54 A 14,10 0 1,1 59.99,54 Z" />
+    <!-- Nostrils -->
+    <path android:fillColor="#C2185B" android:pathData="M 54,54 A 3,4 0 1,1 53.99,54 Z M 66,54 A 3,4 0 1,1 65.99,54 Z" />
+    <!-- Eyes -->
+    <path android:fillColor="#212121" android:pathData="M 45,45 A 4,4 0 1,1 44.99,45 Z M 75,45 A 4,4 0 1,1 74.99,45 Z" />
+</vector>

@@ -12,6 +12,7 @@ import com.nithyan.japacounter.presentation.japa.JapaScreen
 import com.nithyan.japacounter.presentation.mantra.MantraScreen
 import com.nithyan.japacounter.presentation.menu.MenuScreen
 import com.nithyan.japacounter.presentation.onboarding.OnboardingLanguageScreen
+import com.nithyan.japacounter.presentation.sadhana.SadhanaScreen
 import com.nithyan.japacounter.presentation.settings.SettingsScreen
 import com.nithyan.japacounter.presentation.statistics.StatisticsScreen
 
@@ -42,6 +43,7 @@ fun JapaCounterNavHost(
                 onNavigateToMantras = { navController.navigate(Screen.Mantras) },
                 onNavigateToMenu = { navController.navigate(Screen.Menu) },
                 onNavigateToHistory = { navController.navigate(Screen.History) },
+                onNavigateToSadhana = { navController.navigate(Screen.Sadhana) },
                 onNavigateToSessionDetail = { sessionId ->
                     navController.navigate(Screen.SessionDetail(sessionId))
                 }
@@ -52,10 +54,17 @@ fun JapaCounterNavHost(
             MenuScreen(
                 onNavigateBack = { navController.popBackStack() },
                 onNavigateToMantras = { navController.navigate(Screen.Mantras) },
+                onNavigateToSadhana = { navController.navigate(Screen.Sadhana) },
                 onNavigateToHistory = { navController.navigate(Screen.History) },
                 onNavigateToStats = { navController.navigate(Screen.Statistics) },
                 onNavigateToSettings = { navController.navigate(Screen.Settings) },
                 onNavigateToAutoJapa = { navController.navigate(Screen.AutoJapa()) }
+            )
+        }
+
+        composable<Screen.Sadhana> {
+            SadhanaScreen(
+                onNavigateBack = { navController.popBackStack() }
             )
         }
         

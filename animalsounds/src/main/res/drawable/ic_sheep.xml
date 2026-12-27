@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Drooping Ears -->
+    <path android:fillColor="#B0BEC5" android:pathData="M 22,48 C 15,35 35,42 38,52 Z M 98,48 C 105,35 85,42 82,52 Z" />
+    <!-- Fluffy Wool Head Top -->
+    <path android:fillColor="#ECEFF1" android:pathData="M 60,25 C 30,25 30,45 40,48 C 40,30 80,30 80,48 C 90,45 90,25 60,25 Z" />
+    <!-- Black Sheep Face -->
+    <path android:fillColor="#37474F" android:pathData="M 60,40 C 42,40 40,82 60,82 C 80,82 78,40 60,40 Z" />
+    <!-- Eyes -->
+    <path android:fillColor="#FFFDF7" android:pathData="M 48,50 A 4,4 0 1,1 47.99,50 Z M 72,50 A 4,4 0 1,1 71.99,50 Z" />
+    <path android:fillColor="#212121" android:pathData="M 48,50 A 2,2 0 1,1 47.99,50 Z M 72,50 A 2,2 0 1,1 71.99,50 Z" />
+</vector>

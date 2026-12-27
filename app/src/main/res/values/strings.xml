@@ -16,6 +16,39 @@
     <string name="statistics">Statistics</string>
     <string name="settings">Settings</string>
     <string name="auto_japa_module">Auto Japa Module</string>
+    <string name="sadhana_module" tools:ignore="MissingTranslation">Sadhana Sheet &amp; Routine</string>
+    <string name="sadhana_module_subtitle" tools:ignore="MissingTranslation">Daily spiritual tasks, reading &amp; worship tracker</string>
+    <string name="sadhana_tracker" tools:ignore="MissingTranslation">Sadhana Tracker</string>
+    <string name="daily_sadhana_subtitle" tools:ignore="MissingTranslation">Daily spiritual practice &amp; routine checklist</string>
+    <string name="add_sadhana_task" tools:ignore="MissingTranslation">Add Sadhana Task</string>
+    <string name="edit_sadhana_task" tools:ignore="MissingTranslation">Edit Sadhana Task</string>
+    <string name="delete_sadhana_task" tools:ignore="MissingTranslation">Delete Sadhana Task?</string>
+    <string name="delete_sadhana_task_confirm" tools:ignore="MissingTranslation">Are you sure you want to delete \"%1$s\"? All recorded history for this task will be removed.</string>
+    <string name="go_to_today" tools:ignore="MissingTranslation">Go to Today</string>
+    <string name="sadhana_progress_today" tools:ignore="MissingTranslation">Sadhana Progress Today</string>
+    <string name="tasks_completed" tools:ignore="MissingTranslation">Tasks Completed</string>
+    <string name="daily_status_yes_no" tools:ignore="MissingTranslation">Status: Yes / No</string>
+    <string name="update_today_status" tools:ignore="MissingTranslation">Update Today\'s Status</string>
+    <string name="quick_count_update" tools:ignore="MissingTranslation">Quick Count Update</string>
+    <string name="no_sadhana_tasks_yet" tools:ignore="MissingTranslation">No Sadhana Tasks Yet</string>
+    <string name="sadhana_empty_desc" tools:ignore="MissingTranslation">Create daily spiritual tasks like Bhagavad Gita Reading, Bhagavatham Reading, or Mangala Harathi to track your daily progress.</string>
+    <string name="create_first_sadhana_task" tools:ignore="MissingTranslation">Create First Sadhana Task</string>
+    <string name="suggested_sadhana_tasks" tools:ignore="MissingTranslation">Suggested Sadhana Tasks:</string>
+    <string name="task_title_required" tools:ignore="MissingTranslation">Task Title *</string>
+    <string name="title_cannot_be_empty" tools:ignore="MissingTranslation">Title cannot be empty</string>
+    <string name="category" tools:ignore="MissingTranslation">Category</string>
+    <string name="tracking_type_unit" tools:ignore="MissingTranslation">Tracking Type / Unit</string>
+    <string name="daily_target_goal" tools:ignore="MissingTranslation">Daily Target Goal (%1$s)</string>
+    <string name="description_optional" tools:ignore="MissingTranslation">Description (Optional)</string>
+    <string name="update_daily_sadhana_prompt" tools:ignore="MissingTranslation">Update your daily practice status or count for today.</string>
+    <string name="status" tools:ignore="MissingTranslation">Status</string>
+    <string name="status_completed_yes" tools:ignore="MissingTranslation">Completed (Yes)</string>
+    <string name="status_pending_no" tools:ignore="MissingTranslation">Pending (No)</string>
+    <string name="mark_as_no" tools:ignore="MissingTranslation">Mark No</string>
+    <string name="mark_as_yes" tools:ignore="MissingTranslation">Mark Yes</string>
+    <string name="enter_achieved_count" tools:ignore="MissingTranslation">Enter Achieved Count (%1$s, Target: %2$d):</string>
+    <string name="save_count" tools:ignore="MissingTranslation">Save Count</string>
+    <string name="close" tools:ignore="MissingTranslation">Close</string>
     <string name="share_app">Share Application</string>
     <string name="about_app">About Application</string>
     <string name="modules_and_practice">Modules &amp; Practice</string>

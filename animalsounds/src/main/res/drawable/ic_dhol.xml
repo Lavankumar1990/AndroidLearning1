@@ -1,0 +1,43 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Dhol Shoulder Strap -->
+    <path
+        android:strokeColor="#E53935"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M 30,35 C 45,25 75,25 90,35" />
+
+    <!-- Dhol Barrel Body -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M 24,58 C 24,42 96,42 96,58 C 96,82 24,82 24,58 Z" />
+
+    <!-- Left White Head -->
+    <path
+        android:fillColor="#FFFDF7"
+        android:strokeColor="#B0BEC5"
+        android:strokeWidth="1"
+        android:pathData="M 24,62 A 8,16 0 1,1 23.99,62 Z" />
+    <!-- Right White Head -->
+    <path
+        android:fillColor="#FFFDF7"
+        android:strokeColor="#B0BEC5"
+        android:strokeWidth="1"
+        android:pathData="M 96,62 A 8,16 0 1,1 95.99,62 Z" />
+
+    <!-- Cross Rope Ropes -->
+    <path
+        android:strokeColor="#FFF59D"
+        android:strokeWidth="2"
+        android:pathData="M 24,50 L 96,62 M 24,62 L 96,50 M 24,74 L 96,62 M 24,62 L 96,74" />
+
+    <!-- Dhol Curved Stick (Dagga) -->
+    <path
+        android:strokeColor="#FFE082"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M 16,44 C 18,54 22,64 28,70" />
+</vector>

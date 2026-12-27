@@ -8,8 +8,8 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
+import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Edit
-import androidx.compose.material.icons.filled.History
 import androidx.compose.material.icons.filled.Menu
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material3.*
@@ -41,6 +41,7 @@ fun HomeScreen(
     onNavigateToJapa: () -> Unit,
     onNavigateToMantras: () -> Unit,
     onNavigateToMenu: () -> Unit,
+    onNavigateToSadhana: () -> Unit = {},
     onNavigateToHistory: () -> Unit = {},
     onNavigateToSessionDetail: (Long) -> Unit = {},
     modifier: Modifier = Modifier,
@@ -71,6 +72,7 @@ fun HomeScreen(
                         uiState = uiState,
                         onContinueJapaClick = { showMantraSelectDialog = true },
                         onChangeMantraClick = { showMantraSelectDialog = true },
+                        onNavigateToSadhana = onNavigateToSadhana,
                         onNavigateToHistory = onNavigateToHistory,
                         onNavigateToSessionDetail = onNavigateToSessionDetail
                     )
@@ -104,6 +106,7 @@ fun HomeScreenContent(
     uiState: HomeUiState,
     onContinueJapaClick: () -> Unit,
     onChangeMantraClick: () -> Unit,
+    onNavigateToSadhana: () -> Unit = {},
     onNavigateToHistory: () -> Unit = {},
     onNavigateToSessionDetail: (Long) -> Unit = {}
 ) {
@@ -177,6 +180,58 @@ fun HomeScreenContent(
                             imageVector = Icons.Default.Edit,
                             contentDescription = "Change Present Japa Mantra",
                             tint = MaterialTheme.colorScheme.primary
+                        )
+                    }
+                }
+            }
+        }
+
+        // Daily Sadhana Shortcut Card
+        item {
+            Card(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clickable { onNavigateToSadhana() },
+                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.tertiaryContainer)
+            ) {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(16.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.SpaceBetween
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        modifier = Modifier.weight(1f)
+                    ) {
+                        Icon(
+                            imageVector = Icons.Default.CheckCircle,
+                            contentDescription = null,
+                            tint = MaterialTheme.colorScheme.onTertiaryContainer,
+                            modifier = Modifier.size(36.dp)
+                        )
+                        Spacer(modifier = Modifier.width(12.dp))
+                        Column {
+                            Text(
+                                text = stringResource(id = R.string.sadhana_tracker),
+                                style = MaterialTheme.typography.titleMedium,
+                                fontWeight = FontWeight.Bold,
+                                color = MaterialTheme.colorScheme.onTertiaryContainer
+                            )
+                            Text(
+                                text = stringResource(id = R.string.daily_sadhana_subtitle),
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onTertiaryContainer.copy(alpha = 0.8f)
+                            )
+                        }
+                    }
+
+                    TextButton(onClick = onNavigateToSadhana) {
+                        Text(
+                            text = "Open →",
+                            fontWeight = FontWeight.Bold,
+                            color = MaterialTheme.colorScheme.onTertiaryContainer
                         )
                     }
                 }

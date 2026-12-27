@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Acoustic Guitar Body -->
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M 46,55 C 34,50 32,70 46,76 C 34,84 38,98 60,98 C 82,98 86,84 74,76 C 88,70 86,50 74,55 C 66,58 54,58 46,55 Z" />
+
+    <!-- Sound Hole -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M 60,65 A 7,7 0 1,1 59.99,65 Z" />
+
+    <!-- Guitar Neck -->
+    <path
+        android:strokeColor="#4E342E"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M 60,20 V 55" />
+
+    <!-- Strings -->
+    <path
+        android:strokeColor="#ECEFF1"
+        android:strokeWidth="1.2"
+        android:pathData="M 58,20 V 85 M 60,20 V 85 M 62,20 V 85" />
+</vector>

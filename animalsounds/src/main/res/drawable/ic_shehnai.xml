@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Tapered Wooden Body -->
+    <path
+        android:strokeColor="#5D4037"
+        android:strokeWidth="10"
+        android:strokeLineCap="round"
+        android:pathData="M 30,90 L 80,35" />
+
+    <!-- Flared Brass Bell at End -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M 24,96 C 18,102 36,108 42,96 Z" />
+
+    <!-- Finger Holes -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M 45,72 A 2.5,2.5 0 1,1 44.99,72 Z M 53,63 A 2.5,2.5 0 1,1 52.99,63 Z M 61,54 A 2.5,2.5 0 1,1 60.99,54 Z M 69,45 A 2.5,2.5 0 1,1 68.99,45 Z" />
+
+    <!-- Double Reed Mouthpiece Tip -->
+    <path
+        android:fillColor="#FF8F00"
+        android:pathData="M 80,35 L 88,26 L 92,30 L 84,39 Z" />
+</vector>

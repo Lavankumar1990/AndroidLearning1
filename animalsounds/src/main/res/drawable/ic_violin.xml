@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Violin Curved Body -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M 50,45 C 38,40 36,65 48,70 C 38,78 40,95 60,95 C 80,95 82,78 72,70 C 84,65 82,40 70,45 C 64,48 56,48 50,45 Z" />
+
+    <!-- Fingerboard Neck -->
+    <path
+        android:strokeColor="#212121"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M 60,20 V 55" />
+
+    <!-- F-Holes -->
+    <path
+        android:strokeColor="#212121"
+        android:strokeWidth="2"
+        android:pathData="M 52,62 C 50,68 54,74 52,78 M 68,62 C 70,68 66,74 68,78" />
+
+    <!-- Violin Strings -->
+    <path
+        android:strokeColor="#FFFDF7"
+        android:strokeWidth="1.2"
+        android:pathData="M 58,20 V 88 M 60,20 V 88 M 62,20 V 88" />
+
+    <!-- Bow across strings -->
+    <path
+        android:strokeColor="#FFD54F"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M 28,74 L 92,60" />
+</vector>

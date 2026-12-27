@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Bayan (Left Metal Bass Drum) -->
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M 20,62 C 20,44 42,44 46,62 C 48,78 38,90 28,88 C 20,86 20,74 20,62 Z" />
+    <!-- Bayan White Top Rim -->
+    <path
+        android:fillColor="#FFFDF7"
+        android:strokeColor="#B0BEC5"
+        android:strokeWidth="1.5"
+        android:pathData="M 33,42 A 15,11 0 1,1 32.99,42 Z" />
+    <!-- Bayan Syahi Black Center -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M 33,44 A 7,5 0 1,1 32.99,44 Z" />
+
+    <!-- Dayan (Right Wooden Treble Drum) -->
+    <path
+        android:fillColor="#6D4C41"
+        android:pathData="M 64,55 L 68,88 L 96,88 L 100,55 Z" />
+    <!-- Dayan White Top Rim -->
+    <path
+        android:fillColor="#FFFDF7"
+        android:strokeColor="#B0BEC5"
+        android:strokeWidth="1.5"
+        android:pathData="M 82,46 A 17,11 0 1,1 81.99,46 Z" />
+    <!-- Dayan Syahi Black Center -->
+    <path
+        android:fillColor="#263238"
+        android:pathData="M 82,47 A 8,5 0 1,1 81.99,47 Z" />
+    <!-- Tuning Peg Blocks -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M 66,70 H 70 V 78 H 66 Z M 94,70 H 98 V 78 H 94 Z" />
+</vector>

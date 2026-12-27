@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Mridangam Barrel Body -->
+    <path
+        android:fillColor="#6D4C41"
+        android:pathData="M 24,55 C 24,42 96,42 96,55 C 96,78 24,78 24,55 Z" />
+
+    <!-- Left Head (Thoppu) -->
+    <path
+        android:fillColor="#FFFDF7"
+        android:strokeColor="#B0BEC5"
+        android:strokeWidth="1"
+        android:pathData="M 24,60 A 8,15 0 1,1 23.99,60 Z" />
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M 24,60 A 4,8 0 1,1 23.99,60 Z" />
+
+    <!-- Right Head (Valanthalai) -->
+    <path
+        android:fillColor="#FFFDF7"
+        android:strokeColor="#B0BEC5"
+        android:strokeWidth="1"
+        android:pathData="M 96,60 A 8,15 0 1,1 95.99,60 Z" />
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M 96,60 A 4,8 0 1,1 95.99,60 Z" />
+
+    <!-- Leather Lacing Straps -->
+    <path
+        android:strokeColor="#D7CCC8"
+        android:strokeWidth="1.5"
+        android:pathData="M 24,50 L 96,60 M 24,60 L 96,50 M 24,70 L 96,60 M 24,60 L 96,70" />
+</vector>
