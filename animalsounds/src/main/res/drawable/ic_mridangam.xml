@@ -3,34 +3,57 @@
     android:height="120dp"
     android:viewportWidth="120"
     android:viewportHeight="120">
-    <!-- Mridangam Barrel Body -->
+    <!-- Tapered jackfruit-wood barrel body -->
     <path
-        android:fillColor="#6D4C41"
-        android:pathData="M 24,55 C 24,42 96,42 96,55 C 96,78 24,78 24,55 Z" />
+        android:fillColor="#9E522B"
+        android:pathData="M 18,46 C 42,33 78,33 102,43 L 102,77 C 78,87 42,87 18,74 Z"
+        android:strokeColor="#4E342E"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.5" />
+    <!-- Highlight & shade -->
+    <path
+        android:fillColor="#BD6E3F"
+        android:pathData="M 22,49 C 44,38 78,38 98,46 L 98,55 C 78,48 44,48 22,57 Z" />
+    <path
+        android:fillColor="#6D3418"
+        android:pathData="M 22,68 C 44,78 78,78 98,70 L 98,76 C 78,84 44,84 22,74 Z" />
 
-    <!-- Left Head (Thoppu) -->
+    <!-- Dense parallel cream leather straps -->
     <path
-        android:fillColor="#FFFDF7"
-        android:strokeColor="#B0BEC5"
-        android:strokeWidth="1"
-        android:pathData="M 24,60 A 8,15 0 1,1 23.99,60 Z" />
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 22,46 L 98,44 M 22,53 L 98,51 M 22,60 L 98,59 M 22,67 L 98,67 M 22,74 L 98,74"
+        android:strokeColor="#F5E6CA"
+        android:strokeWidth="2.4" />
     <path
-        android:fillColor="#3E2723"
-        android:pathData="M 24,60 A 4,8 0 1,1 23.99,60 Z" />
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 22,46 L 98,44 M 22,53 L 98,51 M 22,60 L 98,59 M 22,67 L 98,67 M 22,74 L 98,74"
+        android:strokeColor="#D7B894"
+        android:strokeWidth="0.9" />
 
-    <!-- Right Head (Valanthalai) -->
+    <!-- Left head (Thoppi - slightly larger bass side) -->
     <path
-        android:fillColor="#FFFDF7"
-        android:strokeColor="#B0BEC5"
-        android:strokeWidth="1"
-        android:pathData="M 96,60 A 8,15 0 1,1 95.99,60 Z" />
+        android:fillColor="#FFF8E1"
+        android:pathData="M 18,60 m -9.5,0 a 9.5,18 0 1,0 19,0 a 9.5,18 0 1,0 -19,0"
+        android:strokeColor="#4E342E"
+        android:strokeWidth="3" />
     <path
-        android:fillColor="#3E2723"
-        android:pathData="M 96,60 A 4,8 0 1,1 95.99,60 Z" />
+        android:fillColor="#263238"
+        android:pathData="M 18,60 m -4.5,0 a 4.5,8.5 0 1,0 9,0 a 4.5,8.5 0 1,0 -9,0" />
 
-    <!-- Leather Lacing Straps -->
+    <!-- Right head (Valanthalai - treble side) -->
     <path
-        android:strokeColor="#D7CCC8"
-        android:strokeWidth="1.5"
-        android:pathData="M 24,50 L 96,60 M 24,60 L 96,50 M 24,70 L 96,60 M 24,60 L 96,70" />
+        android:fillColor="#FFFDF5"
+        android:pathData="M 102,60 m -9,0 a 9,17 0 1,0 18,0 a 9,17 0 1,0 -18,0"
+        android:strokeColor="#4E342E"
+        android:strokeWidth="3" />
+    <path
+        android:fillColor="#263238"
+        android:pathData="M 102,60 m -4.8,0 a 4.8,9 0 1,0 9.6,0 a 4.8,9 0 1,0 -9.6,0" />
+
+    <!-- Small red cloth cushion resting base -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M 38,83 C 38,79 82,79 82,83 C 82,91 38,91 38,83 Z"
+        android:strokeColor="#4E342E"
+        android:strokeWidth="2.5" />
 </vector>

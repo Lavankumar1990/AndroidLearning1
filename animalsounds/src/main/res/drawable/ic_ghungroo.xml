@@ -3,23 +3,79 @@
     android:height="120dp"
     android:viewportWidth="120"
     android:viewportHeight="120">
-    <!-- Red Velvet Ankle Pad -->
+    <!-- Top ankle strap (red velvet pad) -->
     <path
         android:fillColor="#D32F2F"
-        android:pathData="M 24,40 H 96 V 80 H 24 Z" />
+        android:pathData="M 18,32 C 18,24 102,24 102,32 L 102,52 C 102,58 18,58 18,52 Z"
+        android:strokeColor="#4E342E"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3" />
+    <!-- Tie cords top -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 18,40 L 8,36 M 102,40 L 112,36"
+        android:strokeColor="#8E1A1A"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.5" />
+    <!-- Golden trim border top -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 22,30 H 98 M 22,52 H 98"
+        android:strokeColor="#FFD54F"
+        android:strokeWidth="1.8" />
 
-    <!-- Golden Brass Bell Cluster (Row 1) -->
+    <!-- Bottom ankle strap (red velvet pad) -->
+    <path
+        android:fillColor="#C62828"
+        android:pathData="M 18,68 C 18,60 102,60 102,68 L 102,88 C 102,94 18,94 18,88 Z"
+        android:strokeColor="#4E342E"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3" />
+    <!-- Tie cords bottom -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 18,76 L 8,80 M 102,76 L 112,80"
+        android:strokeColor="#8E1A1A"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.5" />
+    <!-- Golden trim border bottom -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 22,66 H 98 M 22,88 H 98"
+        android:strokeColor="#FFD54F"
+        android:strokeWidth="1.8" />
+
+    <!-- Row 1 brass bells -->
     <path
         android:fillColor="#FFD54F"
-        android:pathData="M 34,48 A 7,7 0 1,1 33.99,48 Z M 52,48 A 7,7 0 1,1 51.99,48 Z M 70,48 A 7,7 0 1,1 69.99,48 Z M 88,48 A 7,7 0 1,1 87.99,48 Z" />
-    <!-- Golden Brass Bell Cluster (Row 2) -->
+        android:pathData="M 30,41 m -7.5,0 a 7.5,7.5 0 1,0 15,0 a 7.5,7.5 0 1,0 -15,0 M 50,41 m -7.5,0 a 7.5,7.5 0 1,0 15,0 a 7.5,7.5 0 1,0 -15,0 M 70,41 m -7.5,0 a 7.5,7.5 0 1,0 15,0 a 7.5,7.5 0 1,0 -15,0 M 90,41 m -7.5,0 a 7.5,7.5 0 1,0 15,0 a 7.5,7.5 0 1,0 -15,0"
+        android:strokeColor="#5D4037"
+        android:strokeWidth="2.2" />
+    <!-- Row 1 highlights & slits -->
     <path
-        android:fillColor="#FFC107"
-        android:pathData="M 34,70 A 7,7 0 1,1 33.99,70 Z M 52,70 A 7,7 0 1,1 51.99,70 Z M 70,70 A 7,7 0 1,1 69.99,70 Z M 88,70 A 7,7 0 1,1 87.99,70 Z" />
+        android:fillColor="#FFF9C4"
+        android:pathData="M 28,37.5 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0 M 48,37.5 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0 M 68,37.5 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0 M 88,37.5 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 30,42 V 47 M 27.5,45 H 32.5 M 50,42 V 47 M 47.5,45 H 52.5 M 70,42 V 47 M 67.5,45 H 72.5 M 90,42 V 47 M 87.5,45 H 92.5"
+        android:strokeColor="#8D4E00"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.8" />
 
-    <!-- Bell Slots / Openings -->
+    <!-- Row 2 brass bells -->
     <path
-        android:strokeColor="#E65100"
-        android:strokeWidth="1.5"
-        android:pathData="M 34,48 V 53 M 52,48 V 53 M 70,48 V 53 M 88,48 V 53 M 34,70 V 75 M 52,70 V 75 M 70,70 V 75 M 88,70 V 75" />
+        android:fillColor="#FFCA28"
+        android:pathData="M 30,77 m -7.5,0 a 7.5,7.5 0 1,0 15,0 a 7.5,7.5 0 1,0 -15,0 M 50,77 m -7.5,0 a 7.5,7.5 0 1,0 15,0 a 7.5,7.5 0 1,0 -15,0 M 70,77 m -7.5,0 a 7.5,7.5 0 1,0 15,0 a 7.5,7.5 0 1,0 -15,0 M 90,77 m -7.5,0 a 7.5,7.5 0 1,0 15,0 a 7.5,7.5 0 1,0 -15,0"
+        android:strokeColor="#5D4037"
+        android:strokeWidth="2.2" />
+    <!-- Row 2 highlights & slits -->
+    <path
+        android:fillColor="#FFF9C4"
+        android:pathData="M 28,73.5 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0 M 48,73.5 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0 M 68,73.5 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0 M 88,73.5 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 30,78 V 83 M 27.5,81 H 32.5 M 50,78 V 83 M 47.5,81 H 52.5 M 70,78 V 83 M 67.5,81 H 72.5 M 90,78 V 83 M 87.5,81 H 92.5"
+        android:strokeColor="#8D4E00"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.8" />
 </vector>

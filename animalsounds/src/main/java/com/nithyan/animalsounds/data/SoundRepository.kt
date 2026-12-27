@@ -360,9 +360,10 @@ object SoundRepository {
             name = "Crow",
             soundText = "Caw-caw!",
             category = SoundCategory.BIRDS,
-            imageRes = R.drawable.ic_owl,
+            imageRes = R.drawable.ic_crow,
             soundRes = R.raw.crow,
-            emoji = "🐦‍⬛"
+            emoji = "🐦",
+            useDrawable = true
         ),
         SoundItem(
             id = "birds_eagle",
@@ -423,9 +424,10 @@ object SoundRepository {
             name = "Pelican",
             soundText = "Grunt!",
             category = SoundCategory.BIRDS,
-            imageRes = R.drawable.ic_duck,
+            imageRes = R.drawable.ic_pelican,
             soundRes = R.raw.pelican,
-            emoji = "🦤"
+            emoji = "🦤",
+            useDrawable = true
         ),
         SoundItem(
             id = "birds_penguin",
@@ -481,7 +483,8 @@ object SoundRepository {
             category = SoundCategory.INSTRUMENTS,
             imageRes = R.drawable.ic_damru,
             soundRes = R.raw.damru,
-            emoji = "🪘"
+            emoji = "🪘",
+            useDrawable = true
         ),
         SoundItem(
             id = "instruments_dhol",
@@ -490,7 +493,18 @@ object SoundRepository {
             category = SoundCategory.INSTRUMENTS,
             imageRes = R.drawable.ic_dhol,
             soundRes = R.raw.dhol,
-            emoji = "🥁"
+            emoji = "🥁",
+            useDrawable = true
+        ),
+        SoundItem(
+            id = "instruments_drum",
+            name = "Drum",
+            soundText = "Boom-boom!",
+            category = SoundCategory.INSTRUMENTS,
+            imageRes = R.drawable.ic_drum,
+            soundRes = R.raw.drum,
+            emoji = "🥁",
+            useDrawable = true
         ),
         SoundItem(
             id = "instruments_flute",
@@ -499,7 +513,8 @@ object SoundRepository {
             category = SoundCategory.INSTRUMENTS,
             imageRes = R.drawable.ic_flute,
             soundRes = R.raw.flute,
-            emoji = "🪈"
+            emoji = "🪈",
+            useDrawable = true
         ),
         SoundItem(
             id = "instruments_ghungroo",
@@ -508,7 +523,8 @@ object SoundRepository {
             category = SoundCategory.INSTRUMENTS,
             imageRes = R.drawable.ic_ghungroo,
             soundRes = R.raw.ghungroo,
-            emoji = "🔔"
+            emoji = "🔔",
+            useDrawable = true
         ),
         SoundItem(
             id = "instruments_guitar",
@@ -517,7 +533,8 @@ object SoundRepository {
             category = SoundCategory.INSTRUMENTS,
             imageRes = R.drawable.ic_guitar,
             soundRes = R.raw.guitar,
-            emoji = "🎸"
+            emoji = "🎸",
+            useDrawable = true
         ),
         SoundItem(
             id = "instruments_harmonium",
@@ -526,7 +543,8 @@ object SoundRepository {
             category = SoundCategory.INSTRUMENTS,
             imageRes = R.drawable.ic_harmonium,
             soundRes = R.raw.harmonium,
-            emoji = "🎹"
+            emoji = "🎹",
+            useDrawable = true
         ),
         SoundItem(
             id = "instruments_karatal",
@@ -535,7 +553,8 @@ object SoundRepository {
             category = SoundCategory.INSTRUMENTS,
             imageRes = R.drawable.ic_karatal,
             soundRes = R.raw.karatal,
-            emoji = "🪘"
+            emoji = "🪘",
+            useDrawable = true
         ),
         SoundItem(
             id = "instruments_mridangam",
@@ -544,7 +563,8 @@ object SoundRepository {
             category = SoundCategory.INSTRUMENTS,
             imageRes = R.drawable.ic_mridangam,
             soundRes = R.raw.mridangam,
-            emoji = "🪘"
+            emoji = "🪘",
+            useDrawable = true
         ),
         SoundItem(
             id = "instruments_piano",
@@ -553,7 +573,8 @@ object SoundRepository {
             category = SoundCategory.INSTRUMENTS,
             imageRes = R.drawable.ic_piano,
             soundRes = R.raw.piano,
-            emoji = "🎹"
+            emoji = "🎹",
+            useDrawable = true
         ),
         SoundItem(
             id = "instruments_sarangi",
@@ -562,7 +583,8 @@ object SoundRepository {
             category = SoundCategory.INSTRUMENTS,
             imageRes = R.drawable.ic_sarangi,
             soundRes = R.raw.sarangi,
-            emoji = "🎻"
+            emoji = "🎻",
+            useDrawable = true
         ),
         SoundItem(
             id = "instruments_shankh",
@@ -571,7 +593,8 @@ object SoundRepository {
             category = SoundCategory.INSTRUMENTS,
             imageRes = R.drawable.ic_shankh,
             soundRes = R.raw.shankh,
-            emoji = "🐚"
+            emoji = "🐚",
+            useDrawable = true
         ),
         SoundItem(
             id = "instruments_shehnai",
@@ -580,7 +603,8 @@ object SoundRepository {
             category = SoundCategory.INSTRUMENTS,
             imageRes = R.drawable.ic_shehnai,
             soundRes = R.raw.shehnai,
-            emoji = "🎺"
+            emoji = "🎺",
+            useDrawable = true
         ),
         SoundItem(
             id = "instruments_sitar",
@@ -589,7 +613,8 @@ object SoundRepository {
             category = SoundCategory.INSTRUMENTS,
             imageRes = R.drawable.ic_sitar,
             soundRes = R.raw.sitar,
-            emoji = "🪕"
+            emoji = "🪕",
+            useDrawable = true
         ),
         SoundItem(
             id = "instruments_tabla",
@@ -598,7 +623,8 @@ object SoundRepository {
             category = SoundCategory.INSTRUMENTS,
             imageRes = R.drawable.ic_tabla,
             soundRes = R.raw.tabla,
-            emoji = "🪘"
+            emoji = "🪘",
+            useDrawable = true
         ),
         SoundItem(
             id = "instruments_tanpura",
@@ -607,7 +633,18 @@ object SoundRepository {
             category = SoundCategory.INSTRUMENTS,
             imageRes = R.drawable.ic_tanpura,
             soundRes = R.raw.tanpura,
-            emoji = "🪕"
+            emoji = "🪕",
+            useDrawable = true
+        ),
+        SoundItem(
+            id = "instruments_trumpet",
+            name = "Trumpet",
+            soundText = "Toot-toot!",
+            category = SoundCategory.INSTRUMENTS,
+            imageRes = R.drawable.ic_trumpet,
+            soundRes = R.raw.trumpet,
+            emoji = "🎺",
+            useDrawable = true
         ),
         SoundItem(
             id = "instruments_veena",
@@ -616,7 +653,8 @@ object SoundRepository {
             category = SoundCategory.INSTRUMENTS,
             imageRes = R.drawable.ic_veena,
             soundRes = R.raw.veena,
-            emoji = "🪕"
+            emoji = "🪕",
+            useDrawable = true
         ),
         SoundItem(
             id = "instruments_violin",
@@ -625,7 +663,8 @@ object SoundRepository {
             category = SoundCategory.INSTRUMENTS,
             imageRes = R.drawable.ic_violin,
             soundRes = R.raw.violin,
-            emoji = "🎻"
+            emoji = "🎻",
+            useDrawable = true
         ),
         SoundItem(
             id = "instruments_xylophone",
@@ -634,7 +673,8 @@ object SoundRepository {
             category = SoundCategory.INSTRUMENTS,
             imageRes = R.drawable.ic_xylophone,
             soundRes = R.raw.xylophone,
-            emoji = "🎼"
+            emoji = "🎼",
+            useDrawable = true
         ),
 
         // ==================== MORE CATEGORY (A-Z) ====================
@@ -715,18 +755,20 @@ object SoundRepository {
             name = "Doorbell",
             soundText = "Ding-dong!",
             category = SoundCategory.MORE,
-            imageRes = R.drawable.ic_bell,
+            imageRes = R.drawable.ic_doorbell,
             soundRes = R.raw.doorbell,
-            emoji = "🚪"
+            emoji = "🔔",
+            useDrawable = true
         ),
         SoundItem(
             id = "more_drum",
             name = "Drum",
             soundText = "Boom-boom!",
             category = SoundCategory.MORE,
-            imageRes = R.drawable.ic_bell,
+            imageRes = R.drawable.ic_drum,
             soundRes = R.raw.drum,
-            emoji = "🥁"
+            emoji = "🥁",
+            useDrawable = true
         ),
         SoundItem(
             id = "more_firetruck",
@@ -796,18 +838,20 @@ object SoundRepository {
             name = "Trumpet",
             soundText = "Toot-toot!",
             category = SoundCategory.MORE,
-            imageRes = R.drawable.ic_bell,
+            imageRes = R.drawable.ic_trumpet,
             soundRes = R.raw.trumpet,
-            emoji = "🎺"
+            emoji = "🎺",
+            useDrawable = true
         ),
         SoundItem(
             id = "more_whistle",
             name = "Whistle",
             soundText = "Tweet-tweet!",
             category = SoundCategory.MORE,
-            imageRes = R.drawable.ic_bell,
+            imageRes = R.drawable.ic_whistle,
             soundRes = R.raw.whistle,
-            emoji = "😗"
+            emoji = "📯",
+            useDrawable = true
         )
     )
 

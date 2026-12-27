@@ -3,25 +3,66 @@
     android:height="120dp"
     android:viewportWidth="120"
     android:viewportHeight="120">
-    <!-- Tapered Wooden Body -->
-    <path
-        android:strokeColor="#5D4037"
-        android:strokeWidth="10"
-        android:strokeLineCap="round"
-        android:pathData="M 30,90 L 80,35" />
-
-    <!-- Flared Brass Bell at End -->
+    <!-- Flared shiny brass bell at lower-left end -->
     <path
         android:fillColor="#FFD54F"
-        android:pathData="M 24,96 C 18,102 36,108 42,96 Z" />
+        android:pathData="M 34,76 L 14,96 C 12,102 22,110 30,108 L 46,88 Z"
+        android:strokeColor="#4E342E"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2" />
+    <path
+        android:fillColor="#FFA000"
+        android:pathData="M 15,96 C 18,92 28,100 29,107 C 21,109 13,103 15,96 Z"
+        android:strokeColor="#4E342E"
+        android:strokeWidth="2" />
+    <!-- Brass band collar -->
+    <path
+        android:fillColor="#FFCA28"
+        android:pathData="M 34,74 L 46,86 L 52,80 L 40,68 Z"
+        android:strokeColor="#4E342E"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.5" />
 
-    <!-- Finger Holes -->
+    <!-- Tapered dark rosewood body -->
+    <path
+        android:fillColor="#7B3F2A"
+        android:pathData="M 40,68 L 86,26 L 94,34 L 52,80 Z"
+        android:strokeColor="#3E2723"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2" />
+    <!-- Wood sheen highlight -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 45,68 L 88,29"
+        android:strokeColor="#A9624A"
+        android:strokeLineCap="round"
+        android:strokeWidth="3" />
+
+    <!-- Double-reed mouthpiece at top-right -->
+    <path
+        android:fillColor="#FFE082"
+        android:pathData="M 86,26 L 96,16 L 103,23 L 94,34 Z"
+        android:strokeColor="#4E342E"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.5" />
+    <path
+        android:fillColor="#FFF8E1"
+        android:pathData="M 97,15 L 104,10 L 109,15 L 103,22 Z"
+        android:strokeColor="#4E342E"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.2" />
+
+    <!-- Brass trim rings -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 80,32 L 88,40"
+        android:strokeColor="#FFD54F"
+        android:strokeWidth="3" />
+
+    <!-- Finger holes -->
     <path
         android:fillColor="#212121"
-        android:pathData="M 45,72 A 2.5,2.5 0 1,1 44.99,72 Z M 53,63 A 2.5,2.5 0 1,1 52.99,63 Z M 61,54 A 2.5,2.5 0 1,1 60.99,54 Z M 69,45 A 2.5,2.5 0 1,1 68.99,45 Z" />
-
-    <!-- Double Reed Mouthpiece Tip -->
-    <path
-        android:fillColor="#FF8F00"
-        android:pathData="M 80,35 L 88,26 L 92,30 L 84,39 Z" />
+        android:pathData="M 54,66 m -2.4,0 a 2.4,2.4 0 1,0 4.8,0 a 2.4,2.4 0 1,0 -4.8,0 M 61,59 m -2.4,0 a 2.4,2.4 0 1,0 4.8,0 a 2.4,2.4 0 1,0 -4.8,0 M 68,52 m -2.4,0 a 2.4,2.4 0 1,0 4.8,0 a 2.4,2.4 0 1,0 -4.8,0 M 75,45 m -2.4,0 a 2.4,2.4 0 1,0 4.8,0 a 2.4,2.4 0 1,0 -4.8,0"
+        android:strokeColor="#D7CCC8"
+        android:strokeWidth="0.9" />
 </vector>

@@ -1,0 +1,98 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Red drum cylinder shell -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M 22,48 L 22,82 C 22,94 98,94 98,82 L 98,48 Z"
+        android:strokeColor="#4E342E"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.5" />
+    <!-- Highlight & shade stripes on drum shell -->
+    <path
+        android:fillColor="#EF5350"
+        android:pathData="M 30,52 L 30,83 C 34,85 40,86 44,86 L 44,54 Z" />
+    <path
+        android:fillColor="#B71C1C"
+        android:pathData="M 78,54 L 78,86 C 86,85 93,83 96,80 L 96,51 Z" />
+
+    <!-- Bottom golden rim -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M 22,78 C 22,90 98,90 98,78 L 98,85 C 98,97 22,97 22,85 Z"
+        android:strokeColor="#4E342E"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3" />
+
+    <!-- Zig-zag tension cords -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 28,53 L 39,84 L 50,55 L 60,85 L 70,55 L 81,84 L 92,53"
+        android:strokeColor="#4E342E"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="6" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 28,53 L 39,84 L 50,55 L 60,85 L 70,55 L 81,84 L 92,53"
+        android:strokeColor="#FFF59D"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3" />
+
+    <!-- Top golden rim -->
+    <path
+        android:fillColor="#FFCA28"
+        android:pathData="M 60,48 m -40,0 a 40,15 0 1,0 80,0 a 40,15 0 1,0 -80,0"
+        android:strokeColor="#4E342E"
+        android:strokeWidth="3.5" />
+    <!-- Top cream drumhead -->
+    <path
+        android:fillColor="#FFFDF5"
+        android:pathData="M 60,46 m -34,0 a 34,11.5 0 1,0 68,0 a 34,11.5 0 1,0 -68,0"
+        android:strokeColor="#D7CCC8"
+        android:strokeWidth="1.5" />
+    <path
+        android:fillColor="#F5ECD7"
+        android:pathData="M 60,46 m -22,0 a 22,7 0 1,0 44,0 a 22,7 0 1,0 -44,0" />
+
+    <!-- Crossed drumstick 1 -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 20,22 L 74,47"
+        android:strokeColor="#4E342E"
+        android:strokeLineCap="round"
+        android:strokeWidth="8" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 20,22 L 74,47"
+        android:strokeColor="#D49A6A"
+        android:strokeLineCap="round"
+        android:strokeWidth="4" />
+    <path
+        android:fillColor="#FFE082"
+        android:pathData="M 75,47 m -5,0 a 5,5 0 1,0 10,0 a 5,5 0 1,0 -10,0"
+        android:strokeColor="#4E342E"
+        android:strokeWidth="2.5" />
+
+    <!-- Crossed drumstick 2 -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 100,22 L 46,47"
+        android:strokeColor="#4E342E"
+        android:strokeLineCap="round"
+        android:strokeWidth="8" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 100,22 L 46,47"
+        android:strokeColor="#D49A6A"
+        android:strokeLineCap="round"
+        android:strokeWidth="4" />
+    <path
+        android:fillColor="#FFE082"
+        android:pathData="M 45,47 m -5,0 a 5,5 0 1,0 10,0 a 5,5 0 1,0 -10,0"
+        android:strokeColor="#4E342E"
+        android:strokeWidth="2.5" />
+</vector>

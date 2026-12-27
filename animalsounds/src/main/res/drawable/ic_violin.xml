@@ -3,34 +3,82 @@
     android:height="120dp"
     android:viewportWidth="120"
     android:viewportHeight="120">
-    <!-- Violin Curved Body -->
-    <path
-        android:fillColor="#8D6E63"
-        android:pathData="M 50,45 C 38,40 36,65 48,70 C 38,78 40,95 60,95 C 80,95 82,78 72,70 C 84,65 82,40 70,45 C 64,48 56,48 50,45 Z" />
+    <group
+        android:pivotX="56"
+        android:pivotY="60"
+        android:rotation="-24">
+        <!-- Ebony neck & fingerboard -->
+        <path
+            android:fillColor="#37474F"
+            android:pathData="M 53,18 H 59 V 62 H 53 Z"
+            android:strokeColor="#212121"
+            android:strokeWidth="2" />
+        <!-- Scroll headstock -->
+        <path
+            android:fillColor="#8D3B1E"
+            android:pathData="M 52,18 L 60,18 L 59,9 C 61,7 58,4 56,5 C 53,5 52,8 54,10 Z"
+            android:strokeColor="#3E2723"
+            android:strokeWidth="2" />
+        <!-- Tuning pegs -->
+        <path
+            android:fillColor="@android:color/transparent"
+            android:pathData="M 48,12 H 53 M 48,16 H 53 M 59,12 H 64 M 59,16 H 64"
+            android:strokeColor="#3E2723"
+            android:strokeLineCap="round"
+            android:strokeWidth="2.5" />
 
-    <!-- Fingerboard Neck -->
+        <!-- Classic violin body -->
+        <path
+            android:fillColor="#C05621"
+            android:pathData="M 53,42 C 38,40 36,56 46,62 C 33,70 34,100 56,100 C 78,100 79,70 66,62 C 76,56 74,40 59,42 Z"
+            android:strokeColor="#4E342E"
+            android:strokeLineJoin="round"
+            android:strokeWidth="3.2" />
+        <!-- Glossy body highlight -->
+        <path
+            android:fillColor="#E07B39"
+            android:pathData="M 50,48 C 43,50 43,58 49,62 C 41,69 42,88 50,93 C 45,84 47,71 53,66 C 48,60 49,53 53,48 Z" />
+
+        <!-- F-holes -->
+        <path
+            android:fillColor="@android:color/transparent"
+            android:pathData="M 46,68 C 44,73 48,79 46,84 M 66,68 C 68,73 64,79 66,84"
+            android:strokeColor="#3E2723"
+            android:strokeLineCap="round"
+            android:strokeWidth="2.2" />
+
+        <!-- Tailpiece & chin rest -->
+        <path
+            android:fillColor="#263238"
+            android:pathData="M 52,82 H 60 L 58,98 H 54 Z" />
+        <path
+            android:fillColor="#263238"
+            android:pathData="M 40,92 C 40,86 50,86 51,94 C 50,101 40,100 40,92 Z" />
+
+        <!-- Fine cream strings -->
+        <path
+            android:fillColor="@android:color/transparent"
+            android:pathData="M 54.5,14 V 84 M 56,14 V 84 M 57.5,14 V 84"
+            android:strokeColor="#FFF8E1"
+            android:strokeWidth="1" />
+    </group>
+
+    <!-- Wooden bow crossing diagonally -->
     <path
-        android:strokeColor="#212121"
-        android:strokeWidth="5"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 24,88 L 102,42"
+        android:strokeColor="#4E342E"
         android:strokeLineCap="round"
-        android:pathData="M 60,20 V 55" />
-
-    <!-- F-Holes -->
+        android:strokeWidth="5.5" />
     <path
-        android:strokeColor="#212121"
-        android:strokeWidth="2"
-        android:pathData="M 52,62 C 50,68 54,74 52,78 M 68,62 C 70,68 66,74 68,78" />
-
-    <!-- Violin Strings -->
-    <path
-        android:strokeColor="#FFFDF7"
-        android:strokeWidth="1.2"
-        android:pathData="M 58,20 V 88 M 60,20 V 88 M 62,20 V 88" />
-
-    <!-- Bow across strings -->
-    <path
-        android:strokeColor="#FFD54F"
-        android:strokeWidth="3"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 24,88 L 102,42"
+        android:strokeColor="#D4884E"
         android:strokeLineCap="round"
-        android:pathData="M 28,74 L 92,60" />
+        android:strokeWidth="2.5" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 28,90 L 98,49"
+        android:strokeColor="#FFF8E1"
+        android:strokeWidth="1.6" />
 </vector>

@@ -15,6 +15,7 @@ import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.shrinkVertically
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -54,6 +55,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.scale
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -308,11 +311,22 @@ fun QuizView(
                                 .background(Color(0xFFF5F5F5)),
                             contentAlignment = Alignment.Center
                         ) {
-                            Text(
-                                text = option.emoji,
-                                fontSize = 38.sp,
-                                textAlign = TextAlign.Center
-                            )
+                            if (option.useDrawable) {
+                                Image(
+                                    painter = painterResource(id = option.imageRes),
+                                    contentDescription = option.name,
+                                    contentScale = ContentScale.Fit,
+                                    modifier = Modifier
+                                        .fillMaxSize()
+                                        .padding(5.dp)
+                                )
+                            } else {
+                                Text(
+                                    text = option.emoji,
+                                    fontSize = 38.sp,
+                                    textAlign = TextAlign.Center
+                                )
+                            }
                         }
 
                         Spacer(modifier = Modifier.height(8.dp))

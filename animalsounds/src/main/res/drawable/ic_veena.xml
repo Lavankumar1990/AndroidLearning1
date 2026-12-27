@@ -3,31 +3,81 @@
     android:height="120dp"
     android:viewportWidth="120"
     android:viewportHeight="120">
-    <!-- Saraswati Veena Wooden Resonator Bowl (Kudam) -->
+    <!-- Secondary small upper gourd resonator under neck -->
     <path
-        android:fillColor="#E65100"
-        android:pathData="M 30,78 A 18,18 0 1,1 29.99,78 Z" />
-
-    <!-- Small Secondary Gourd (Upper Resonator) -->
-    <path
-        android:fillColor="#F57F17"
-        android:pathData="M 80,32 A 10,10 0 1,1 79.99,32 Z" />
-
-    <!-- Long Wooden Fingerboard (Dandi) -->
-    <path
+        android:fillColor="#E69A3A"
+        android:pathData="M 79,48 m -11,0 a 11,11 0 1,0 22,0 a 11,11 0 1,0 -22,0"
         android:strokeColor="#4E342E"
-        android:strokeWidth="8"
-        android:strokeLineCap="round"
-        android:pathData="M 30,78 L 94,22" />
+        android:strokeWidth="3" />
+    <path
+        android:fillColor="#F5BD67"
+        android:pathData="M 75,45 m -4,0 a 4,4 0 1,0 8,0 a 4,4 0 1,0 -8,0" />
 
-    <!-- Dragon-Head (Yali) Curved Neck End -->
+    <!-- Large round wooden resonator bowl (kudam) -->
+    <path
+        android:fillColor="#C46A28"
+        android:pathData="M 32,86 m -22,0 a 22,22 0 1,0 44,0 a 22,22 0 1,0 -44,0"
+        android:strokeColor="#4E342E"
+        android:strokeWidth="3.5" />
+    <!-- Ornamental cream rim on resonator -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 32,86 m -17,0 a 17,17 0 1,0 34,0 a 17,17 0 1,0 -34,0"
+        android:strokeColor="#FFE0B2"
+        android:strokeWidth="2" />
+    <!-- Resonator top highlight -->
+    <path
+        android:fillColor="#E8934A"
+        android:pathData="M 25,74 m -7,0 a 7,5 0 1,0 14,0 a 7,5 0 1,0 -14,0" />
+
+    <!-- Long wooden fretted neck (dandi) -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 34,84 L 94,24"
+        android:strokeColor="#4E342E"
+        android:strokeLineCap="round"
+        android:strokeWidth="13" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 34,84 L 94,24"
+        android:strokeColor="#8D4925"
+        android:strokeLineCap="round"
+        android:strokeWidth="7.5" />
+
+    <!-- Raised brass frets along neck -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 52,61 L 59,68 M 58,55 L 65,62 M 64,49 L 71,56 M 70,43 L 77,50 M 76,37 L 83,44"
+        android:strokeColor="#FFD54F"
+        android:strokeWidth="2.2" />
+
+    <!-- Ornate golden curved yali dragon head at tip -->
     <path
         android:fillColor="#FFB300"
-        android:pathData="M 94,22 C 102,16 104,26 96,28 Z" />
-
-    <!-- Veena Strings -->
+        android:pathData="M 90,22 C 96,10 108,10 110,20 C 112,28 104,34 98,30 C 102,26 102,20 96,20 Z"
+        android:strokeColor="#4E342E"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.6" />
     <path
-        android:strokeColor="#B0BEC5"
-        android:strokeWidth="1.5"
-        android:pathData="M 28,78 L 94,20" />
+        android:fillColor="#FFF8E1"
+        android:pathData="M 103,18 m -1.5,0 a 1.5,1.5 0 1,0 3,0 a 1.5,1.5 0 1,0 -3,0" />
+
+    <!-- Tuning pegs -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M 80,26 m -2.8,0 a 2.8,2.8 0 1,0 5.6,0 a 2.8,2.8 0 1,0 -5.6,0 M 85,21 m -2.8,0 a 2.8,2.8 0 1,0 5.6,0 a 2.8,2.8 0 1,0 -5.6,0"
+        android:strokeColor="#4E342E"
+        android:strokeWidth="1.5" />
+
+    <!-- Bridge & taut strings -->
+    <path
+        android:fillColor="#FFF3C4"
+        android:pathData="M 27,82 L 36,91 L 39,88 L 30,79 Z"
+        android:strokeColor="#4E342E"
+        android:strokeWidth="1.5" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 29,85 L 91,23 M 33,89 L 95,27"
+        android:strokeColor="#FFFDF7"
+        android:strokeWidth="1.3" />
 </vector>

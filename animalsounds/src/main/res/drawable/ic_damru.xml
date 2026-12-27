@@ -3,36 +3,92 @@
     android:height="120dp"
     android:viewportWidth="120"
     android:viewportHeight="120">
-    <!-- Damru Hourglass Body -->
+    <!-- Left striker cord & wooden bead -->
     <path
-        android:fillColor="#6D4C41"
-        android:pathData="M 38,34 L 82,34 L 64,60 L 82,86 L 38,86 L 56,60 Z" />
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 52,60 C 40,56 30,66 22,74"
+        android:strokeColor="#D32F2F"
+        android:strokeLineCap="round"
+        android:strokeWidth="3" />
+    <path
+        android:fillColor="#FFCA28"
+        android:pathData="M 21,75 m -6,0 a 6,6 0 1,0 12,0 a 6,6 0 1,0 -12,0"
+        android:strokeColor="#5D4037"
+        android:strokeWidth="2.5" />
+    <path
+        android:fillColor="#FFF59D"
+        android:pathData="M 19,72.5 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0" />
 
-    <!-- Top White Drum Head -->
+    <!-- Right striker cord & wooden bead -->
     <path
-        android:fillColor="#FFFDF7"
-        android:strokeColor="#B0BEC5"
-        android:strokeWidth="1"
-        android:pathData="M 60,34 A 22,6 0 1,1 59.99,34 Z" />
-    <!-- Bottom White Drum Head -->
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 68,60 C 80,56 90,66 98,74"
+        android:strokeColor="#D32F2F"
+        android:strokeLineCap="round"
+        android:strokeWidth="3" />
     <path
-        android:fillColor="#FFFDF7"
-        android:strokeColor="#B0BEC5"
-        android:strokeWidth="1"
-        android:pathData="M 60,86 A 22,6 0 1,1 59.99,86 Z" />
+        android:fillColor="#FFCA28"
+        android:pathData="M 99,75 m -6,0 a 6,6 0 1,0 12,0 a 6,6 0 1,0 -12,0"
+        android:strokeColor="#5D4037"
+        android:strokeWidth="2.5" />
+    <path
+        android:fillColor="#FFF59D"
+        android:pathData="M 97,72.5 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0" />
 
-    <!-- Center Waist Band -->
+    <!-- Hourglass wooden body -->
+    <path
+        android:fillColor="#A15C2F"
+        android:pathData="M 32,30 L 88,30 L 66,60 L 88,90 L 32,90 L 54,60 Z"
+        android:strokeColor="#4E342E"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.5" />
+    <!-- Warm right shade on body -->
+    <path
+        android:fillColor="#7B401B"
+        android:pathData="M 60,30 L 88,30 L 66,60 L 88,90 L 60,90 L 60,60 Z" />
+
+    <!-- Crisscross lacing cords -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 38,34 L 78,86 M 50,34 L 68,86 M 70,34 L 52,86 M 82,34 L 42,86"
+        android:strokeColor="#FFF3C4"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.2" />
+
+    <!-- Center golden waist wrap -->
     <path
         android:fillColor="#FFB300"
-        android:pathData="M 54,58 H 66 V 62 H 54 Z" />
+        android:pathData="M 52,55 H 68 V 65 H 52 Z"
+        android:strokeColor="#4E342E"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.5" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 52,60 H 68"
+        android:strokeColor="#D32F2F"
+        android:strokeWidth="2.5" />
 
-    <!-- Knotted Striker Strings with Beads -->
+    <!-- Bottom drum head -->
     <path
-        android:strokeColor="#E53935"
-        android:strokeWidth="2.5"
-        android:pathData="M 54,60 C 40,55 30,65 24,70 M 66,60 C 80,55 90,65 96,70" />
-    <!-- Striker Wooden Beads -->
+        android:fillColor="#FFF8E1"
+        android:pathData="M 60,90 m -29,0 a 29,8.5 0 1,0 58,0 a 29,8.5 0 1,0 -58,0"
+        android:strokeColor="#4E342E"
+        android:strokeWidth="3" />
     <path
-        android:fillColor="#FFD54F"
-        android:pathData="M 22,70 A 4,4 0 1,1 21.99,70 Z M 98,70 A 4,4 0 1,1 97.99,70 Z" />
+        android:fillColor="#EFE0B9"
+        android:pathData="M 60,90 m -22,0 a 22,5.5 0 1,0 44,0 a 22,5.5 0 1,0 -44,0" />
+
+    <!-- Top drum head -->
+    <path
+        android:fillColor="#FFFDF5"
+        android:pathData="M 60,30 m -29,0 a 29,8.5 0 1,0 58,0 a 29,8.5 0 1,0 -58,0"
+        android:strokeColor="#4E342E"
+        android:strokeWidth="3" />
+    <path
+        android:fillColor="#EFE0B9"
+        android:pathData="M 60,30 m -22,0 a 22,5.5 0 1,0 44,0 a 22,5.5 0 1,0 -44,0" />
+    <!-- Top rim sheen -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M 33,29 C 40,22 80,22 87,29 C 80,25 40,25 33,29 Z" />
 </vector>

@@ -3,28 +3,97 @@
     android:height="120dp"
     android:viewportWidth="120"
     android:viewportHeight="120">
-    <!-- Rainbow Sound Bars (Decreasing Lengths) -->
-    <!-- Red C bar -->
-    <path android:fillColor="#E53935" android:pathData="M 28,34 H 92 V 41 H 28 Z" />
-    <!-- Orange D bar -->
-    <path android:fillColor="#FB8C00" android:pathData="M 31,43 H 89 V 50 H 31 Z" />
-    <!-- Yellow E bar -->
-    <path android:fillColor="#FDD835" android:pathData="M 34,52 H 86 V 59 H 34 Z" />
-    <!-- Green F bar -->
-    <path android:fillColor="#43A047" android:pathData="M 37,61 H 83 V 68 H 37 Z" />
-    <!-- Blue G bar -->
-    <path android:fillColor="#1E88E5" android:pathData="M 40,70 H 80 V 77 H 40 Z" />
-    <!-- Purple A bar -->
-    <path android:fillColor="#8E24AA" android:pathData="M 43,79 H 77 V 86 H 43 Z" />
-
-    <!-- Wooden Mallet Striker Stick -->
+    <!-- Wooden frame rails under the bars -->
     <path
-        android:strokeColor="#FFE082"
-        android:strokeWidth="3"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 24,38 L 40,86 M 96,38 L 80,86"
+        android:strokeColor="#4E342E"
         android:strokeLineCap="round"
-        android:pathData="M 30,88 L 84,28" />
-    <!-- Wooden Mallet Head Ball -->
+        android:strokeWidth="10" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 24,38 L 40,86 M 96,38 L 80,86"
+        android:strokeColor="#C68642"
+        android:strokeLineCap="round"
+        android:strokeWidth="5.5" />
+
+    <!-- Rainbow graduated xylophone bars with crisp outlines -->
+    <!-- Red -->
+    <path
+        android:fillColor="#EF5350"
+        android:pathData="M 16,24 H 104 A 4,4 0 0,1 108,28 V 33 A 4,4 0 0,1 104,37 H 16 A 4,4 0 0,1 12,33 V 28 A 4,4 0 0,1 16,24 Z"
+        android:strokeColor="#4E342E"
+        android:strokeWidth="2.5" />
+    <!-- Orange -->
+    <path
+        android:fillColor="#FFA726"
+        android:pathData="M 21,37 H 99 A 4,4 0 0,1 103,41 V 45 A 4,4 0 0,1 99,49 H 21 A 4,4 0 0,1 17,45 V 41 A 4,4 0 0,1 21,37 Z"
+        android:strokeColor="#4E342E"
+        android:strokeWidth="2.5" />
+    <!-- Yellow -->
+    <path
+        android:fillColor="#FFEE58"
+        android:pathData="M 26,49 H 94 A 4,4 0 0,1 98,53 V 57 A 4,4 0 0,1 94,61 H 26 A 4,4 0 0,1 22,57 V 53 A 4,4 0 0,1 26,49 Z"
+        android:strokeColor="#4E342E"
+        android:strokeWidth="2.5" />
+    <!-- Green -->
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M 31,61 H 89 A 4,4 0 0,1 93,65 V 69 A 4,4 0 0,1 89,73 H 31 A 4,4 0 0,1 27,69 V 65 A 4,4 0 0,1 31,61 Z"
+        android:strokeColor="#4E342E"
+        android:strokeWidth="2.5" />
+    <!-- Blue -->
+    <path
+        android:fillColor="#42A5F5"
+        android:pathData="M 36,73 H 84 A 4,4 0 0,1 88,77 V 81 A 4,4 0 0,1 84,85 H 36 A 4,4 0 0,1 32,81 V 77 A 4,4 0 0,1 36,73 Z"
+        android:strokeColor="#4E342E"
+        android:strokeWidth="2.5" />
+    <!-- Purple -->
+    <path
+        android:fillColor="#AB47BC"
+        android:pathData="M 41,85 H 79 A 4,4 0 0,1 83,89 V 93 A 4,4 0 0,1 79,97 H 41 A 4,4 0 0,1 37,93 V 89 A 4,4 0 0,1 41,85 Z"
+        android:strokeColor="#4E342E"
+        android:strokeWidth="2.5" />
+
+    <!-- Little cream mounting pegs -->
+    <path
+        android:fillColor="#FFF8E1"
+        android:pathData="M 24,30.5 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0 M 96,30.5 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0 M 28,43 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0 M 92,43 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0 M 32,55 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0 M 88,55 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0 M 36,67 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0 M 84,67 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0 M 40,79 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0 M 80,79 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0 M 44,91 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0 M 76,91 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0" />
+
+    <!-- Two wooden mallets -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 18,104 L 54,60"
+        android:strokeColor="#4E342E"
+        android:strokeLineCap="round"
+        android:strokeWidth="6" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 18,104 L 54,60"
+        android:strokeColor="#E6B87D"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.8" />
     <path
         android:fillColor="#FFD54F"
-        android:pathData="M 86,26 A 5,5 0 1,1 85.99,26 Z" />
+        android:pathData="M 56,57 m -6.5,0 a 6.5,6.5 0 1,0 13,0 a 6.5,6.5 0 1,0 -13,0"
+        android:strokeColor="#4E342E"
+        android:strokeWidth="2.5" />
+
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 102,104 L 74,48"
+        android:strokeColor="#4E342E"
+        android:strokeLineCap="round"
+        android:strokeWidth="6" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 102,104 L 74,48"
+        android:strokeColor="#E6B87D"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.8" />
+    <path
+        android:fillColor="#FFCA28"
+        android:pathData="M 73,45 m -6.5,0 a 6.5,6.5 0 1,0 13,0 a 6.5,6.5 0 1,0 -13,0"
+        android:strokeColor="#4E342E"
+        android:strokeWidth="2.5" />
 </vector>

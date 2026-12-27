@@ -1,0 +1,83 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Orange webbed feet -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 48,88 V 102 M 64,88 V 102"
+        android:strokeColor="#E65100"
+        android:strokeLineCap="round"
+        android:strokeWidth="4" />
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M 40,102 L 54,102 L 50,96 Z M 56,102 L 72,102 L 66,96 Z"
+        android:strokeColor="#4E342E"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.2" />
+
+    <!-- Large curved orange pelican beak & big throat pouch -->
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M 60,36 L 106,46 C 102,68 78,76 58,60 Z"
+        android:strokeColor="#4E342E"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2" />
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M 60,33 L 108,44 C 109,46 107,49 104,48 L 60,40 Z"
+        android:strokeColor="#4E342E"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.8" />
+    <!-- Pouch shade fold -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 66,48 C 76,62 92,62 100,50"
+        android:strokeColor="#EF6C00"
+        android:strokeLineCap="round"
+        android:strokeWidth="2" />
+
+    <!-- Tail feathers -->
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M 26,72 L 10,64 L 16,80 Z"
+        android:strokeColor="#37474F"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.8" />
+
+    <!-- Rounded creamy-white pelican body & neck -->
+    <path
+        android:fillColor="#FFFDF7"
+        android:pathData="M 52,22 C 66,22 68,36 62,48 C 74,56 76,78 62,88 C 46,96 24,88 22,70 C 22,56 32,48 40,46 C 36,34 40,22 52,22 Z"
+        android:strokeColor="#37474F"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2" />
+
+    <!-- Soft gray-blue wing with dark tips -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M 32,58 C 44,54 58,64 56,78 C 46,84 28,80 24,68 Z"
+        android:strokeColor="#37474F"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.5" />
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M 24,68 C 28,74 36,78 44,79 L 36,82 C 28,80 24,74 24,68 Z" />
+
+    <!-- Head tuft -->
+    <path
+        android:fillColor="#FFFDF7"
+        android:pathData="M 46,23 L 40,16 L 48,18 L 48,12 L 54,22"
+        android:strokeColor="#37474F"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.5" />
+
+    <!-- Cute bright eye -->
+    <path
+        android:fillColor="#263238"
+        android:pathData="M 55,32 m -3.5,0 a 3.5,3.5 0 1,0 7,0 a 3.5,3.5 0 1,0 -7,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 56,30.8 m -1.2,0 a 1.2,1.2 0 1,0 2.4,0 a 1.2,1.2 0 1,0 -2.4,0" />
+</vector>

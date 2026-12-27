@@ -12,7 +12,8 @@ import androidx.annotation.RawRes
  * @property category Category enum ([SoundCategory.FARM], [SoundCategory.WILD], etc.).
  * @property imageRes Drawable resource ID for the illustration.
  * @property soundRes Raw audio resource ID in res/raw (or placeholder).
- * @property emoji Quick emoji icon representing the sound.
+ * @property emoji Quick emoji icon representing the sound (fallback when [useDrawable] is false).
+ * @property useDrawable When true, renders [imageRes] instead of [emoji] in cards and quizzes.
  */
 data class SoundItem(
     val id: String,
@@ -22,4 +23,5 @@ data class SoundItem(
     @param:DrawableRes val imageRes: Int,
     @param:RawRes val soundRes: Int,
     val emoji: String = "🐾",
+    val useDrawable: Boolean = false,
 )

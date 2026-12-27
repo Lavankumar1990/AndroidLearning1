@@ -45,6 +45,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.scale
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -130,19 +131,30 @@ fun SoundCard(
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.Center
             ) {
-                // Big Main Image Display (High-Resolution Icon/Emoji)
+                // Big Main Image Display (Custom Drawable Illustration or Emoji)
                 Box(
                     modifier = Modifier
-                        .size(86.dp)
+                        .size(88.dp)
                         .clip(CircleShape)
                         .background(Color.White.copy(alpha = 0.9f)),
                     contentAlignment = Alignment.Center
                 ) {
-                    Text(
-                        text = item.emoji,
-                        fontSize = 52.sp,
-                        textAlign = TextAlign.Center
-                    )
+                    if (item.useDrawable) {
+                        Image(
+                            painter = painterResource(id = item.imageRes),
+                            contentDescription = item.name,
+                            contentScale = ContentScale.Fit,
+                            modifier = Modifier
+                                .fillMaxSize()
+                                .padding(6.dp)
+                        )
+                    } else {
+                        Text(
+                            text = item.emoji,
+                            fontSize = 52.sp,
+                            textAlign = TextAlign.Center
+                        )
+                    }
                 }
 
                 Spacer(modifier = Modifier.height(8.dp))

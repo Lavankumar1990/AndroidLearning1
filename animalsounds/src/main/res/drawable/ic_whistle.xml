@@ -1,0 +1,62 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Sound puff lines near air slot -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 60,26 L 56,14 M 72,28 L 76,16 M 48,32 L 38,24"
+        android:strokeColor="#42A5F5"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.5" />
+
+    <!-- Red lanyard cord loop at left -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 22,74 C 10,80 8,96 20,102"
+        android:strokeColor="#4E342E"
+        android:strokeLineCap="round"
+        android:strokeWidth="6" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 22,74 C 10,80 8,96 20,102"
+        android:strokeColor="#E53935"
+        android:strokeLineCap="round"
+        android:strokeWidth="3" />
+    <!-- Metal ring -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 26,72 m -6,0 a 6,6 0 1,0 12,0 a 6,6 0 1,0 -12,0"
+        android:strokeColor="#455A64"
+        android:strokeWidth="3" />
+
+    <!-- Classic referee whistle body -->
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M 52,44 L 94,30 C 102,28 108,36 102,44 L 84,60 C 86,80 70,96 50,94 C 30,92 20,76 26,58 C 30,46 42,44 52,44 Z"
+        android:strokeColor="#263238"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.5" />
+    <!-- Bright metallic highlight on body -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M 54,48 L 93,34 C 95,33 97,36 94,38 L 58,52 C 44,54 34,62 34,72 C 30,61 36,49 54,48 Z" />
+    <!-- Lower sky-blue accent stripe -->
+    <path
+        android:fillColor="#42A5F5"
+        android:pathData="M 32,74 C 35,84 44,90 54,90 C 66,90 76,82 78,70 C 70,79 44,82 32,74 Z" />
+    <!-- Air hole slot cutout -->
+    <path
+        android:fillColor="#263238"
+        android:pathData="M 58,42 L 73,37 L 76,43 L 61,48 Z" />
+    <!-- Side pea chamber dimple -->
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M 53,70 m -10,0 a 10,10 0 1,0 20,0 a 10,10 0 1,0 -20,0"
+        android:strokeColor="#263238"
+        android:strokeWidth="2.5" />
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M 50,67 m -3,0 a 3,3 0 1,0 6,0 a 3,3 0 1,0 -6,0" />
+</vector>
