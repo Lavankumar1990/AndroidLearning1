@@ -1,30 +1,160 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:aapt="http://schemas.android.com/aapt"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <path android:pathData="M31,63.928c0,0 6.4,-11 12.1,-13.1c7.2,-2.6 26,-1.4 26,-1.4l38.1,38.1L107,108.928l-32,-1L31,63.928z">
+
+    <!-- Subtle shadows behind sound wave arcs -->
+    <path
+        android:pathData="M 30.065,64.657 A 26.2,26.2 0 0,1 30.065,43.343"
+        android:strokeColor="#22000000"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M 77.935,43.343 A 26.2,26.2 0 0,1 77.935,64.657"
+        android:strokeColor="#22000000"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Inner Sound Wave Arcs (Sunshine Yellow) -->
+    <path
+        android:pathData="M 30.065,64.657 A 26.2,26.2 0 0,1 30.065,43.343"
+        android:strokeColor="#FFFFD54F"
+        android:strokeWidth="3.1"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M 77.935,43.343 A 26.2,26.2 0 0,1 77.935,64.657"
+        android:strokeColor="#FFFFD54F"
+        android:strokeWidth="3.1"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Outer Sound Wave Arcs (Crisp White) -->
+    <path
+        android:pathData="M 25.057,64.534 A 30.8,30.8 0 0,1 25.057,43.466"
+        android:strokeColor="#F2FFFFFF"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M 82.943,43.466 A 30.8,30.8 0 0,1 82.943,64.534"
+        android:strokeColor="#F2FFFFFF"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Soft drop shadow under fluffy mane -->
+    <path
+        android:pathData="M 54,36.208 C 57.377,28.866 64.442,30.759 63.696,38.806 C 70.292,34.136 75.464,39.308 70.794,45.904 C 78.841,45.158 80.734,52.223 73.392,55.6 C 80.734,58.977 78.841,66.042 70.794,65.296 C 75.464,71.892 70.292,77.064 63.696,72.394 C 64.442,80.441 57.377,82.334 54,74.992 C 50.623,82.334 43.558,80.441 44.304,72.394 C 37.708,77.064 32.536,71.892 37.206,65.296 C 29.159,66.042 27.266,58.977 34.608,55.6 C 27.266,52.223 29.159,45.158 37.206,45.904 C 32.536,39.308 37.708,34.136 44.304,38.806 C 43.558,30.759 50.623,28.866 54,36.208 Z"
+        android:fillColor="#2B000000" />
+
+    <!-- Fluffy Scalloped Lion Mane -->
+    <path android:pathData="M 54,34.8 C 57.344,27.53 64.339,29.405 63.6,37.372 C 70.131,32.749 75.251,37.869 70.628,44.4 C 78.595,43.661 80.47,50.656 73.2,54 C 80.47,57.344 78.595,64.339 70.628,63.6 C 75.251,70.131 70.131,75.251 63.6,70.628 C 64.339,78.595 57.344,80.47 54,73.2 C 50.656,80.47 43.661,78.595 44.4,70.628 C 37.869,75.251 32.749,70.131 37.372,63.6 C 29.405,64.339 27.53,57.344 34.8,54 C 27.53,50.656 29.405,43.661 37.372,44.4 C 32.749,37.869 37.869,32.749 44.4,37.372 C 43.661,29.405 50.656,27.53 54,34.8 Z">
         <aapt:attr name="android:fillColor">
             <gradient
-                android:endX="85.84757"
-                android:endY="92.4963"
-                android:startX="42.9492"
-                android:startY="49.59793"
+                android:startX="54"
+                android:startY="30"
+                android:endX="54"
+                android:endY="78"
                 android:type="linear">
-                <item
-                    android:color="#44000000"
-                    android:offset="0.0" />
-                <item
-                    android:color="#00000000"
-                    android:offset="1.0" />
+                <item android:offset="0.0" android:color="#FFFF9442" />
+                <item android:offset="0.52" android:color="#FFFF6F3C" />
+                <item android:offset="1.0" android:color="#FFE64A19" />
             </gradient>
         </aapt:attr>
     </path>
+
+    <!-- Subtle warm upper glow inside mane -->
     <path
-        android:fillColor="#FFFFFF"
-        android:fillType="nonZero"
-        android:pathData="M65.3,45.828l3.8,-6.6c0.2,-0.4 0.1,-0.9 -0.3,-1.1c-0.4,-0.2 -0.9,-0.1 -1.1,0.3l-3.9,6.7c-6.3,-2.8 -13.4,-2.8 -19.7,0l-3.9,-6.7c-0.2,-0.4 -0.7,-0.5 -1.1,-0.3C38.8,38.328 38.7,38.828 38.9,39.228l3.8,6.6C36.2,49.428 31.7,56.028 31,63.928h46C76.3,56.028 71.8,49.428 65.3,45.828zM43.4,57.328c-0.8,0 -1.5,-0.5 -1.8,-1.2c-0.3,-0.7 -0.1,-1.5 0.4,-2.1c0.5,-0.5 1.4,-0.7 2.1,-0.4c0.7,0.3 1.2,1 1.2,1.8C45.3,56.528 44.5,57.328 43.4,57.328L43.4,57.328zM64.6,57.328c-0.8,0 -1.5,-0.5 -1.8,-1.2s-0.1,-1.5 0.4,-2.1c0.5,-0.5 1.4,-0.7 2.1,-0.4c0.7,0.3 1.2,1 1.2,1.8C66.5,56.528 65.6,57.328 64.6,57.328L64.6,57.328z"
-        android:strokeWidth="1"
-        android:strokeColor="#00000000" />
+        android:pathData="M 54,36.02 C 57.01,29.477 63.305,31.164 62.64,38.335 C 68.518,34.174 73.126,38.782 68.965,44.66 C 76.136,43.995 77.823,50.29 71.28,53.3 C 77.823,56.31 76.136,62.605 68.965,61.94 C 73.126,67.818 68.518,72.426 62.64,68.265 C 63.305,75.436 57.01,77.123 54,70.58 C 50.99,77.123 44.695,75.436 45.36,68.265 C 39.482,72.426 34.874,67.818 39.035,61.94 C 31.864,62.605 30.177,56.31 36.72,53.3 C 30.177,50.29 31.864,43.995 39.035,44.66 C 34.874,38.782 39.482,34.174 45.36,38.335 C 44.695,31.164 50.99,29.477 54,36.02 Z"
+        android:fillColor="#22FFD54F" />
+
+    <!-- Left & Right Ears -->
+    <path android:pathData="M 40.2,34.3 A 5.5,5.5 0 1,1 40.2,45.3 A 5.5,5.5 0 1,1 40.2,34.3 Z" android:fillColor="#FFFFB74D" />
+    <path android:pathData="M 40.5,36.8 A 3,3 0 1,1 40.5,42.8 A 3,3 0 1,1 40.5,36.8 Z" android:fillColor="#FFFF8A80" />
+    <path android:pathData="M 67.8,34.3 A 5.5,5.5 0 1,1 67.8,45.3 A 5.5,5.5 0 1,1 67.8,34.3 Z" android:fillColor="#FFFFB74D" />
+    <path android:pathData="M 67.5,36.8 A 3,3 0 1,1 67.5,42.8 A 3,3 0 1,1 67.5,36.8 Z" android:fillColor="#FFFF8A80" />
+
+    <!-- Lion Face Head -->
+    <path android:pathData="M54,39.4 C63.4,39.4 70.2,45.8 70.2,54.6 C70.2,63.8 63.2,69.8 54,69.8 C44.8,69.8 37.8,63.8 37.8,54.6 C37.8,45.8 44.6,39.4 54,39.4 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="39"
+                android:endX="54"
+                android:endY="70"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFFFE073" />
+                <item android:offset="0.6" android:color="#FFFFC13B" />
+                <item android:offset="1.0" android:color="#FFFFA726" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Cute Forehead Fur Tuft -->
+    <path
+        android:pathData="M51.2,40.3 C52.4,37.0 55.6,37.0 56.8,39.9 C55.6,39.5 54.5,39.8 54.1,40.6 C53.4,39.8 52.2,39.8 51.2,40.3 Z"
+        android:fillColor="#FFFFE073" />
+
+    <!-- Friendly Tiny Eyebrows -->
+    <path
+        android:pathData="M45.0,47.6 Q47.6,45.8 50.2,47.2"
+        android:strokeColor="#FFBF6914"
+        android:strokeWidth="1.35"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M57.8,47.2 Q60.4,45.8 63.0,47.6"
+        android:strokeColor="#FFBF6914"
+        android:strokeWidth="1.35"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Rosy Cheeks -->
+    <path android:pathData="M 43.2,57.1 A 3.1,1.9 0 1,1 43.2,60.9 A 3.1,1.9 0 1,1 43.2,57.1 Z" android:fillColor="#88FF6F61" />
+    <path android:pathData="M 64.8,57.1 A 3.1,1.9 0 1,1 64.8,60.9 A 3.1,1.9 0 1,1 64.8,57.1 Z" android:fillColor="#88FF6F61" />
+
+    <!-- Plush Cream Muzzle -->
+    <path android:pathData="M48.6,56.4 C46.2,56.4 44.7,58.6 44.7,60.9 C44.7,64.2 47.5,66.4 50.9,66.4 C52.2,66.4 53.2,66.0 54.0,65.3 C54.8,66.0 55.8,66.4 57.1,66.4 C60.5,66.4 63.3,64.2 63.3,60.9 C63.3,58.6 61.8,56.4 59.4,56.4 C57.6,56.4 55.8,55.2 54.0,55.2 C52.2,55.2 50.4,56.4 48.6,56.4 Z" android:fillColor="#FFFFFDF7" />
+
+    <!-- Sparkling Eyes -->
+    <path android:pathData="M 47.5,49.7 A 2.9,3.1 0 1,1 47.5,55.9 A 2.9,3.1 0 1,1 47.5,49.7 Z" android:fillColor="#FF2E1A12" />
+    <path android:pathData="M 46.5,50.6 A 1.1,1.1 0 1,1 46.5,52.8 A 1.1,1.1 0 1,1 46.5,50.6 Z" android:fillColor="#FFFFFFFF" />
+    <path android:pathData="M 48.5,53.5 A 0.5,0.5 0 1,1 48.5,54.5 A 0.5,0.5 0 1,1 48.5,53.5 Z" android:fillColor="#DDFFFFFF" />
+
+    <path android:pathData="M 60.5,49.7 A 2.9,3.1 0 1,1 60.5,55.9 A 2.9,3.1 0 1,1 60.5,49.7 Z" android:fillColor="#FF2E1A12" />
+    <path android:pathData="M 59.5,50.6 A 1.1,1.1 0 1,1 59.5,52.8 A 1.1,1.1 0 1,1 59.5,50.6 Z" android:fillColor="#FFFFFFFF" />
+    <path android:pathData="M 61.5,53.5 A 0.5,0.5 0 1,1 61.5,54.5 A 0.5,0.5 0 1,1 61.5,53.5 Z" android:fillColor="#DDFFFFFF" />
+
+    <!-- Joyful Little Open Smile & Tongue -->
+    <path
+        android:pathData="M50.8,61.6 C51.6,65.2 56.4,65.2 57.2,61.6 Z"
+        android:fillColor="#FFE55353" />
+    <path
+        android:pathData="M52.1,63.2 C52.9,62.3 55.1,62.3 55.9,63.2 C55.0,64.8 53.0,64.8 52.1,63.2 Z"
+        android:fillColor="#FFFF8A80" />
+
+    <!-- Smile Strokes & Philtrum -->
+    <path
+        android:pathData="M54.0,59.8 L54.0,61.5"
+        android:strokeColor="#FF4E2A1E"
+        android:strokeWidth="1.35"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M49.4,60.9 Q51.6,63.2 54.0,61.4 Q56.4,63.2 58.6,60.9"
+        android:strokeColor="#FF4E2A1E"
+        android:strokeWidth="1.35"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Cute Rounded Nose -->
+    <path android:pathData="M51.1,57.4 C51.1,56.5 52.3,56.2 54.0,56.2 C55.7,56.2 56.9,56.5 56.9,57.4 C56.9,58.6 55.1,60.2 54.0,60.2 C52.9,60.2 51.1,58.6 51.1,57.4 Z" android:fillColor="#FF4E2A1E" />
+    <path android:pathData="M 52.8,56.7 A 0.9,0.5 0 1,1 52.8,57.7 A 0.9,0.5 0 1,1 52.8,56.7 Z" android:fillColor="#88FFFFFF" />
+
 </vector>

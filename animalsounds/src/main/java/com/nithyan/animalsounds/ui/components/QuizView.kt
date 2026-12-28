@@ -21,7 +21,6 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -30,13 +29,13 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.lazy.grid.GridCells
-import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
-import androidx.compose.foundation.lazy.grid.items
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.VolumeUp
+import androidx.compose.material.icons.rounded.ArrowForward
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.Refresh
@@ -73,6 +72,8 @@ import com.nithyan.animalsounds.ui.theme.SunshineYellow
 
 /**
  * Toddler-friendly Quiz Mode view: "Guess the Sound!".
+ *
+ * Designed with smooth full-page scrolling and responsive Next button layout.
  */
 @Composable
 fun QuizView(
@@ -83,9 +84,12 @@ fun QuizView(
     onNextQuestion: () -> Unit,
     modifier: Modifier = Modifier
 ) {
+    val scrollState = rememberScrollState()
+
     Column(
         modifier = modifier
             .fillMaxSize()
+            .verticalScroll(scrollState)
             .padding(16.dp),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
@@ -209,43 +213,26 @@ fun QuizView(
                         .fillMaxWidth()
                         .padding(16.dp),
                     verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.SpaceBetween
+                    horizontalArrangement = Arrangement.Start
                 ) {
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        Icon(
-                            imageVector = if (isCorrect) Icons.Rounded.CheckCircle else Icons.Rounded.Close,
-                            contentDescription = null,
-                            tint = bannerTextColor,
-                            modifier = Modifier.size(32.dp)
-                        )
-                        Spacer(modifier = Modifier.width(12.dp))
-                        Text(
-                            text = if (isCorrect) "Hooray! Super Job! 🎉 ⭐" else "Oops! Try again! 🐶",
-                            fontSize = 18.sp,
-                            fontWeight = FontWeight.ExtraBold,
-                            color = bannerTextColor
-                        )
-                    }
-
-                    if (isCorrect) {
-                        Button(
-                            onClick = onNextQuestion,
-                            colors = ButtonDefaults.buttonColors(containerColor = MintGreen),
-                            shape = CircleShape
-                        ) {
-                            Text(
-                                text = "Next ➡️",
-                                fontSize = 16.sp,
-                                fontWeight = FontWeight.Bold,
-                                color = Color.White
-                            )
-                        }
-                    }
+                    Icon(
+                        imageVector = if (isCorrect) Icons.Rounded.CheckCircle else Icons.Rounded.Close,
+                        contentDescription = null,
+                        tint = bannerTextColor,
+                        modifier = Modifier.size(32.dp)
+                    )
+                    Spacer(modifier = Modifier.width(12.dp))
+                    Text(
+                        text = if (isCorrect) "Hooray! Super Job! 🎉 ⭐" else "Oops! Try again! 🐶",
+                        fontSize = 18.sp,
+                        fontWeight = FontWeight.ExtraBold,
+                        color = bannerTextColor
+                    )
                 }
             }
         }
 
-        // Option Choices Grid (3 Options)
+        // Option Choices Section (3 Options in a Row)
         Text(
             text = "Which animal or sound is it?",
             fontSize = 18.sp,
@@ -256,18 +243,18 @@ fun QuizView(
                 .padding(bottom = 12.dp)
         )
 
-        LazyVerticalGrid(
-            columns = GridCells.Fixed(3),
-            horizontalArrangement = Arrangement.spacedBy(12.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp),
-            contentPadding = PaddingValues(bottom = 16.dp)
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(bottom = 16.dp),
+            horizontalArrangement = Arrangement.spacedBy(10.dp)
         ) {
-            items(quizState.options) { option ->
+            quizState.options.forEach { option ->
                 val isSelected = quizState.selectedOptionId == option.id
                 val isTarget = option.id == quizState.targetSound.id
 
                 val cardScale by animateFloatAsState(
-                    targetValue = if (isSelected) 1.08f else 1.0f,
+                    targetValue = if (isSelected) 1.06f else 1.0f,
                     animationSpec = spring(
                         dampingRatio = Spring.DampingRatioMediumBouncy,
                         stiffness = Spring.StiffnessLow
@@ -281,74 +268,125 @@ fun QuizView(
                     else -> null
                 }
 
-                Card(
-                    modifier = Modifier
-                        .scale(cardScale)
-                        .height(140.dp)
-                        .clickable { onOptionSelected(option) },
-                    shape = RoundedCornerShape(20.dp),
-                    colors = CardDefaults.cardColors(
-                        containerColor = when {
-                            quizState.isAnswered && isTarget -> QuizSuccessBg
-                            isSelected && quizState.isCorrect == false -> QuizTryAgainBg
-                            else -> Color.White
-                        }
-                    ),
-                    elevation = CardDefaults.cardElevation(defaultElevation = 4.dp),
-                    border = optionBorder
-                ) {
-                    Column(
+                Box(modifier = Modifier.weight(1f)) {
+                    Card(
                         modifier = Modifier
-                            .fillMaxSize()
-                            .padding(8.dp),
-                        horizontalAlignment = Alignment.CenterHorizontally,
-                        verticalArrangement = Arrangement.Center
-                    ) {
-                        Box(
-                            modifier = Modifier
-                                .size(64.dp)
-                                .clip(CircleShape)
-                                .background(Color(0xFFF5F5F5)),
-                            contentAlignment = Alignment.Center
-                        ) {
-                            if (option.useDrawable) {
-                                Image(
-                                    painter = painterResource(id = option.imageRes),
-                                    contentDescription = option.name,
-                                    contentScale = ContentScale.Fit,
-                                    modifier = Modifier
-                                        .fillMaxSize()
-                                        .padding(5.dp)
-                                )
-                            } else {
-                                Text(
-                                    text = option.emoji,
-                                    fontSize = 38.sp,
-                                    textAlign = TextAlign.Center
-                                )
+                            .fillMaxWidth()
+                            .scale(cardScale)
+                            .height(135.dp)
+                            .clickable { onOptionSelected(option) },
+                        shape = RoundedCornerShape(20.dp),
+                        colors = CardDefaults.cardColors(
+                            containerColor = when {
+                                quizState.isAnswered && isTarget -> QuizSuccessBg
+                                isSelected && quizState.isCorrect == false -> QuizTryAgainBg
+                                else -> Color.White
                             }
+                        ),
+                        elevation = CardDefaults.cardElevation(defaultElevation = 4.dp),
+                        border = optionBorder
+                    ) {
+                        Column(
+                            modifier = Modifier
+                                .fillMaxSize()
+                                .padding(6.dp),
+                            horizontalAlignment = Alignment.CenterHorizontally,
+                            verticalArrangement = Arrangement.Center
+                        ) {
+                            Box(
+                                modifier = Modifier
+                                    .size(56.dp)
+                                    .clip(CircleShape)
+                                    .background(Color(0xFFF5F5F5)),
+                                contentAlignment = Alignment.Center
+                            ) {
+                                if (option.useDrawable) {
+                                    Image(
+                                        painter = painterResource(id = option.imageRes),
+                                        contentDescription = option.name,
+                                        contentScale = ContentScale.Fit,
+                                        modifier = Modifier
+                                            .fillMaxSize()
+                                            .padding(4.dp)
+                                    )
+                                } else {
+                                    Text(
+                                        text = option.emoji,
+                                        fontSize = 32.sp,
+                                        textAlign = TextAlign.Center
+                                    )
+                                }
+                            }
+
+                            Spacer(modifier = Modifier.height(6.dp))
+
+                            Text(
+                                text = option.name,
+                                fontSize = 14.sp,
+                                fontWeight = FontWeight.Bold,
+                                color = Color(0xFF222222),
+                                textAlign = TextAlign.Center,
+                                maxLines = 1
+                            )
                         }
-
-                        Spacer(modifier = Modifier.height(8.dp))
-
-                        Text(
-                            text = option.name,
-                            fontSize = 16.sp,
-                            fontWeight = FontWeight.Bold,
-                            color = Color(0xFF222222),
-                            textAlign = TextAlign.Center
-                        )
                     }
                 }
             }
         }
 
-        if (!quizState.isAnswered) {
+        // Action Buttons Bar
+        if (quizState.isAnswered) {
+            Button(
+                onClick = onNextQuestion,
+                colors = ButtonDefaults.buttonColors(containerColor = MintGreen),
+                shape = CircleShape,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(54.dp)
+            ) {
+                Text(
+                    text = "Next Question ➡️",
+                    fontSize = 18.sp,
+                    fontWeight = FontWeight.ExtraBold,
+                    color = Color.White
+                )
+                Spacer(modifier = Modifier.width(8.dp))
+                Icon(
+                    imageVector = Icons.Rounded.ArrowForward,
+                    contentDescription = "Next Question",
+                    tint = Color.White
+                )
+            }
+
+            Spacer(modifier = Modifier.height(10.dp))
+
+            Button(
+                onClick = onReplaySound,
+                colors = ButtonDefaults.buttonColors(containerColor = SunshineYellow),
+                shape = CircleShape,
+                modifier = Modifier.height(44.dp)
+            ) {
+                Icon(
+                    imageVector = Icons.Rounded.Refresh,
+                    contentDescription = "Replay",
+                    tint = Color(0xFFE65100)
+                )
+                Spacer(modifier = Modifier.width(6.dp))
+                Text(
+                    text = "Replay Sound 🔊",
+                    fontSize = 15.sp,
+                    fontWeight = FontWeight.Bold,
+                    color = Color(0xFFE65100)
+                )
+            }
+        } else {
             Button(
                 onClick = onReplaySound,
                 colors = ButtonDefaults.buttonColors(containerColor = BrightCoral),
                 shape = CircleShape,
-                modifier = Modifier.padding(top = 8.dp)
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(50.dp)
             ) {
                 Icon(
                     imageVector = Icons.Rounded.Refresh,
@@ -357,8 +395,8 @@ fun QuizView(
                 )
                 Spacer(modifier = Modifier.width(8.dp))
                 Text(
-                    text = "Replay Sound",
-                    fontSize = 16.sp,
+                    text = "Replay Sound 🔊",
+                    fontSize = 17.sp,
                     fontWeight = FontWeight.Bold,
                     color = Color.White
                 )

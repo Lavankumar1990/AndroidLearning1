@@ -38,11 +38,13 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.viewmodel.compose.viewModel
+import com.nithyan.animalsounds.R
 import com.nithyan.animalsounds.data.SoundRepository
 import com.nithyan.animalsounds.ui.MainViewModel
 import com.nithyan.animalsounds.ui.components.CategoryChips
@@ -103,7 +105,7 @@ fun MainScreen(
                 title = {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Text(
-                            text = "WildEcho",
+                            text = stringResource(R.string.app_name),
                             fontSize = 26.sp,
                             fontWeight = FontWeight.ExtraBold,
                             color = BrightCoral
