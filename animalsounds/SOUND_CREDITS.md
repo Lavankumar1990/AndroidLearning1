@@ -1,9 +1,9 @@
 ﻿# Sound Credits & Licenses
 
-86 of 87 files in `animalsounds/src/main/res/raw/` were replaced with real MP3 recordings from [Freesound](https://freesound.org/) and [Wikimedia Commons](https://commons.wikimedia.org/).
+129 of 130 files in `animalsounds/src/main/res/raw/` are real MP3/OGG recordings from [Freesound](https://freesound.org/) and [Wikimedia Commons](https://commons.wikimedia.org/).
 
 ## Summary
-- **CC0 / Public Domain:** 59
+- **CC0 / Public Domain:** 102 (59 original + 43 newly added)
 - **CC BY (attribution required):** 16
 - **CC BY-SA (attribution + share-alike):** 1
 - **CC BY-NC (non-commercial only — replace before commercial/ad-supported release):** 10
@@ -102,3 +102,53 @@
 | `wolf.mp3` | REAL | Freesound | [Wolf Howl](https://freesound.org/people/Zarry/sounds/178580/) | Zarry | CC BY-NC 3.0 | 4.92s | 107.6 KB |
 | `xylophone.mp3` | REAL | Freesound | [xylophone melody](https://freesound.org/people/PhonosUPF/sounds/487668/) | PhonosUPF | CC0 1.0 | 2.4s | 57.7 KB |
 | `zebra.mp3` | REAL | Freesound | [Zebras - Grant's Zebra Braying](https://freesound.org/people/TheKingOfGeeks360/sounds/850661/) | TheKingOfGeeks360 | CC0 1.0 | 3.38s | 75.4 KB |
+
+
+## Newly Added Sounds (43 — All CC0 / Public Domain)
+
+| File | Status | Source | Title | Author | License | Duration | Size |
+| :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: |
+| `accordion.mp3` | REAL | Freesound | [Accordion Keyboard Octave E4.m4a](https://freesound.org/people/Miles_Thompson/sounds/560860/) | Miles_Thompson | CC0 1.0 | - | 17.1 KB |
+| `alarm_clock.mp3` | REAL | Freesound | [alarm_clock.wav](https://freesound.org/people/xyzr_kx/sounds/14262/) | xyzr_kx | CC0 1.0 | - | 174.8 KB |
+| `alpaca.mp3` | REAL | Freesound | [Camelids - Alpaca; High Moan](https://freesound.org/people/TheKingOfGeeks360/sounds/852641/) | TheKingOfGeeks360 | CC0 1.0 | - | 15.8 KB |
+| `applause.mp3` | REAL | Freesound | [Applause9](https://freesound.org/people/Pizzazif/sounds/728118/) | Pizzazif | CC0 1.0 | - | 79.2 KB |
+| `banjo.mp3` | REAL | Freesound | [Banjo ish.wav](https://freesound.org/people/Breekbot/sounds/87070/) | Breekbot | CC0 1.0 | - | 223.9 KB |
+| `bongo.mp3` | REAL | Freesound | [bongo_opentones_highdrum.flac](https://freesound.org/people/KJose/sounds/620247/) | KJose | CC0 1.0 | - | 120.1 KB |
+| `bus.mp3` | REAL | Freesound | [BusHorn_LAURENPOND.wav](https://freesound.org/people/LaurenPonder/sounds/635681/) | LaurenPonder | CC0 1.0 | - | 102.8 KB |
+| `campfire.mp3` | REAL | Freesound | [Fire Crackling - Cozy Campfire & Fireplace SFX](https://freesound.org/people/LilMati/sounds/714566/) | LilMati | CC0 1.0 | - | 127.3 KB |
+| `chimpanzee.mp3` | REAL | Freesound | [S27-30 Chimpanzee Loud screams.wav](https://freesound.org/people/craigsmith/sounds/675430/) | craigsmith | CC0 1.0 | - | 86.1 KB |
+| `cicada.mp3` | REAL | Freesound | [Cicada Wings Closeup Buzzes Denoised](https://freesound.org/people/loganzsound/sounds/872856/) | loganzsound | CC0 1.0 | - | 160.6 KB |
+| `cricket.mp3` | REAL | Freesound | [cricket chirping (slow)](https://freesound.org/people/_sinny_/sounds/822935/) | _sinny_ | CC0 1.0 | - | 55.9 KB |
+| `cuckoo.mp3` | REAL | Freesound | [CUCKOO - 1](https://freesound.org/people/SamuelGremaud/sounds/517779/) | SamuelGremaud | CC0 1.0 | - | 98.1 KB |
+| `deer.mp3` | REAL | Freesound | [Deer_Bark_5_s](https://freesound.org/people/ferventtorpor/sounds/696776/) | ferventtorpor | CC0 1.0 | - | 22.8 KB |
+| `dolphin.mp3` | REAL | Freesound | [DOLPHIN_SFX_5](https://freesound.org/people/leonseptavaux/sounds/711803/) | leonseptavaux | CC0 1.0 | - | 163 KB |
+| `door_knock.ogg` | REAL | Wikimedia Commons | [Knocking on wood or door.ogg](https://commons.wikimedia.org/wiki/File:Knocking_on_wood_or_door.ogg) | stephan | Public domain | 6.24s | 152 KB |
+| `fly.mp3` | REAL | Freesound | [Fly buzzing my head at a lake](https://freesound.org/people/burgersmoke/sounds/642010/) | burgersmoke | CC0 1.0 | - | 114.7 KB |
+| `grasshopper.mp3` | REAL | Freesound | [Grasshopper](https://freesound.org/people/lauris3722/sounds/161720/) | lauris3722 | CC0 1.0 | - | 252.6 KB |
+| `guinea_pig.mp3` | REAL | Freesound | [Rodents - American Guinea Pig, Squealing, Close Perspective](https://freesound.org/people/TheKingOfGeeks360/sounds/815837/) | TheKingOfGeeks360 | CC0 1.0 | - | 64.9 KB |
+| `hamster.mp3` | REAL | Freesound | [hamster Squeak， animal sound ，](https://freesound.org/people/lusania/sounds/815243/) | lusania | CC0 1.0 | - | 155.6 KB |
+| `harp.ogg` | REAL | Wikimedia Commons | [Gliss.ogg](https://commons.wikimedia.org/wiki/File:Gliss.ogg) | Daniel Musiklexikon | Public domain | 5.78s | 96.3 KB |
+| `hyena.mp3` | REAL | Freesound | [HyenaLaugh3.wav](https://freesound.org/people/sounagix/sounds/680846/) | sounagix | CC0 1.0 | - | 20.4 KB |
+| `kookaburra.mp3` | REAL | Freesound | [kookaburra](https://freesound.org/people/soundofsong/sounds/841979/) | soundofsong | CC0 1.0 | - | 140.7 KB |
+| `laugh.mp3` | REAL | Freesound | [Child_laughing.wav](https://freesound.org/people/Teumova/sounds/439667/) | Teumova | CC0 1.0 | - | 72.7 KB |
+| `mosquito.mp3` | REAL | Freesound | [MOSQUITO_01.wav](https://freesound.org/people/hectorsoto19/sounds/462440/) | hectorsoto19 | CC0 1.0 | - | 248 KB |
+| `mouse.mp3` | REAL | Freesound | [Mouse.mp3](https://freesound.org/people/Smokey9977/sounds/569564/) | Smokey9977 | CC0 1.0 | - | 146.9 KB |
+| `ocean_waves.mp3` | REAL | Freesound | [Waves 001](https://freesound.org/people/TheWoodlandNomad/sounds/363118/) | TheWoodlandNomad | CC0 1.0 | - | 153.3 KB |
+| `otter.mp3` | REAL | Freesound | [otters.mp3](https://freesound.org/people/marmar182/sounds/572680/) | marmar182 | CC0 1.0 | - | 129.9 KB |
+| `phone.mp3` | REAL | Freesound | [Electronic Landline Telephone Ringing](https://freesound.org/people/G.M_Isaac/sounds/866047/) | G.M_Isaac | CC0 1.0 | - | 59.7 KB |
+| `rabbit.mp3` | REAL | Freesound | [Rabbit Thump on Soil](https://freesound.org/people/kessir/sounds/386007/) | kessir | CC0 1.0 | - | 142.8 KB |
+| `rain.mp3` | REAL | Freesound | [RAIN FALLS ON THE ROOF.mp3](https://freesound.org/people/sofiaromero.n/sounds/584060/) | sofiaromero.n | CC0 1.0 | - | 89.8 KB |
+| `saxophone.mp3` | REAL | Freesound | [saxophone_1.wav](https://freesound.org/people/piedoom/sounds/88590/) | piedoom | CC0 1.0 | - | 133.9 KB |
+| `sea_lion.mp3` | REAL | Freesound | [Quick sea lion bark](https://freesound.org/people/RavenWolfProds/sounds/503658/) | RavenWolfProds | CC0 1.0 | - | 19.1 KB |
+| `seagull.ogg` | REAL | Wikimedia Commons | [Western Gull Golden Gate National Recreation Area.ogg](https://commons.wikimedia.org/wiki/File:Western_Gull_Golden_Gate_National_Recreation_Area.ogg) | National Park Service | Public domain | 4.65s | 93.1 KB |
+| `seal.mp3` | REAL | Freesound | [Sea Lion 2.wav](https://freesound.org/people/nifvimp/sounds/680734/) | nifvimp | CC0 1.0 | - | 17.2 KB |
+| `ship.mp3` | REAL | Freesound | [Ship Horn - Fog Horn - Cruise Ship Grand Princess](https://freesound.org/people/coalcon/sounds/636075/) | coalcon | CC0 1.0 | - | 133.6 KB |
+| `squirrel.mp3` | REAL | Freesound | [Two Ground Squirrels Interacting](https://freesound.org/people/burgersmoke/sounds/640994/) | burgersmoke | CC0 1.0 | - | 197 KB |
+| `subway.mp3` | REAL | Freesound | [H5 subway train hum](https://freesound.org/people/chungus43A/sounds/721022/) | chungus43A | CC0 1.0 | - | 146.7 KB |
+| `thunder.mp3` | REAL | Freesound | [Thunder Clap2](https://freesound.org/people/roboroo/sounds/436794/) | roboroo | CC0 1.0 | - | 162 KB |
+| `tractor.mp3` | REAL | Freesound | [tractor engine start](https://freesound.org/people/lauderson/sounds/707744/) | lauderson | CC0 1.0 | - | 46.4 KB |
+| `walrus.mp3` | REAL | Freesound | [paget_ludovic_2014_2015_si_morse.wav](https://freesound.org/people/LudoLPCIM/sounds/253689/) | LudoLPCIM | CC0 1.0 | - | 180.3 KB |
+| `whale.mp3` | REAL | Freesound | [LowWhalesong.wav](https://freesound.org/people/RebekahDay/sounds/171945/) | RebekahDay | CC0 1.0 | - | 133.7 KB |
+| `wind.mp3` | REAL | Freesound | [wind blowing](https://freesound.org/people/MC_sounds737/sounds/759668/) | MC_sounds737 | CC0 1.0 | - | 75.9 KB |
+| `woodpecker.mp3` | REAL | Freesound | [Woodpecker Pecking](https://freesound.org/people/Terry93D/sounds/342096/) | Terry93D | CC0 1.0 | - | 62.7 KB |
+

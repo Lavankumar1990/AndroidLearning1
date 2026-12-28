@@ -18,7 +18,8 @@ private val LightColorScheme = lightColorScheme(
     onBackground = Color(0xFF212121),
     surface = CardSurfaceWhite,
     onSurface = Color(0xFF212121),
-    surfaceVariant = Color(0xFFF5F5F5)
+    surfaceVariant = Color(0xFFF0F0F0),
+    onSurfaceVariant = Color(0xFF555555)
 )
 
 private val DarkColorScheme = darkColorScheme(
@@ -31,7 +32,9 @@ private val DarkColorScheme = darkColorScheme(
     background = Color(0xFF121212),
     onBackground = Color(0xFFEEEEEE),
     surface = Color(0xFF1E1E1E),
-    onSurface = Color(0xFFEEEEEE)
+    onSurface = Color(0xFFEEEEEE),
+    surfaceVariant = Color(0xFF2A2A2A),
+    onSurfaceVariant = Color(0xFFCCCCCC)
 )
 
 @Composable

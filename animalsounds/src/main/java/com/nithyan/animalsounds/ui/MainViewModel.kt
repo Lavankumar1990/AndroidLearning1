@@ -34,8 +34,22 @@ class MainViewModel : ViewModel() {
     private val _isQuizMode = MutableStateFlow(false)
     val isQuizMode: StateFlow<Boolean> = _isQuizMode.asStateFlow()
 
+    private val _isDarkMode = MutableStateFlow<Boolean?>(null) // null = follow system default
+    val isDarkMode: StateFlow<Boolean?> = _isDarkMode.asStateFlow()
+
     private val _quizState = MutableStateFlow<QuizState?>(null)
     val quizState: StateFlow<QuizState?> = _quizState.asStateFlow()
+
+    /**
+     * Toggles dark mode override: System Default -> Dark -> Light -> System Default.
+     */
+    fun toggleDarkMode() {
+        _isDarkMode.value = when (_isDarkMode.value) {
+            null -> true
+            true -> false
+            false -> null
+        }
+    }
 
     /**
      * Selects a category filter.

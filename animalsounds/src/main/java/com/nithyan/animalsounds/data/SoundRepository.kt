@@ -19,6 +19,15 @@ object SoundRepository {
     val allSounds: List<SoundItem> = listOf(
         // ==================== FARM CATEGORY (A-Z) ====================
         SoundItem(
+            id = "farm_alpaca",
+            name = "Alpaca",
+            soundText = "Mmm-hum!",
+            category = SoundCategory.FARM,
+            imageRes = R.drawable.ic_sheep,
+            soundRes = R.raw.alpaca,
+            emoji = "🦙"
+        ),
+        SoundItem(
             id = "farm_bee",
             name = "Bee",
             soundText = "Bzz-bzz!",
@@ -118,6 +127,24 @@ object SoundRepository {
             emoji = "🪿"
         ),
         SoundItem(
+            id = "farm_guinea_pig",
+            name = "Guinea Pig",
+            soundText = "Wheek-wheek!",
+            category = SoundCategory.FARM,
+            imageRes = R.drawable.ic_pig,
+            soundRes = R.raw.guinea_pig,
+            emoji = "🐹"
+        ),
+        SoundItem(
+            id = "farm_hamster",
+            name = "Hamster",
+            soundText = "Squeak-squeak!",
+            category = SoundCategory.FARM,
+            imageRes = R.drawable.ic_pig,
+            soundRes = R.raw.hamster,
+            emoji = "🐹"
+        ),
+        SoundItem(
             id = "farm_horse",
             name = "Horse",
             soundText = "Neigh!",
@@ -127,6 +154,15 @@ object SoundRepository {
             emoji = "🐴"
         ),
         SoundItem(
+            id = "farm_mouse",
+            name = "Mouse",
+            soundText = "Squeak!",
+            category = SoundCategory.FARM,
+            imageRes = R.drawable.ic_cat,
+            soundRes = R.raw.mouse,
+            emoji = "🐭"
+        ),
+        SoundItem(
             id = "farm_pig",
             name = "Pig",
             soundText = "Oink!",
@@ -134,6 +170,15 @@ object SoundRepository {
             imageRes = R.drawable.ic_pig,
             soundRes = R.raw.pig,
             emoji = "🐷"
+        ),
+        SoundItem(
+            id = "farm_rabbit",
+            name = "Rabbit",
+            soundText = "Thump-thump!",
+            category = SoundCategory.FARM,
+            imageRes = R.drawable.ic_cat,
+            soundRes = R.raw.rabbit,
+            emoji = "🐰"
         ),
         SoundItem(
             id = "farm_rooster",
@@ -201,6 +246,24 @@ object SoundRepository {
             emoji = "🐆"
         ),
         SoundItem(
+            id = "wild_chimpanzee",
+            name = "Chimpanzee",
+            soundText = "Ooh-ooh-ee!",
+            category = SoundCategory.WILD,
+            imageRes = R.drawable.ic_monkey,
+            soundRes = R.raw.chimpanzee,
+            emoji = "🐒"
+        ),
+        SoundItem(
+            id = "wild_deer",
+            name = "Deer",
+            soundText = "Bark-bellow!",
+            category = SoundCategory.WILD,
+            imageRes = R.drawable.ic_horse,
+            soundRes = R.raw.deer,
+            emoji = "🦌"
+        ),
+        SoundItem(
             id = "wild_elephant",
             name = "Elephant",
             soundText = "Trumpet!",
@@ -253,6 +316,15 @@ object SoundRepository {
             imageRes = R.drawable.ic_elephant,
             soundRes = R.raw.hippo,
             emoji = "🦛"
+        ),
+        SoundItem(
+            id = "wild_hyena",
+            name = "Hyena",
+            soundText = "Ha-ha-whoop!",
+            category = SoundCategory.WILD,
+            imageRes = R.drawable.ic_dog,
+            soundRes = R.raw.hyena,
+            emoji = "🐾"
         ),
         SoundItem(
             id = "wild_kangaroo",
@@ -327,6 +399,15 @@ object SoundRepository {
             emoji = "🐍"
         ),
         SoundItem(
+            id = "wild_squirrel",
+            name = "Squirrel",
+            soundText = "Chitter-chirp!",
+            category = SoundCategory.WILD,
+            imageRes = R.drawable.ic_bear,
+            soundRes = R.raw.squirrel,
+            emoji = "🐿️"
+        ),
+        SoundItem(
             id = "wild_tiger",
             name = "Tiger",
             soundText = "Grrr-Roar!",
@@ -354,6 +435,62 @@ object SoundRepository {
             emoji = "🦓"
         ),
 
+        // ==================== OCEAN CATEGORY (A-Z) ====================
+        SoundItem(
+            id = "ocean_dolphin",
+            name = "Dolphin",
+            soundText = "Click-whistle!",
+            category = SoundCategory.OCEAN,
+            imageRes = R.drawable.ic_duck,
+            soundRes = R.raw.dolphin,
+            emoji = "🐬"
+        ),
+        SoundItem(
+            id = "ocean_otter",
+            name = "Otter",
+            soundText = "Chirp-squeak!",
+            category = SoundCategory.OCEAN,
+            imageRes = R.drawable.ic_bear,
+            soundRes = R.raw.otter,
+            emoji = "🦦"
+        ),
+        SoundItem(
+            id = "ocean_sea_lion",
+            name = "Sea Lion",
+            soundText = "Arf-arf!",
+            category = SoundCategory.OCEAN,
+            imageRes = R.drawable.ic_dog,
+            soundRes = R.raw.sea_lion,
+            emoji = "🦭"
+        ),
+        SoundItem(
+            id = "ocean_seal",
+            name = "Seal",
+            soundText = "Bark-bark!",
+            category = SoundCategory.OCEAN,
+            imageRes = R.drawable.ic_dog,
+            soundRes = R.raw.seal,
+            emoji = "🦭"
+        ),
+        SoundItem(
+            id = "ocean_walrus",
+            name = "Walrus",
+            soundText = "Bellow-grunt!",
+            category = SoundCategory.OCEAN,
+            imageRes = R.drawable.ic_elephant,
+            soundRes = R.raw.walrus,
+            emoji = "🦭"
+        ),
+        SoundItem(
+            id = "ocean_whale",
+            name = "Whale",
+            soundText = "Woooo-sing!",
+            category = SoundCategory.OCEAN,
+            imageRes = R.drawable.ic_elephant,
+            soundRes = R.raw.whale,
+            emoji = "🐳"
+        ),
+
         // ==================== BIRDS CATEGORY (A-Z) ====================
         SoundItem(
             id = "birds_crow",
@@ -364,6 +501,15 @@ object SoundRepository {
             soundRes = R.raw.crow,
             emoji = "🐦",
             useDrawable = true
+        ),
+        SoundItem(
+            id = "birds_cuckoo",
+            name = "Cuckoo",
+            soundText = "Cuckoo!",
+            category = SoundCategory.BIRDS,
+            imageRes = R.drawable.ic_owl,
+            soundRes = R.raw.cuckoo,
+            emoji = "🐦"
         ),
         SoundItem(
             id = "birds_eagle",
@@ -391,6 +537,15 @@ object SoundRepository {
             imageRes = R.drawable.ic_parrot,
             soundRes = R.raw.hawk,
             emoji = "🦅"
+        ),
+        SoundItem(
+            id = "birds_kookaburra",
+            name = "Kookaburra",
+            soundText = "Ha-ha-ha!",
+            category = SoundCategory.BIRDS,
+            imageRes = R.drawable.ic_parrot,
+            soundRes = R.raw.kookaburra,
+            emoji = "🐦"
         ),
         SoundItem(
             id = "birds_owl",
@@ -448,6 +603,15 @@ object SoundRepository {
             emoji = "🕊️"
         ),
         SoundItem(
+            id = "birds_seagull",
+            name = "Seagull",
+            soundText = "Caw-squawk!",
+            category = SoundCategory.BIRDS,
+            imageRes = R.drawable.ic_duck,
+            soundRes = R.raw.seagull,
+            emoji = "🕊️"
+        ),
+        SoundItem(
             id = "birds_sparrow",
             name = "Sparrow",
             soundText = "Chirp-chirp!",
@@ -474,8 +638,138 @@ object SoundRepository {
             soundRes = R.raw.toucan,
             emoji = "🦜"
         ),
+        SoundItem(
+            id = "birds_woodpecker",
+            name = "Woodpecker",
+            soundText = "Rat-a-tat!",
+            category = SoundCategory.BIRDS,
+            imageRes = R.drawable.ic_parrot,
+            soundRes = R.raw.woodpecker,
+            emoji = "🐦"
+        ),
+
+        // ==================== BUGS CATEGORY (A-Z) ====================
+        SoundItem(
+            id = "bugs_cicada",
+            name = "Cicada",
+            soundText = "Bzzzz-eee!",
+            category = SoundCategory.BUGS,
+            imageRes = R.drawable.ic_duck,
+            soundRes = R.raw.cicada,
+            emoji = "🪲"
+        ),
+        SoundItem(
+            id = "bugs_cricket",
+            name = "Cricket",
+            soundText = "Chirp-chirp!",
+            category = SoundCategory.BUGS,
+            imageRes = R.drawable.ic_frog,
+            soundRes = R.raw.cricket,
+            emoji = "🦗"
+        ),
+        SoundItem(
+            id = "bugs_fly",
+            name = "Fly",
+            soundText = "Bzzz-buzz!",
+            category = SoundCategory.BUGS,
+            imageRes = R.drawable.ic_duck,
+            soundRes = R.raw.fly,
+            emoji = "🪰"
+        ),
+        SoundItem(
+            id = "bugs_grasshopper",
+            name = "Grasshopper",
+            soundText = "Zzz-chirp!",
+            category = SoundCategory.BUGS,
+            imageRes = R.drawable.ic_frog,
+            soundRes = R.raw.grasshopper,
+            emoji = "🦗"
+        ),
+        SoundItem(
+            id = "bugs_mosquito",
+            name = "Mosquito",
+            soundText = "Bzzz-eeee!",
+            category = SoundCategory.BUGS,
+            imageRes = R.drawable.ic_duck,
+            soundRes = R.raw.mosquito,
+            emoji = "🦟"
+        ),
+
+        // ==================== NATURE CATEGORY (A-Z) ====================
+        SoundItem(
+            id = "nature_campfire",
+            name = "Campfire",
+            soundText = "Crackle-pop!",
+            category = SoundCategory.NATURE,
+            imageRes = R.drawable.ic_bell,
+            soundRes = R.raw.campfire,
+            emoji = "🔥"
+        ),
+        SoundItem(
+            id = "nature_ocean_waves",
+            name = "Ocean Waves",
+            soundText = "Whoosh-shhh!",
+            category = SoundCategory.NATURE,
+            imageRes = R.drawable.ic_bell,
+            soundRes = R.raw.ocean_waves,
+            emoji = "🌊"
+        ),
+        SoundItem(
+            id = "nature_rain",
+            name = "Rain",
+            soundText = "Pitter-patter!",
+            category = SoundCategory.NATURE,
+            imageRes = R.drawable.ic_bell,
+            soundRes = R.raw.rain,
+            emoji = "🌧️"
+        ),
+        SoundItem(
+            id = "nature_thunder",
+            name = "Thunder",
+            soundText = "Boom-rumble!",
+            category = SoundCategory.NATURE,
+            imageRes = R.drawable.ic_bell,
+            soundRes = R.raw.thunder,
+            emoji = "⛈️"
+        ),
+        SoundItem(
+            id = "nature_wind",
+            name = "Wind",
+            soundText = "Whoooo-shh!",
+            category = SoundCategory.NATURE,
+            imageRes = R.drawable.ic_bell,
+            soundRes = R.raw.wind,
+            emoji = "💨"
+        ),
 
         // ==================== INSTRUMENTS CATEGORY (A-Z) ====================
+        SoundItem(
+            id = "instruments_accordion",
+            name = "Accordion",
+            soundText = "Whee-oo-hum!",
+            category = SoundCategory.INSTRUMENTS,
+            imageRes = R.drawable.ic_harmonium,
+            soundRes = R.raw.accordion,
+            emoji = "🪗"
+        ),
+        SoundItem(
+            id = "instruments_banjo",
+            name = "Banjo",
+            soundText = "Plink-twang!",
+            category = SoundCategory.INSTRUMENTS,
+            imageRes = R.drawable.ic_guitar,
+            soundRes = R.raw.banjo,
+            emoji = "🪕"
+        ),
+        SoundItem(
+            id = "instruments_bongo",
+            name = "Bongo",
+            soundText = "Bong-bongo!",
+            category = SoundCategory.INSTRUMENTS,
+            imageRes = R.drawable.ic_drum,
+            soundRes = R.raw.bongo,
+            emoji = "🪘"
+        ),
         SoundItem(
             id = "instruments_damru",
             name = "Damru",
@@ -547,6 +841,15 @@ object SoundRepository {
             useDrawable = true
         ),
         SoundItem(
+            id = "instruments_harp",
+            name = "Harp",
+            soundText = "Shimmer-gliss!",
+            category = SoundCategory.INSTRUMENTS,
+            imageRes = R.drawable.ic_guitar,
+            soundRes = R.raw.harp,
+            emoji = "🎶"
+        ),
+        SoundItem(
             id = "instruments_karatal",
             name = "Karatal",
             soundText = "Chink-chink!",
@@ -585,6 +888,15 @@ object SoundRepository {
             soundRes = R.raw.sarangi,
             emoji = "🎻",
             useDrawable = true
+        ),
+        SoundItem(
+            id = "instruments_saxophone",
+            name = "Saxophone",
+            soundText = "Doo-bee-doo!",
+            category = SoundCategory.INSTRUMENTS,
+            imageRes = R.drawable.ic_trumpet,
+            soundRes = R.raw.saxophone,
+            emoji = "🎷"
         ),
         SoundItem(
             id = "instruments_shankh",
@@ -677,24 +989,161 @@ object SoundRepository {
             useDrawable = true
         ),
 
-        // ==================== MORE CATEGORY (A-Z) ====================
+        // ==================== VEHICLES CATEGORY (A-Z) ====================
         SoundItem(
-            id = "more_airplane",
+            id = "vehicles_airplane",
             name = "Airplane",
             soundText = "Whoosh!",
-            category = SoundCategory.MORE,
+            category = SoundCategory.VEHICLES,
             imageRes = R.drawable.ic_car,
             soundRes = R.raw.airplane,
             emoji = "✈️"
         ),
         SoundItem(
-            id = "more_ambulance",
+            id = "vehicles_ambulance",
             name = "Ambulance",
             soundText = "Wail-siren!",
-            category = SoundCategory.MORE,
+            category = SoundCategory.VEHICLES,
             imageRes = R.drawable.ic_car,
             soundRes = R.raw.ambulance,
             emoji = "🚑"
+        ),
+        SoundItem(
+            id = "vehicles_bicycle",
+            name = "Bicycle",
+            soundText = "Ring-ring!",
+            category = SoundCategory.VEHICLES,
+            imageRes = R.drawable.ic_car,
+            soundRes = R.raw.bicycle,
+            emoji = "🚲"
+        ),
+        SoundItem(
+            id = "vehicles_boat",
+            name = "Boat",
+            soundText = "Horn-toot!",
+            category = SoundCategory.VEHICLES,
+            imageRes = R.drawable.ic_car,
+            soundRes = R.raw.boat,
+            emoji = "⛵"
+        ),
+        SoundItem(
+            id = "vehicles_bus",
+            name = "Bus",
+            soundText = "Honk-beep!",
+            category = SoundCategory.VEHICLES,
+            imageRes = R.drawable.ic_car,
+            soundRes = R.raw.bus,
+            emoji = "🚌"
+        ),
+        SoundItem(
+            id = "vehicles_car",
+            name = "Car",
+            soundText = "Vroom vroom!",
+            category = SoundCategory.VEHICLES,
+            imageRes = R.drawable.ic_car,
+            soundRes = R.raw.car,
+            emoji = "🚗"
+        ),
+        SoundItem(
+            id = "vehicles_firetruck",
+            name = "Firetruck",
+            soundText = "Wee-woo-siren!",
+            category = SoundCategory.VEHICLES,
+            imageRes = R.drawable.ic_car,
+            soundRes = R.raw.firetruck,
+            emoji = "🚒"
+        ),
+        SoundItem(
+            id = "vehicles_helicopter",
+            name = "Helicopter",
+            soundText = "Chop-chop!",
+            category = SoundCategory.VEHICLES,
+            imageRes = R.drawable.ic_car,
+            soundRes = R.raw.helicopter,
+            emoji = "🚁"
+        ),
+        SoundItem(
+            id = "vehicles_motorbike",
+            name = "Motorbike",
+            soundText = "Vroom-rev!",
+            category = SoundCategory.VEHICLES,
+            imageRes = R.drawable.ic_car,
+            soundRes = R.raw.motorbike,
+            emoji = "🏍️"
+        ),
+        SoundItem(
+            id = "vehicles_police_car",
+            name = "Police Car",
+            soundText = "Wail-siren!",
+            category = SoundCategory.VEHICLES,
+            imageRes = R.drawable.ic_car,
+            soundRes = R.raw.police_car,
+            emoji = "🚓"
+        ),
+        SoundItem(
+            id = "vehicles_rocket",
+            name = "Rocket",
+            soundText = "Blast-off!",
+            category = SoundCategory.VEHICLES,
+            imageRes = R.drawable.ic_car,
+            soundRes = R.raw.rocket,
+            emoji = "🚀"
+        ),
+        SoundItem(
+            id = "vehicles_ship",
+            name = "Ship",
+            soundText = "Bwoooo-horn!",
+            category = SoundCategory.VEHICLES,
+            imageRes = R.drawable.ic_car,
+            soundRes = R.raw.ship,
+            emoji = "🚢"
+        ),
+        SoundItem(
+            id = "vehicles_subway",
+            name = "Subway",
+            soundText = "Whoosh-chime!",
+            category = SoundCategory.VEHICLES,
+            imageRes = R.drawable.ic_train,
+            soundRes = R.raw.subway,
+            emoji = "🚇"
+        ),
+        SoundItem(
+            id = "vehicles_tractor",
+            name = "Tractor",
+            soundText = "Chug-chug!",
+            category = SoundCategory.VEHICLES,
+            imageRes = R.drawable.ic_car,
+            soundRes = R.raw.tractor,
+            emoji = "🚜"
+        ),
+        SoundItem(
+            id = "vehicles_train",
+            name = "Train",
+            soundText = "Choo-choo!",
+            category = SoundCategory.VEHICLES,
+            imageRes = R.drawable.ic_train,
+            soundRes = R.raw.train,
+            emoji = "🚂"
+        ),
+
+        // ==================== MORE CATEGORY (A-Z) ====================
+        SoundItem(
+            id = "more_alarm_clock",
+            name = "Alarm Clock",
+            soundText = "Ring-a-ling!",
+            category = SoundCategory.MORE,
+            imageRes = R.drawable.ic_clock,
+            soundRes = R.raw.alarm_clock,
+            emoji = "⏰"
+        ),
+        SoundItem(
+            id = "more_applause",
+            name = "Applause",
+            soundText = "Clap-clap!",
+            category = SoundCategory.MORE,
+            imageRes = R.drawable.ic_bell,
+            soundRes = R.raw.applause,
+            emoji = "👏"
         ),
         SoundItem(
             id = "more_bell",
@@ -706,24 +1155,6 @@ object SoundRepository {
             emoji = "🔔"
         ),
         SoundItem(
-            id = "more_bicycle",
-            name = "Bicycle",
-            soundText = "Ring-ring!",
-            category = SoundCategory.MORE,
-            imageRes = R.drawable.ic_car,
-            soundRes = R.raw.bicycle,
-            emoji = "🚲"
-        ),
-        SoundItem(
-            id = "more_boat",
-            name = "Boat",
-            soundText = "Horn-toot!",
-            category = SoundCategory.MORE,
-            imageRes = R.drawable.ic_car,
-            soundRes = R.raw.boat,
-            emoji = "⛵"
-        ),
-        SoundItem(
             id = "more_camera",
             name = "Camera",
             soundText = "Click-flash!",
@@ -733,22 +1164,22 @@ object SoundRepository {
             emoji = "📷"
         ),
         SoundItem(
-            id = "more_car",
-            name = "Car",
-            soundText = "Vroom vroom!",
-            category = SoundCategory.MORE,
-            imageRes = R.drawable.ic_car,
-            soundRes = R.raw.car,
-            emoji = "🚗"
-        ),
-        SoundItem(
             id = "more_clock",
             name = "Clock",
             soundText = "Tick-tock!",
             category = SoundCategory.MORE,
             imageRes = R.drawable.ic_clock,
             soundRes = R.raw.clock,
-            emoji = "⏰"
+            emoji = "🕰️"
+        ),
+        SoundItem(
+            id = "more_door_knock",
+            name = "Door Knock",
+            soundText = "Knock-knock!",
+            category = SoundCategory.MORE,
+            imageRes = R.drawable.ic_doorbell,
+            soundRes = R.raw.door_knock,
+            emoji = "🚪"
         ),
         SoundItem(
             id = "more_doorbell",
@@ -761,59 +1192,22 @@ object SoundRepository {
             useDrawable = true
         ),
         SoundItem(
-            id = "more_drum",
-            name = "Drum",
-            soundText = "Boom-boom!",
+            id = "more_laugh",
+            name = "Laugh",
+            soundText = "Ha-ha-hee!",
             category = SoundCategory.MORE,
-            imageRes = R.drawable.ic_drum,
-            soundRes = R.raw.drum,
-            emoji = "🥁",
-            useDrawable = true
+            imageRes = R.drawable.ic_bell,
+            soundRes = R.raw.laugh,
+            emoji = "😄"
         ),
         SoundItem(
-            id = "more_firetruck",
-            name = "Firetruck",
-            soundText = "Wee-woo-siren!",
+            id = "more_phone",
+            name = "Phone",
+            soundText = "Ring-ring!",
             category = SoundCategory.MORE,
-            imageRes = R.drawable.ic_car,
-            soundRes = R.raw.firetruck,
-            emoji = "🚒"
-        ),
-        SoundItem(
-            id = "more_helicopter",
-            name = "Helicopter",
-            soundText = "Chop-chop!",
-            category = SoundCategory.MORE,
-            imageRes = R.drawable.ic_car,
-            soundRes = R.raw.helicopter,
-            emoji = "🚁"
-        ),
-        SoundItem(
-            id = "more_motorbike",
-            name = "Motorbike",
-            soundText = "Vroom-rev!",
-            category = SoundCategory.MORE,
-            imageRes = R.drawable.ic_car,
-            soundRes = R.raw.motorbike,
-            emoji = "🏍️"
-        ),
-        SoundItem(
-            id = "more_police_car",
-            name = "Police Car",
-            soundText = "Wail-siren!",
-            category = SoundCategory.MORE,
-            imageRes = R.drawable.ic_car,
-            soundRes = R.raw.police_car,
-            emoji = "🚓"
-        ),
-        SoundItem(
-            id = "more_rocket",
-            name = "Rocket",
-            soundText = "Blast-off!",
-            category = SoundCategory.MORE,
-            imageRes = R.drawable.ic_car,
-            soundRes = R.raw.rocket,
-            emoji = "🚀"
+            imageRes = R.drawable.ic_bell,
+            soundRes = R.raw.phone,
+            emoji = "📞"
         ),
         SoundItem(
             id = "more_siren",
@@ -823,25 +1217,6 @@ object SoundRepository {
             imageRes = R.drawable.ic_car,
             soundRes = R.raw.siren,
             emoji = "🚨"
-        ),
-        SoundItem(
-            id = "more_train",
-            name = "Train",
-            soundText = "Choo-choo!",
-            category = SoundCategory.MORE,
-            imageRes = R.drawable.ic_train,
-            soundRes = R.raw.train,
-            emoji = "🚂"
-        ),
-        SoundItem(
-            id = "more_trumpet",
-            name = "Trumpet",
-            soundText = "Toot-toot!",
-            category = SoundCategory.MORE,
-            imageRes = R.drawable.ic_trumpet,
-            soundRes = R.raw.trumpet,
-            emoji = "🎺",
-            useDrawable = true
         ),
         SoundItem(
             id = "more_whistle",

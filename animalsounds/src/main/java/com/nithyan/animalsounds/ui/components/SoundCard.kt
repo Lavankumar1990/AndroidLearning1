@@ -1,19 +1,14 @@
 package com.nithyan.animalsounds.ui.components
 
 import androidx.compose.animation.animateColorAsState
-import androidx.compose.animation.core.FastOutSlowInEasing
-import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.Spring
-import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.animateFloatAsState
-import androidx.compose.animation.core.infiniteRepeatable
-import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.spring
-import androidx.compose.animation.core.tween
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -26,11 +21,9 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.rounded.VolumeUp
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -44,7 +37,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.scale
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
@@ -54,18 +46,32 @@ import androidx.compose.ui.unit.sp
 import com.nithyan.animalsounds.data.SoundCategory
 import com.nithyan.animalsounds.data.SoundItem
 import com.nithyan.animalsounds.ui.theme.BirdsCardBg
+import com.nithyan.animalsounds.ui.theme.BirdsCardBgDark
 import com.nithyan.animalsounds.ui.theme.BrightCoral
+import com.nithyan.animalsounds.ui.theme.BugsCardBg
+import com.nithyan.animalsounds.ui.theme.BugsCardBgDark
 import com.nithyan.animalsounds.ui.theme.FarmCardBg
+import com.nithyan.animalsounds.ui.theme.FarmCardBgDark
 import com.nithyan.animalsounds.ui.theme.InstrumentsCardBg
+import com.nithyan.animalsounds.ui.theme.InstrumentsCardBgDark
 import com.nithyan.animalsounds.ui.theme.MoreCardBg
+import com.nithyan.animalsounds.ui.theme.MoreCardBgDark
+import com.nithyan.animalsounds.ui.theme.NatureCardBg
+import com.nithyan.animalsounds.ui.theme.NatureCardBgDark
+import com.nithyan.animalsounds.ui.theme.OceanCardBg
+import com.nithyan.animalsounds.ui.theme.OceanCardBgDark
+import com.nithyan.animalsounds.ui.theme.VehiclesCardBg
+import com.nithyan.animalsounds.ui.theme.VehiclesCardBgDark
 import com.nithyan.animalsounds.ui.theme.WildCardBg
+import com.nithyan.animalsounds.ui.theme.WildCardBgDark
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
 /**
- * Big, rounded card item for a sound in the 2-column grid.
+ * Big, rounded card item for a sound in the grid.
  *
  * Displays the animal emoji / illustration clearly with high-contrast toddler typography.
+ * Supports Light & Dark themes.
  */
 @Composable
 fun SoundCard(
@@ -76,6 +82,7 @@ fun SoundCard(
 ) {
     var isPressed by remember { mutableStateOf(false) }
     val scope = rememberCoroutineScope()
+    val isDark = isSystemInDarkTheme()
 
     val scale by animateFloatAsState(
         targetValue = when {
@@ -91,17 +98,24 @@ fun SoundCard(
     )
 
     val cardBgColor = when (item.category) {
-        SoundCategory.FARM -> FarmCardBg
-        SoundCategory.WILD -> WildCardBg
-        SoundCategory.BIRDS -> BirdsCardBg
-        SoundCategory.INSTRUMENTS -> InstrumentsCardBg
-        SoundCategory.MORE -> MoreCardBg
+        SoundCategory.FARM -> if (isDark) FarmCardBgDark else FarmCardBg
+        SoundCategory.WILD -> if (isDark) WildCardBgDark else WildCardBg
+        SoundCategory.OCEAN -> if (isDark) OceanCardBgDark else OceanCardBg
+        SoundCategory.BIRDS -> if (isDark) BirdsCardBgDark else BirdsCardBg
+        SoundCategory.BUGS -> if (isDark) BugsCardBgDark else BugsCardBg
+        SoundCategory.NATURE -> if (isDark) NatureCardBgDark else NatureCardBg
+        SoundCategory.INSTRUMENTS -> if (isDark) InstrumentsCardBgDark else InstrumentsCardBg
+        SoundCategory.VEHICLES -> if (isDark) VehiclesCardBgDark else VehiclesCardBg
+        SoundCategory.MORE -> if (isDark) MoreCardBgDark else MoreCardBg
     }
 
     val highlightBorderColor = animateColorAsState(
         targetValue = if (isPlaying) BrightCoral else Color.Transparent,
         label = "border_color"
     )
+
+    val imageBoxBg = if (isDark) Color(0xFF181818) else Color.White.copy(alpha = 0.9f)
+    val soundTextBadgeBg = if (isPlaying) BrightCoral else (if (isDark) Color(0xFF181818) else Color.White.copy(alpha = 0.9f))
 
     Card(
         modifier = modifier
@@ -136,7 +150,7 @@ fun SoundCard(
                     modifier = Modifier
                         .size(88.dp)
                         .clip(CircleShape)
-                        .background(Color.White.copy(alpha = 0.9f)),
+                        .background(imageBoxBg),
                     contentAlignment = Alignment.Center
                 ) {
                     if (item.useDrawable) {
@@ -164,7 +178,7 @@ fun SoundCard(
                     text = item.name,
                     fontSize = 20.sp,
                     fontWeight = FontWeight.Bold,
-                    color = Color(0xFF222222),
+                    color = if (isDark) Color.White else Color(0xFF222222),
                     textAlign = TextAlign.Center
                 )
 
@@ -173,7 +187,7 @@ fun SoundCard(
                 // Onomatopoeia Sound Text (e.g., "Shankh-naad!")
                 Surface(
                     shape = CircleShape,
-                    color = if (isPlaying) BrightCoral else Color.White.copy(alpha = 0.9f)
+                    color = soundTextBadgeBg
                 ) {
                     Row(
                         modifier = Modifier.padding(horizontal = 12.dp, vertical = 4.dp),
